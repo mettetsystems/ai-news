@@ -53,7 +53,7 @@ async function refreshTokenStatus() {
     if (!res.ok) throw new Error("token API unavailable");
     setTokenStatus(await res.json());
   } catch (error) {
-    tokenStatus.textContent = "Start the site with python3 scripts/serve_site.py to save tokens and pull repos.";
+    tokenStatus.textContent = "Start the site with make start to save tokens and pull repos.";
   }
 }
 

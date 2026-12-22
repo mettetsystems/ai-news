@@ -57,7 +57,7 @@ python3 /home/ojoseph/ai-news/scripts/update_site.py
 5. Serve and verify the site:
 
 ```bash
-python3 /home/ojoseph/ai-news/scripts/serve_site.py
+make -C /home/ojoseph/ai-news start
 ```
 
 Open `http://127.0.0.1:8765` and confirm cards show the paragraph, source links, and Download buttons. Confirm the Local tokens form can save GitHub and Hugging Face tokens, that the clone directory can be changed, that Download saves a zip into a new folder with `summary.txt`, and that Pull repo clones only when requested.

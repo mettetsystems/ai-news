@@ -8,7 +8,7 @@ Each project card includes a three-sentence summary. When a GitHub or Hugging Fa
 
 ```bash
 python3 scripts/update_site.py
-python3 scripts/serve_site.py
+make start
 ```
 
 Open `http://127.0.0.1:8765`. Save GitHub and Hugging Face tokens in the Local tokens form. Those tokens stay in `data/tokens.json` and are used for metadata refreshes, zip downloads, and repo pulls. Set the clone directory on the same panel; zip files and pulled repos go there.
