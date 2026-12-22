@@ -15,6 +15,7 @@ SCRIPTS = Path(__file__).resolve().parent
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
+from github_links import is_github_live, live_github_url
 from tokens import auth_headers
 from window import filter_videos
 
@@ -174,6 +175,10 @@ def hf_record(url: str, mentions: list[dict], index: int) -> dict | None:
 
 
 def gh_record(url: str, mentions: list[dict], index: int) -> dict | None:
+    live_url = live_github_url(url)
+    if not live_url:
+        return None
+    url = live_url
     ident = url.rstrip("/").split("github.com/")[-1]
     try:
         meta = fetch_json(f"https://api.github.com/repos/{ident}")
@@ -278,6 +283,9 @@ def main() -> None:
         ident = "/".join(link.split("/")[-2:]).lower()
         if link.lower() in keys or ident in keys:
             continue
+        if kind == "gh" and not is_github_live(link):
+            print(f" skip dead GitHub {link}", flush=True)
+            continue
         record = hf_record(link, mentions, index) if kind == "hf" else gh_record(link, mentions, index)
         time.sleep(0.15)
         if not record:
@@ -298,12 +306,22 @@ def main() -> None:
         if item.get("huggingface_url"):
             rebuilt = hf_record(item["huggingface_url"], mentions, item["i"])
         elif item.get("github_url"):
-            rebuilt = gh_record(item["github_url"], mentions, item["i"])
+            if is_github_live(item["github_url"]):
+                rebuilt = gh_record(item["github_url"], mentions, item["i"])
+            else:
+                item = dict(item)
+                item["github_url"] = None
+                print(f" drop dead GitHub {item.get('name')}", flush=True)
         time.sleep(0.08)
         refreshed.append(rebuilt or item)
     items = refreshed
 
     attach_mentions(items, videos)
+    for item in items:
+        github_url = item.get("github_url")
+        if github_url and not is_github_live(github_url):
+            item["github_url"] = None
+            print(f" strip dead GitHub {item.get('name')}: {github_url}", flush=True)
     catalog_path.write_text(json.dumps(items, indent=2, ensure_ascii=False))
     print(f"catalog {len(items)} items, added {len(added)}")
     for name in added[:30]:

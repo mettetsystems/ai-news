@@ -21,6 +21,7 @@ def main() -> None:
     if not channels.exists():
         run("resolve_channels.py")
     run("harvest_descriptions.py")
+    run("validate_github_links.py")
     run("update_catalog.py")
     run("enrich_links.py")
     print("site updated", flush=True)

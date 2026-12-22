@@ -14,6 +14,7 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 from clone_repo import huggingface_zip_url, pull_target
+from github_links import canonical_github_url, live_github_url, load_status
 from window import filter_mentions, filter_videos, item_visible, window_payload
 
 ROOT = Path("/home/ojoseph/ai-news")
@@ -126,7 +127,7 @@ def looks_like_model(item: dict) -> bool:
     return bool(re.search(r"\b\d+(\.\d+)?\s*[bmk]\b", name) or re.search(r"-\d+b\b", name))
 
 
-def enrich_item(item: dict, page: dict, hf_ids: set[str], hf_by_name: dict, gh_repos: dict) -> dict:
+def enrich_item(item: dict, page: dict, hf_ids: set[str], hf_by_name: dict, gh_repos: dict, link_status: dict) -> dict:
     source = item.get("url") or ""
     repo = item.get("repo")
     hf_id = hf_id_from_url(source) or hf_by_name.get(item.get("name"))
@@ -166,8 +167,13 @@ def enrich_item(item: dict, page: dict, hf_ids: set[str], hf_by_name: dict, gh_r
     github_url = item.get("github_url") or (f"https://github.com/{gh_id}" if gh_id else None)
     if source_is_hf and github_url and repo and github_url.lower().endswith("/" + repo.lower()) and repo.lower() not in gh_repos:
         github_url = None
+    github_url = live_github_url(github_url, link_status)
+    source_url = item.get("url")
+    if canonical_github_url(source_url) and not live_github_url(source_url, link_status):
+        source_url = huggingface_url
 
     record = dict(item)
+    record["url"] = source_url
     record["huggingface_url"] = huggingface_url
     record["github_url"] = github_url
     record["is_model"] = looks_like_model({**item, "huggingface_url": huggingface_url})
@@ -209,14 +215,18 @@ def main() -> None:
         for row in hf_meta
         if isinstance(row, dict) and row.get("id")
     }
+    link_status = load_status()
     gh_repos = {
         row["repo"].lower(): row["repo"]
         for row in gh_meta
-        if isinstance(row, dict) and row.get("repo") and row.get("exists", True)
+        if isinstance(row, dict)
+        and row.get("repo")
+        and row.get("exists", True)
+        and live_github_url(row.get("repo"), link_status)
     }
 
     site_items = [
-        enrich_item(item, pages.get(item.get("i"), {}), hf_ids, hf_by_name, gh_repos)
+        enrich_item(item, pages.get(item.get("i"), {}), hf_ids, hf_by_name, gh_repos, link_status)
         for item in items
     ]
 

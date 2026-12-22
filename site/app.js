@@ -108,7 +108,7 @@ function render() {
     links.className = "links";
     if (item.github_url) links.append(link(item.github_url, "GitHub"));
     if (item.huggingface_url) links.append(link(item.huggingface_url, "Hugging Face"));
-    if (!item.github_url && !item.huggingface_url && item.url) {
+    if (!item.github_url && !item.huggingface_url && item.url && !/github\.com/i.test(item.url)) {
       links.append(link(item.url, "Project page"));
     }
 
