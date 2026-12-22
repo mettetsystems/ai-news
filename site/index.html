@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI News Desk</title>
+    <link rel="stylesheet" href="styles.css?v=5" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <p class="eyebrow">Updated from AI news channel descriptions</p>
+        <h1>AI News Desk</h1>
+        <p class="lede">
+          Each project has a three-sentence summary, a GitHub or Hugging Face
+          link when one exists, and a Download button for open-source models that saves a zip file.
+          Pull repo clones the directory only when you ask for it.
+          News stays in a rolling six-month window, and downloadable models stay for up to two years.
+        </p>
+        <p class="meta" id="status">Loading catalog…</p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="tokens" aria-label="Local access tokens">
+        <h2>Local tokens</h2>
+        <p class="hint">
+          Saved on this machine only. GitHub and Hugging Face tokens are used to
+          refresh repo metadata, download zip files, and pull repos from the cards below.
+        </p>
+        <form id="token-form">
+          <label>
+            <span>GitHub token</span>
+            <input id="github-token" type="password" autocomplete="off" placeholder="ghp_…" />
+          </label>
+          <label>
+            <span>Hugging Face token</span>
+            <input id="hf-token" type="password" autocomplete="off" placeholder="hf_…" />
+          </label>
+          <div class="token-actions">
+            <button type="submit">Save tokens</button>
+            <button type="button" id="clear-tokens">Clear tokens</button>
+          </div>
+        </form>
+        <form id="clone-form">
+          <label>
+            <span>Clone directory</span>
+            <input id="clone-dir" type="text" autocomplete="off" placeholder="/home/ojoseph/ai-news/downloads" />
+          </label>
+          <div class="token-actions">
+            <button type="submit">Save directory</button>
+          </div>
+        </form>
+        <p class="meta" id="token-status">Checking saved tokens…</p>
+      </section>
+
+      <section class="controls" aria-label="Filters">
+        <label class="search">
+          <span>Search</span>
+          <input id="q" type="search" placeholder="Search projects" />
+        </label>
+        <div class="filters" id="filters">
+          <button type="button" data-filter="all" class="active">All</button>
+          <button type="button" data-filter="open">Open source</button>
+          <button type="button" data-filter="closed">Closed source</button>
+          <button type="button" data-filter="research">Research</button>
+          <button type="button" data-filter="downloadable">Downloadable models</button>
+        </div>
+      </section>
+      <p class="count" id="count"></p>
+      <section class="grid" id="grid"></section>
+    </main>
+
+    <script src="app.js?v=6"></script>
+  </body>
+</html>

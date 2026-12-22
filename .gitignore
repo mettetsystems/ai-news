@@ -1,0 +1,5 @@
+data/tokens.json
+data/settings.json
+downloads/
+__pycache__/
+*.pyc

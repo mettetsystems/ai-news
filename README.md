@@ -1,0 +1,16 @@
+# AI News Desk
+
+A local site of AI projects, refreshed from the description sections of the top 50 AI news YouTube channels.
+
+Each project card includes a three-sentence summary. When a GitHub or Hugging Face page exists, the card links to it. Open-source models also get a Download button that saves a zip file. Pull repo clones the directory only when you ask for it, which keeps the default download smaller. News stays in a rolling six-month window. Downloadable models stay for up to two years.
+
+## Update
+
+```bash
+python3 scripts/update_site.py
+python3 scripts/serve_site.py
+```
+
+Open `http://127.0.0.1:8765`. Save GitHub and Hugging Face tokens in the Local tokens form. Those tokens stay in `data/tokens.json` and are used for metadata refreshes, zip downloads, and repo pulls. Set the clone directory on the same panel; zip files and pulled repos go there.
+
+The Cursor skill `update-ai-news-site` runs the same refresh. A daily timer keeps the site current every 24 hours.

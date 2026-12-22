@@ -1,0 +1,219 @@
+const grid = document.getElementById("grid");
+const count = document.getElementById("count");
+const status = document.getElementById("status");
+const query = document.getElementById("q");
+const filters = document.getElementById("filters");
+const tokenForm = document.getElementById("token-form");
+const githubToken = document.getElementById("github-token");
+const hfToken = document.getElementById("hf-token");
+const tokenStatus = document.getElementById("token-status");
+const clearTokens = document.getElementById("clear-tokens");
+const cloneForm = document.getElementById("clone-form");
+const cloneDir = document.getElementById("clone-dir");
+
+let items = [];
+let filter = "all";
+
+function label(category) {
+  if (category === "open") return "Open source";
+  if (category === "closed") return "Closed source";
+  return "Research";
+}
+
+function matches(item) {
+  const text = `${item.name} ${item.description} ${item.repo || ""}`.toLowerCase();
+  const q = query.value.trim().toLowerCase();
+  if (q && !text.includes(q)) return false;
+  if (filter === "downloadable") return Boolean(item.download_url);
+  if (filter === "all") return true;
+  return item.category === filter;
+}
+
+function link(href, text) {
+  const a = document.createElement("a");
+  a.href = href;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  a.textContent = text;
+  return a;
+}
+
+function setTokenStatus(payload) {
+  const github = payload.github ? "GitHub token saved" : "GitHub token not set";
+  const hf = payload.huggingface ? "Hugging Face token saved" : "Hugging Face token not set";
+  const downloads = payload.clone_dir || payload.downloads;
+  const directory = downloads ? ` · pulls go to ${downloads}` : "";
+  tokenStatus.textContent = `${github} · ${hf}${directory}`;
+  if (downloads && !cloneDir.value) cloneDir.value = downloads;
+}
+
+async function refreshTokenStatus() {
+  try {
+    const res = await fetch("/api/tokens");
+    if (!res.ok) throw new Error("token API unavailable");
+    setTokenStatus(await res.json());
+  } catch (error) {
+    tokenStatus.textContent = "Start the site with python3 scripts/serve_site.py to save tokens and pull repos.";
+  }
+}
+
+async function pullRepo(item, button, note, action) {
+  button.disabled = true;
+  const original = button.textContent;
+  button.textContent = action === "zip" ? "Downloading…" : "Pulling…";
+  note.textContent = "";
+  try {
+    const res = await fetch("/api/clone", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ i: item.i, action }),
+    });
+    const payload = await res.json();
+    if (!res.ok || !payload.ok) {
+      throw new Error(payload.error || "pull failed");
+    }
+    if (payload.format === "zip") {
+      button.textContent = "Downloaded";
+    } else {
+      button.textContent = payload.action === "updated" ? "Updated" : "Pulled";
+    }
+    note.textContent = `Saved to ${payload.path}`;
+  } catch (error) {
+    button.textContent = original;
+    note.textContent = error.message;
+  } finally {
+    button.disabled = false;
+  }
+}
+
+function render() {
+  const visible = items.filter(matches);
+  count.textContent = `${visible.length} project${visible.length === 1 ? "" : "s"}`;
+  grid.replaceChildren();
+  for (const item of visible) {
+    const card = document.createElement("article");
+    card.className = "card";
+
+    const badge = document.createElement("span");
+    badge.className = `badge ${item.category}`;
+    badge.textContent = label(item.category);
+
+    const title = document.createElement("h2");
+    title.textContent = item.name;
+
+    const paragraph = document.createElement("p");
+    paragraph.textContent = item.description;
+
+    const links = document.createElement("div");
+    links.className = "links";
+    if (item.github_url) links.append(link(item.github_url, "GitHub"));
+    if (item.huggingface_url) links.append(link(item.huggingface_url, "Hugging Face"));
+    if (!item.github_url && !item.huggingface_url && item.url) {
+      links.append(link(item.url, "Project page"));
+    }
+
+    const note = document.createElement("p");
+    note.className = "pull-note";
+
+    if (item.download_url) {
+      const download = document.createElement("button");
+      download.type = "button";
+      download.className = "download";
+      download.textContent = "Download";
+      download.addEventListener("click", () => pullRepo(item, download, note, "zip"));
+      links.append(download);
+    }
+    if (item.pull) {
+      const pull = document.createElement("button");
+      pull.type = "button";
+      pull.className = "pull";
+      pull.textContent = "Pull repo";
+      pull.addEventListener("click", () => pullRepo(item, pull, note, "clone"));
+      links.append(pull);
+    }
+
+    card.append(badge, title, paragraph, links);
+    if (item.download_url || item.pull) card.append(note);
+
+    if (item.mentioned_in && item.mentioned_in.length) {
+      const mentions = document.createElement("p");
+      mentions.className = "mentions";
+      const first = item.mentioned_in[0];
+      mentions.append("Mentioned in ");
+      mentions.append(link(first.url, `${first.channel}: ${first.title}`));
+      card.append(mentions);
+    }
+
+    grid.append(card);
+  }
+}
+
+filters.addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  filter = button.dataset.filter;
+  for (const el of filters.querySelectorAll("button")) {
+    el.classList.toggle("active", el === button);
+  }
+  render();
+});
+
+query.addEventListener("input", render);
+
+tokenForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const res = await fetch("/api/tokens", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      github_token: githubToken.value,
+      huggingface_token: hfToken.value,
+    }),
+  });
+  const payload = await res.json();
+  githubToken.value = "";
+  hfToken.value = "";
+  setTokenStatus(payload);
+});
+
+clearTokens.addEventListener("click", async () => {
+  const res = await fetch("/api/tokens", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ clear_github: true, clear_huggingface: true }),
+  });
+  setTokenStatus(await res.json());
+});
+
+cloneForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const res = await fetch("/api/settings", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ clone_dir: cloneDir.value }),
+  });
+  const payload = await res.json();
+  if (!res.ok || payload.ok === false) {
+    tokenStatus.textContent = payload.error || "Could not save clone directory";
+    return;
+  }
+  cloneDir.value = payload.clone_dir;
+  await refreshTokenStatus();
+});
+
+fetch("data.json")
+  .then((res) => res.json())
+  .then((payload) => {
+    items = payload.items || [];
+    const updated = payload.updated ? new Date(payload.updated).toLocaleString() : "catalog snapshot";
+    const windowText = payload.window
+      ? ` · news last ${payload.window.news_days || payload.window.days} days · downloadable models last ${payload.window.model_days || 730} days`
+      : "";
+    status.textContent = `${payload.counts.total} projects · ${payload.counts.open} open source · ${payload.counts.downloadable} downloadable models · ${updated}${windowText}`;
+    render();
+  })
+  .catch((error) => {
+    status.textContent = `Could not load catalog: ${error}`;
+  });
+
+refreshTokenStatus();

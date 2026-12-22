@@ -1,0 +1,81 @@
+==> harvest_descriptions.py
+OK  AI Search                    15 videos
+OK  Wes Roth                     15 videos
+OK  Paul J Lipsky                15 videos
+OK  Matthew Berman               15 videos
+OK  Matt Wolfe                   15 videos
+OK  Brendan Dell                 15 videos
+OK  Vaibhav Sisinty              15 videos
+OK  WorldofAI                    15 videos
+OK  Alex Finn                    15 videos
+OK  Bijan Bowen                  15 videos
+OK  AI Revolution                15 videos
+OK  Brock Mesarich               15 videos
+OK  Kaito Ai                     15 videos
+OK  Alex Kantrowitz              15 videos
+==> harvest_descriptions.py
+OK  AI Search                    15 videos
+OK  Wes Roth                     15 videos
+OK  Paul J Lipsky                15 videos
+OK  Matthew Berman               15 videos
+OK  Matt Wolfe                   15 videos
+OK  Brendan Dell                 15 videos
+OK  Vaibhav Sisinty              15 videos
+OK  WorldofAI                    15 videos
+OK  Alex Finn                    15 videos
+OK  Bijan Bowen                  15 videos
+OK  AI Revolution                15 videos
+OK  Brock Mesarich               15 videos
+OK  Kaito Ai                     15 videos
+OK  Alex Kantrowitz              15 videos
+OK  Code Bear                    15 videos
+OK  AI Explained                 15 videos
+OK  TheAIGRID                    15 videos
+OK  Two Minute Papers            15 videos
+OK  The AI Daily Brief           15 videos
+OK  Fireship                     15 videos
+OK  bycloud                      15 videos
+OK  Discover AI                  15 videos
+OK  AI News & Strategy Daily     15 videos
+OK  Species | Documenting AGI    15 videos
+OK  Dwarkesh Patel               15 videos
+OK  Lex Fridman                  15 videos
+OK  Latent Space                 15 videos
+OK  Machine Learning Street Talk 15 videos
+OK  Cognitive Revolution         15 videos
+OK  Eye on AI                    15 videos
+OK  No Priors                    15 videos
+OK  MattVidPro AI                15 videos
+OK  AI Uncovered                 15 videos
+OK  Everlast AI                  15 videos
+OK  David Shapiro                15 videos
+OK  Cole Medin                   15 videos
+OK  Sam Witteveen                15 videos
+OK  What's AI                    15 videos
+OK  AI Luke                      15 videos
+OK  The AI Advantage             15 videos
+OK  Futurepedia                  15 videos
+OK  Kingy AI                     15 videos
+OK  Theoretically Media          15 videos
+OK  Liam Ottley                  15 videos
+OK  Ai Flux                      15 videos
+OK  The Next New Thing           15 videos
+OK  All About AI                 15 videos
+OK  Skill Leap AI                15 videos
+OK  InsideAI                     12 videos
+OK  Riley Brown                  15 videos
+harvested 747 videos from 50 channels
+==> update_catalog.py
+catalog 532 items, added 5
+ + heretic
+ + dust-research-v1-9b
+ + dust-research-v1-9b-GGUF
+ + ConceptARC
+ + Pack-of-Pups
+==> enrich_links.py
+wrote /home/ojoseph/ai-news/site/data.json
+github 353
+huggingface 75
+downloadable 150
+open missing links []
+site updated

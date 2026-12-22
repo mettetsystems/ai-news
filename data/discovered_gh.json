@@ -1,0 +1,2110 @@
+[
+  {
+    "repo": "TaobaoTmall-AlgorithmProducts/wearact",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Attribution-NonCommercial-NoDerivatives 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\"",
+    "updated": "2026-12-16T14:07:06Z",
+    "exists": true
+  },
+  {
+    "repo": "qianfanshen/Melt",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-20T07:02:52Z",
+    "exists": true
+  },
+  {
+    "repo": "TencentARC/JiT-World",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-16T05:10:52Z",
+    "exists": true
+  },
+  {
+    "repo": "Soul-AILab/Loxi-Edit",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-09T09:52:38Z",
+    "exists": true
+  },
+  {
+    "repo": "facebookresearch/surround",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "FAIR Noncommercial Research License\nv1 Last Updated: October 16, 2024\n\n\u201cAcceptable Use Policy\u201d means the FAIR Acceptable Use Policy, applicable to Research Materials, that is incor",
+    "updated": "2026-12-17T16:06:46Z",
+    "exists": true
+  },
+  {
+    "repo": "Sandflow-ai/sand3d",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-18T16:45:32Z",
+    "exists": true
+  },
+  {
+    "repo": "Chat3D-Team/dust-comfyui",
+    "license": null,
+    "license_excerpt": "",
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "DeepCybo-PhysAI/360-JEPA",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 360-JEPA Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and\nassociated documentation fi",
+    "updated": "2026-12-20T06:44:46Z",
+    "exists": true
+  },
+  {
+    "repo": "locraftapp/locavatar",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Vidu S3 Community Model License Agreement\nVidu S3 release date/License date: December 6, 2026\n\nThis Vidu S3 Community Model License Agreement (this \u201cAgreement\u201d) is entered into by ",
+    "updated": "2026-12-20T15:46:07Z",
+    "exists": true
+  },
+  {
+    "repo": "shengshu-ai/Vidu-S3",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Vidu S3 Community Model License Agreement\nVidu S3 release date/License date: December 6, 2026\n\nThis Vidu S3 Community Model License Agreement (this \u201cAgreement\u201d) is entered into by ",
+    "updated": "2026-12-10T06:09:27Z",
+    "exists": true
+  },
+  {
+    "repo": "meta-models/muse-inference",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-19T20:18:40Z",
+    "exists": true
+  },
+  {
+    "repo": "deepseek-ai/deepseek-recipe",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 DeepSeek\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Sof",
+    "updated": "2026-10-19T17:51:02Z",
+    "exists": true
+  },
+  {
+    "repo": "NielsRogge/harbor-hf-jobs",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-20T19:44:04Z",
+    "exists": true
+  },
+  {
+    "repo": "deepseek-ai/DeepSeek-V2",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2024-09-25T10:23:55Z",
+    "exists": true
+  },
+  {
+    "repo": "magenta/magenta-realtime",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-10T18:25:45Z",
+    "exists": true
+  },
+  {
+    "repo": "zhojyu/nedo",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-14T13:27:43Z",
+    "exists": true
+  },
+  {
+    "repo": "newton-physics/newton-neural",
+    "license_file": "main/LICENSE.md",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-17T03:05:39Z",
+    "exists": true
+  },
+  {
+    "repo": "baiiXin/nedo-musa",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-15T07:48:42Z",
+    "exists": true
+  },
+  {
+    "repo": "baiiXin/nedo-jittor",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-15T07:48:23Z",
+    "exists": true
+  },
+  {
+    "repo": "eDeveloperOZ/NeDO-Metal",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-06T21:35:10Z",
+    "exists": true
+  },
+  {
+    "repo": "jethac/nedo-strix",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-20T11:55:35Z",
+    "exists": true
+  },
+  {
+    "repo": "darka-io/nedo-full-cpu",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-09T13:17:05Z",
+    "exists": true
+  },
+  {
+    "repo": "NVlabs/USDCraft",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n\n\n                                 Apache License\n                           Version 2.0, January 2004\n    ",
+    "updated": "2026-12-03T06:10:16Z",
+    "exists": true
+  },
+  {
+    "repo": "MiniMax-AI/MFlashKV",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 MiniMax-AI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"S",
+    "updated": "2026-12-15T18:33:19Z",
+    "exists": true
+  },
+  {
+    "repo": "OpenSenseNova/SenseNova-Realita",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-11T06:41:33Z",
+    "exists": true
+  },
+  {
+    "repo": "ModelTC/LightX2V",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-18T09:09:05Z",
+    "exists": true
+  },
+  {
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-20T08:43:39Z",
+    "exists": true
+  },
+  {
+    "repo": "lsernau/abc-lean",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-18T20:35:51Z",
+    "exists": true
+  },
+  {
+    "repo": "Aawangas/ref-renderer",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-01T06:59:29Z",
+    "exists": true
+  },
+  {
+    "repo": "weightspacelabs/theta",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 WeightSpace Labs\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (",
+    "updated": "2026-12-18T13:38:49Z",
+    "exists": true
+  },
+  {
+    "repo": "RikiyaT/lm_understand-logs",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "This repository holds content under three licenses.\n\n1. Logs, data and networks (everything not listed under 2 or 3): Creative Commons Attribution 4.0 International\n   (CC BY 4.0),",
+    "updated": "2026-10-29T04:47:04Z",
+    "exists": true
+  },
+  {
+    "repo": "black-forest-labs/flux",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2025-07-31T13:29:34Z",
+    "exists": true
+  },
+  {
+    "repo": "KellerJordan/modded-nanogpt",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2024 Keller Jordan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the",
+    "updated": "2026-09-28T21:46:13Z",
+    "exists": true
+  },
+  {
+    "repo": "ideogram-oss/ideogram-4",
+    "license_file": "main/LICENSE.md",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-06-30T18:01:52Z",
+    "exists": true
+  },
+  {
+    "repo": "ideogram-oss/ideogram4.6",
+    "license_file": "main/LICENSE.md",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-09T18:28:09Z",
+    "exists": true
+  },
+  {
+    "repo": "huggingface/diffusers",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-19T05:24:51Z",
+    "exists": true
+  },
+  {
+    "repo": "sillylilithhh/ComfyUI_FontBox",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-10-30T19:38:12Z",
+    "exists": true
+  },
+  {
+    "repo": "robingg1/CodeV",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-08T13:17:56Z",
+    "exists": true
+  },
+  {
+    "repo": "royvelich/gtm",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-04T10:00:46Z",
+    "exists": true
+  },
+  {
+    "repo": "baidu/Unlimited-SVG",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 Baidu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Softwa",
+    "updated": "2026-12-16T06:53:11Z",
+    "exists": true
+  },
+  {
+    "repo": "deepseek-ai/DeepSeek-OCR",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 DeepSeek\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Sof",
+    "updated": "2026-01-27T03:45:14Z",
+    "exists": true
+  },
+  {
+    "repo": "PramaLLC/BEN",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 Prama\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Softwa",
+    "updated": "2025-02-18T16:32:30Z",
+    "exists": true
+  },
+  {
+    "repo": "PramaLLC/BEN2",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 Prama LLC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"So",
+    "updated": "2026-01-02T22:08:08Z",
+    "exists": true
+  },
+  {
+    "repo": "PramaLLC/BEN3",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-10T12:25:30Z",
+    "exists": true
+  },
+  {
+    "repo": "cecret3350/AnyStitch",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-30T14:51:22Z",
+    "exists": true
+  },
+  {
+    "repo": "lightorigins/LightNav-0.5",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "LightNav-0.5 Model License\n\nCopyright \u00a9 2026 Light Origins (\u201cLicensor\u201d)\n\nSubject to this License, you may use, copy, deploy, fine-tune, modify, merge, publish, distribute, sublicen",
+    "updated": "2026-12-11T04:59:59Z",
+    "exists": true
+  },
+  {
+    "repo": "PearlInTheCoralSea/RefocusCraft",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-11-30T14:35:54Z",
+    "exists": true
+  },
+  {
+    "repo": "MiniMax-AI/MiniMax-M4",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-04T07:22:16Z",
+    "exists": true
+  },
+  {
+    "repo": "allenai/molmo3",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        https://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-17T19:02:34Z",
+    "exists": true
+  },
+  {
+    "repo": "tether-ai-research/qvac-visionpsy2",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-03T09:26:56Z",
+    "exists": true
+  },
+  {
+    "repo": "NVlabs/Sana",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-17T14:06:03Z",
+    "exists": true
+  },
+  {
+    "repo": "amazon-far/holosoma",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-19T12:30:31Z",
+    "exists": true
+  },
+  {
+    "repo": "superxslam/SuperOdom",
+    "license_file": "master/LICENSE",
+    "license": "GPL",
+    "license_excerpt": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is pe",
+    "updated": "2026-07-23T17:37:05Z",
+    "exists": true
+  },
+  {
+    "repo": "BytedanceSpeech/seed-tts-eval",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2024-06-14T09:47:13Z",
+    "exists": true
+  },
+  {
+    "repo": "FunAudioLLM/CV3-Eval",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2025-08-25T02:43:21Z",
+    "exists": true
+  },
+  {
+    "repo": "vllm-project/vllm",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-20T21:06:44Z",
+    "exists": true
+  },
+  {
+    "repo": "sgl-project/sglang",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-20T21:59:38Z",
+    "exists": true
+  },
+  {
+    "repo": "zli12321/LHTB",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-03T20:50:30Z",
+    "exists": true
+  },
+  {
+    "repo": "higurashi-ai/Haru",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-07T15:35:08Z",
+    "exists": true
+  },
+  {
+    "repo": "vllm-project/vllm-omni",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-20T17:57:26Z",
+    "exists": true
+  },
+  {
+    "repo": "microsoft/VibeVoice",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 Microsoft\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"So",
+    "updated": "2026-10-08T05:29:28Z",
+    "exists": true
+  },
+  {
+    "repo": "LiuJF1226/Entity3R",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 Jinfeng Liu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"",
+    "updated": "2026-12-20T09:49:05Z",
+    "exists": true
+  },
+  {
+    "repo": "ymq2017/entitysam",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2025-07-13T17:13:44Z",
+    "exists": true
+  },
+  {
+    "repo": "nerfies/nerfies.github.io",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2022-12-17T03:35:16Z",
+    "exists": true
+  },
+  {
+    "repo": "WLuLi/AlphaAnything",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-30T08:00:08Z",
+    "exists": true
+  },
+  {
+    "repo": "amap-cvlab/ABot-World",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-14T17:35:11Z",
+    "exists": true
+  },
+  {
+    "repo": "inclusionAI/ling-cookbook",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-18T16:45:31Z",
+    "exists": true
+  },
+  {
+    "repo": "inclusionAI/Ming-Image",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 inclusionAI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"",
+    "updated": "2026-12-02T09:27:58Z",
+    "exists": true
+  },
+  {
+    "repo": "OpenMOSS/MOSS-ZETA",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-01T07:42:21Z",
+    "exists": true
+  },
+  {
+    "repo": "simple-icons/simple-icons",
+    "license_file": "master/LICENSE.md",
+    "license": "other",
+    "license_excerpt": "# CC0 1.0 Universal\n\n## Statement of Purpose\n\nThe laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon t",
+    "updated": "2026-12-17T13:47:21Z",
+    "exists": true
+  },
+  {
+    "repo": "kocasariumut/HeadAnything",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-11-24T06:57:28Z",
+    "exists": true
+  },
+  {
+    "repo": "facebookresearch/dinov3",
+    "license_file": "main/LICENSE.md",
+    "license": "other",
+    "license_excerpt": "# DINOv3 License\n\n*Last Updated: August 19, 2025*\n\n**\u201cAgreement\u201d** means the terms and conditions for use, reproduction, distribution and modification of the DINO Materials set for",
+    "updated": "2026-07-15T13:56:56Z",
+    "exists": true
+  },
+  {
+    "repo": "ShenhanQian/VHAP",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Attribution-NonCommercial-ShareAlike 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") i",
+    "updated": "2026-08-24T05:52:37Z",
+    "exists": true
+  },
+  {
+    "repo": "LizhenWangT/FaceVerse",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Copyright (c) 2022, Lizhen Wang, Zhiyuan Chen, Tao Yu, Chenguang Ma, Liang Li, Yebinliu\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmod",
+    "updated": "2024-12-19T16:05:14Z",
+    "exists": true
+  },
+  {
+    "repo": "facebookresearch/ava-256",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Attribution-NonCommercial 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") is not a law",
+    "updated": "2025-06-17T15:15:40Z",
+    "exists": true
+  },
+  {
+    "repo": "ScalingIntelligence/KernelBench",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2023 Anne Ouyang, Simon Guo, Azalia Mirhoseini\nScaling Intelligence Lab, Stanford University\n\nPermission is hereby granted, free of charge, to any person",
+    "updated": "2026-03-05T08:38:15Z",
+    "exists": true
+  },
+  {
+    "repo": "karpathy/nanoGPT",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2022 Andrej Karpathy\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (t",
+    "updated": "2025-11-12T19:52:34Z",
+    "exists": true
+  },
+  {
+    "repo": "White-YC/pixelmatte",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-28T07:02:53Z",
+    "exists": true
+  },
+  {
+    "repo": "MemTensor/MemT-1.0",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "# PolyForm Noncommercial License 1.0.0\n\n<https://polyformproject.org/licenses/noncommercial/1.0.0>\n\n## Acceptance\n\nIn order to get any license under these terms, you must agree\nto ",
+    "updated": "2026-11-20T09:36:15Z",
+    "exists": true
+  },
+  {
+    "repo": "Tencent/OmniEVIE",
+    "license_file": "main/LICENSE.txt",
+    "license": "Apache-2.0",
+    "license_excerpt": "Tencent is pleased to support the open source community by making OmniEVIE available.\n\nCopyright (C) 2026 Tencent. All rights reserved.\n\nThe code and models released under OmniEVIE",
+    "updated": "2026-12-01T00:36:55Z",
+    "exists": true
+  },
+  {
+    "repo": "meituan-longcat/LongCat-Video",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 Meituan\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Soft",
+    "updated": "2026-11-15T02:57:51Z",
+    "exists": true
+  },
+  {
+    "repo": "noahcao/FAB",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-29T18:48:22Z",
+    "exists": true
+  },
+  {
+    "repo": "noahcao/FAH",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-29T19:33:12Z",
+    "exists": true
+  },
+  {
+    "repo": "apple-aiml-research/ml-depth-pro-2",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Copyright (C) 2026 Apple Inc. All Rights Reserved.\n\nIMPORTANT:  This Apple software is supplied to you by Apple\nInc. (\"Apple\") in consideration of your agreement to the following\nt",
+    "updated": "2026-11-20T04:47:03Z",
+    "exists": true
+  },
+  {
+    "repo": "apple-aiml-research/ml-fastframes",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Copyright (C) 2026 Apple Inc. All Rights Reserved.\n\nDisclaimer: IMPORTANT: This Apple software is supplied to you by Apple Inc. (\"Apple\") in consideration of\nyour agreement to the ",
+    "updated": "2026-11-18T16:05:44Z",
+    "exists": true
+  },
+  {
+    "repo": "robbyant/lingbot-world-v2",
+    "license_file": "main/LICENSE.txt",
+    "license": "other",
+    "license_excerpt": "Attribution-NonCommercial-ShareAlike 4.0 International\n\n=======================================================================\n\nCreative Commons Corporation (\"Creative Commons\") i",
+    "updated": "2026-09-10T07:44:52Z",
+    "exists": true
+  },
+  {
+    "repo": "OpenVisionBanana/OpenVisionBanana",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Open Vision Banana\n\nThe released model weights are derived from FLUX.2 [klein] Base and are\ndistributed under the FLUX Non-Commercial License:\n\n    https://huggingface.co/black-for",
+    "updated": "2026-12-18T12:12:34Z",
+    "exists": true
+  },
+  {
+    "repo": "eliahuhorwitz/Academic-project-page-template",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2025-09-04T19:11:08Z",
+    "exists": true
+  },
+  {
+    "repo": "inworld-ai/voice-isolator",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-16T20:46:20Z",
+    "exists": true
+  },
+  {
+    "repo": "inworld-ai/sava",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-17T11:25:18Z",
+    "exists": true
+  },
+  {
+    "repo": "inworld-ai/tts",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 [Inworld AI]\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the ",
+    "updated": "2026-11-17T18:28:40Z",
+    "exists": true
+  },
+  {
+    "repo": "inworld-ai/open-tts-eval",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 Inworld AI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"S",
+    "updated": "2026-09-09T19:41:28Z",
+    "exists": true
+  },
+  {
+    "repo": "Carol-lyh/Jeveration",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-23T10:54:14Z",
+    "exists": true
+  },
+  {
+    "repo": "inclusionAI/Duo",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-18T14:24:14Z",
+    "exists": true
+  },
+  {
+    "repo": "lobehub/lobe-icons",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2023 LobeHub\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Soft",
+    "updated": "2026-12-11T16:55:32Z",
+    "exists": true
+  },
+  {
+    "repo": "RainBowLuoCS/Gamer",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-16T05:39:21Z",
+    "exists": true
+  },
+  {
+    "repo": "H-furkan/rediverse",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-24T19:12:14Z",
+    "exists": true
+  },
+  {
+    "repo": "yfChang-cv/MAVE",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 MAVE authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the ",
+    "updated": "2026-12-17T09:40:14Z",
+    "exists": true
+  },
+  {
+    "repo": "Bria-AI/ComfyUI-BRIA-API",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-06-02T08:48:50Z",
+    "exists": true
+  },
+  {
+    "repo": "Bria-AI/bria-skill",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-11-30T14:43:33Z",
+    "exists": true
+  },
+  {
+    "repo": "hao-ai-lab/FastVideo",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-09T06:38:56Z",
+    "exists": true
+  },
+  {
+    "repo": "fastvideo-project/dreamverse-harness",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 FastVideo Team, Hao AI Lab\nCopyright (c) 2026 DeepSeek\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this softwar",
+    "updated": "2026-12-17T01:04:14Z",
+    "exists": true
+  },
+  {
+    "repo": "deepseek-ai/deepseek-harness",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 DeepSeek\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Sof",
+    "updated": "2026-12-17T11:31:37Z",
+    "exists": true
+  },
+  {
+    "repo": "deepbeepmeep/WanGP",
+    "license_file": "main/LICENSE.txt",
+    "license": "other",
+    "license_excerpt": "WanGP Community License 2.0\n(for the WanGP / Wan2GP project)\n\nIMPORTANT: READ CAREFULLY. BY USING, COPYING, MODIFYING, OR\nDISTRIBUTING THE SOFTWARE, YOU AGREE TO THIS LICENSE.\n\nPLA",
+    "updated": "2026-12-20T17:42:31Z",
+    "exists": true
+  },
+  {
+    "repo": "Lightricks/LTX-Desktop",
+    "license_file": "main/LICENSE.txt",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-23T12:46:02Z",
+    "exists": true
+  },
+  {
+    "repo": "OpenSenseNova/SenseNova-Loop",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-02T11:03:12Z",
+    "exists": true
+  },
+  {
+    "repo": "maxwell-model/Maxwell-V1-Flash",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-25T04:07:20Z",
+    "exists": true
+  },
+  {
+    "repo": "BudgetAny/Budget3D",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 BudgetAny contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation f",
+    "updated": "2026-11-23T01:13:33Z",
+    "exists": true
+  },
+  {
+    "repo": "RetroUpgrade-YouTube/budget3d-webui",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 BudgetAny contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation f",
+    "updated": "2026-11-15T14:03:55Z",
+    "exists": true
+  },
+  {
+    "repo": "itsmetamike/reshoot-4d",
+    "license_file": "main/LICENSE",
+    "license": "GPL",
+    "license_excerpt": "                    GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Eve",
+    "updated": "2026-11-03T13:21:40Z",
+    "exists": true
+  },
+  {
+    "repo": "zju3dv/InfiniSplat",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "# Project Registration License (PRL) v1.0\n\nCopyright (c) 2026 ZJU3DV Group at Zhejiang University\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of t",
+    "updated": "2026-12-17T14:33:02Z",
+    "exists": true
+  },
+  {
+    "repo": "LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 LBH-123-AI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"S",
+    "updated": "2026-11-10T13:09:19Z",
+    "exists": true
+  },
+  {
+    "repo": "Zyphra/ZONOS3-Mini",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 Zyphra, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the ",
+    "updated": "2026-12-07T11:17:24Z",
+    "exists": true
+  },
+  {
+    "repo": "Robbyant/lingbot-touch",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-11T02:28:02Z",
+    "exists": true
+  },
+  {
+    "repo": "JohnYao93/flash-aloha",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 John Yao\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Sof",
+    "updated": "2026-11-23T10:18:46Z",
+    "exists": true
+  },
+  {
+    "repo": "Roblox/MPEG-Diffusion",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-03T22:35:26Z",
+    "exists": true
+  },
+  {
+    "repo": "meta-llama/llama",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "LLAMA 2 COMMUNITY LICENSE AGREEMENT\t\nLlama 2 Version Release Date: July 18, 2023\n\n\"Agreement\" means the terms and conditions for use, reproduction, distribution and \nmodification o",
+    "updated": "2025-01-26T21:42:26Z",
+    "exists": true
+  },
+  {
+    "repo": "speridlabs/iris-z-sdk",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-13T19:13:29Z",
+    "exists": true
+  },
+  {
+    "repo": "ifm-ai/PAN2",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-05T20:13:40Z",
+    "exists": true
+  },
+  {
+    "repo": "Lakonik/LakonLab",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright 2026 Hansheng Chen. All rights reserved.\n\n                                 Apache License\n                           Version 2.0, January 2004\n                        htt",
+    "updated": "2026-12-03T02:27:11Z",
+    "exists": true
+  },
+  {
+    "repo": "Lakonik/ComfyUI-piFlow",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright 2025 Hansheng Chen. All rights reserved.\n\n                                 Apache License\n                           Version 2.0, January 2004\n                        htt",
+    "updated": "2026-12-14T02:53:43Z",
+    "exists": true
+  },
+  {
+    "repo": "Roblox/PixVid",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-17T09:47:59Z",
+    "exists": true
+  },
+  {
+    "repo": "NVlabs/motionbricks",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\nThis code is dual-licensed with documentation/skills/assets under the CC-BY-4.0 AND source code under Apach",
+    "updated": "2026-10-23T18:27:32Z",
+    "exists": true
+  },
+  {
+    "repo": "NVlabs/GR00T-WholeBodyControl",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "================================================================================\nDUAL LICENSE NOTICE\n===============================================================================",
+    "updated": "2026-11-03T00:27:13Z",
+    "exists": true
+  },
+  {
+    "repo": "NVIDIA/soma-retargeter",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n\n                                 Apache License\n                           Version 2.0, January 2004\n     ",
+    "updated": "2026-10-01T16:31:06Z",
+    "exists": true
+  },
+  {
+    "repo": "speridlabs/idol-sdk",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-04T14:57:16Z",
+    "exists": true
+  },
+  {
+    "repo": "Tinaliu0123/scenebloom",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-10-28T16:39:22Z",
+    "exists": true
+  },
+  {
+    "repo": "KBRASK/UniAction",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-19T10:39:44Z",
+    "exists": true
+  },
+  {
+    "repo": "sahilmahendrakar/paradee",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-13T21:25:43Z",
+    "exists": true
+  },
+  {
+    "repo": "openai/math",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-20T01:19:35Z",
+    "exists": true
+  },
+  {
+    "repo": "Shuyun-Wang/MatAnyone-E",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "# S-Lab License 1.0  \n\nCopyright 2023 S-Lab\n\nRedistribution and use for non-commercial purpose in source and \nbinary forms, with or without modification, are permitted provided \nth",
+    "updated": "2026-12-19T13:14:40Z",
+    "exists": true
+  },
+  {
+    "repo": "Luo-Yihang/Mundo",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-06T06:21:17Z",
+    "exists": true
+  },
+  {
+    "repo": "NVIDIA-NeMo/Speech",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright (c) 2019-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n\n                                 Apache License\n                           Version 2.0, January 2004\n",
+    "updated": "2026-12-19T01:36:52Z",
+    "exists": true
+  },
+  {
+    "repo": "huggingface/transformers",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright 2018- The Hugging Face team. All rights reserved.\n\n                                 Apache License\n                           Version 2.0, January 2004\n                  ",
+    "updated": "2026-12-20T17:26:57Z",
+    "exists": true
+  },
+  {
+    "repo": "NVIDIA-NeMo/NeMo",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright (c) 2019-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n\n                                 Apache License\n                           Version 2.0, January 2004\n",
+    "updated": "2026-12-19T01:36:52Z",
+    "exists": true
+  },
+  {
+    "repo": "NVIDIA-NeMo/Automodel",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-20T08:34:44Z",
+    "exists": true
+  },
+  {
+    "repo": "NVIDIA/aistore",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2017 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software",
+    "updated": "2026-12-20T21:52:07Z",
+    "exists": true
+  },
+  {
+    "repo": "sgl-project/sglang-omni",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-20T18:15:10Z",
+    "exists": true
+  },
+  {
+    "repo": "Supra-3D/PhysAg3D",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 PhysAg3D Authors.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files ",
+    "updated": "2026-10-30T05:42:11Z",
+    "exists": true
+  },
+  {
+    "repo": "Edge0-AI/Audio8_TTS",
+    "license_file": "master/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-02T03:17:26Z",
+    "exists": true
+  },
+  {
+    "repo": "apexin-ai/Apex-35B-V1.0",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-10-29T20:35:51Z",
+    "exists": true
+  },
+  {
+    "repo": "DiffuSpace/Clover-35B-A3B-Preview",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-11T09:18:11Z",
+    "exists": true
+  },
+  {
+    "repo": "XHToken/Spark-X2.6",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-02T11:15:45Z",
+    "exists": true
+  },
+  {
+    "repo": "XHToken/llama.cpp",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2023-2026 The ggml authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation fi",
+    "updated": "2026-10-30T08:23:41Z",
+    "exists": true
+  },
+  {
+    "repo": "ggml-org/llama.cpp",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2023-2026 The ggml authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation fi",
+    "updated": "2026-12-20T21:53:37Z",
+    "exists": true
+  },
+  {
+    "repo": "mohdmahmodi/Spark-X2.6-1.7B-onnx-webgpu",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-10-31T03:14:52Z",
+    "exists": true
+  },
+  {
+    "repo": "XHToken/LlamaFactory",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DIST",
+    "updated": "2026-08-31T13:10:41Z",
+    "exists": true
+  },
+  {
+    "repo": "XHToken/Spark-plugin",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-10-29T03:32:55Z",
+    "exists": true
+  },
+  {
+    "repo": "Tencent/WeVisOne-VL",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Tencent is pleased to support the open source community by making WeVisOne-VL available.\n\nCopyright (C) 2026 Tencent.  All rights reserved. \n\n\nTerms of Apache-2.0:\n----------------",
+    "updated": "2026-11-24T07:27:57Z",
+    "exists": true
+  },
+  {
+    "repo": "Bria-AI/vgl",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 BRIA AI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Soft",
+    "updated": "2026-11-26T11:18:04Z",
+    "exists": true
+  },
+  {
+    "repo": "huggingface/carbon",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-01T06:34:32Z",
+    "exists": true
+  },
+  {
+    "repo": "huggingface/trl",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-20T06:49:07Z",
+    "exists": true
+  },
+  {
+    "repo": "hi3d-official/Hi3Dv1.0",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "# Hi3D Open License Agreement Version 1.0\n\n| Item | Details |\n| --- | --- |\n| Licensor | OCEANO HK HOLDING LIMITED |\n| Licensed Project | Hi3D V1.0 |\n| Version | Version 1.0 |\n| Da",
+    "updated": "2026-10-23T16:02:17Z",
+    "exists": true
+  },
+  {
+    "repo": "IGL-HKUST/PURE",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "Licensing scope: the MIT license below applies to the original PURE release\nand newly authored reference training utilities. Recovered model components\nretain their third-party ter",
+    "updated": "2026-10-19T13:14:50Z",
+    "exists": true
+  },
+  {
+    "repo": "Self-Evo/SelfEvo",
+    "license_file": "main/LICENSE.txt",
+    "license": "other",
+    "license_excerpt": "VGGT License\n\nv1 Last Updated: July 29, 2025\n\n\u201cAcceptable Use Policy\u201d means the Acceptable Use Policy, applicable to Research Materials, that is incorporated into this Agreement.\n\n",
+    "updated": "2026-04-10T10:29:59Z",
+    "exists": true
+  },
+  {
+    "repo": "inclusionAI/Ming-3.0-tts",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 inclusionAI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"",
+    "updated": "2026-11-19T09:30:22Z",
+    "exists": true
+  },
+  {
+    "repo": "jinlabneurogenomics/distributed_agent",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 Distributed Agents contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated docume",
+    "updated": "2026-10-24T00:30:42Z",
+    "exists": true
+  },
+  {
+    "repo": "ashemag/human-atlas",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 ashemag\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Soft",
+    "updated": "2026-09-06T23:35:01Z",
+    "exists": true
+  },
+  {
+    "repo": "rdi-berkeley/agents-last-exam",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-10-27T01:22:44Z",
+    "exists": true
+  },
+  {
+    "repo": "InternScience/Agents-A1",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-07T10:40:50Z",
+    "exists": true
+  },
+  {
+    "repo": "InternScience/MLEvolve",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright 2026 MLEvolve Team, Shanghai Artificial Intelligence Laboratory\n\n                                 Apache License\n                           Version 2.0, January 2004\n    ",
+    "updated": "2026-12-03T15:00:12Z",
+    "exists": true
+  },
+  {
+    "repo": "InternScience/Agents-K1",
+    "license": null,
+    "license_excerpt": "",
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "hao-ai-lab/hao-ai-lab.github.io",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-09T16:59:14Z",
+    "exists": true
+  },
+  {
+    "repo": "fishaudio/fish-speech",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "# FISH AUDIO COMMUNITY LICENSE AGREEMENT\n\n**Version 1.0 \u2014 Last Updated: October 13, 2026**\n\n## I. INTRODUCTION\n\nThis Agreement applies to any individual person or entity (\"You\", \"Y",
+    "updated": "2026-10-29T17:05:07Z",
+    "exists": true
+  },
+  {
+    "repo": "SkyworkAI/Matrix-Game",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "# MIT License\n\n# Copyright (c) 2025 SkyworkAI and contributors.\n\n# Permission is hereby granted, free of charge, to any person obtaining a copy\n# of this software and associated do",
+    "updated": "2026-10-29T02:26:28Z",
+    "exists": true
+  },
+  {
+    "repo": "Net-Maker/GaussiAnimate",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 GaussiAnimate authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation fi",
+    "updated": "2026-10-18T09:20:49Z",
+    "exists": true
+  },
+  {
+    "repo": "rabbityl/DeformingThings4D",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2022-10-18T15:06:21Z",
+    "exists": true
+  },
+  {
+    "repo": "isantesteban/vto-dataset",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2022-03-28T16:47:51Z",
+    "exists": true
+  },
+  {
+    "repo": "electronicarts/dem-bones",
+    "license_file": "master/LICENSE.md",
+    "license": "other",
+    "license_excerpt": "# BSD 3-Clause License\n\nCopyright (c) 2025 Electronic Arts Inc. All rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification, are permitted",
+    "updated": "2025-01-17T00:39:36Z",
+    "exists": true
+  },
+  {
+    "repo": "mosaichunk/MosaiChunk",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-10-12T21:30:03Z",
+    "exists": true
+  },
+  {
+    "repo": "TencentARC/Multics",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-26T08:57:41Z",
+    "exists": true
+  },
+  {
+    "repo": "OpenMOSS/MOSS-Image",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-01T14:45:59Z",
+    "exists": true
+  },
+  {
+    "repo": "ml-explore/mlx-lm",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright \u00a9 2023 Apple Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Sof",
+    "updated": "2026-12-16T23:56:09Z",
+    "exists": true
+  },
+  {
+    "repo": "ziplab/ATAS",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 The ATAS Authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (",
+    "updated": "2026-11-03T10:14:25Z",
+    "exists": true
+  },
+  {
+    "repo": "NVlabs/SoL-Pi",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of this software and associat",
+    "updated": "2026-12-18T11:27:11Z",
+    "exists": true
+  },
+  {
+    "repo": "NVlabs/kda",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\nThis code is dual-licensed with documentation/skills/assets under the CC-BY-4.0 AND source code under Apach",
+    "updated": "2026-10-19T06:05:09Z",
+    "exists": true
+  },
+  {
+    "repo": "humanfia/humanize2",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-20T07:30:28Z",
+    "exists": true
+  },
+  {
+    "repo": "mit-han-lab/kernel-design-agents",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\nThis code is dual-licensed with documentation/skills/assets under the CC-BY-4.0 AND source code under Apach",
+    "updated": "2026-10-19T06:05:09Z",
+    "exists": true
+  },
+  {
+    "repo": "NVIDIA-NeMo/Nemotron",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-18T21:05:24Z",
+    "exists": true
+  },
+  {
+    "repo": "NVIDIA-NeMo/RL",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-20T16:12:15Z",
+    "exists": true
+  },
+  {
+    "repo": "NVIDIA-NeMo/Gym",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n\n                                 Apache License\n                           Version 2.0, January 2004\n",
+    "updated": "2026-12-20T17:28:13Z",
+    "exists": true
+  },
+  {
+    "repo": "langchain-ai/deepagents",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) LangChain, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"S",
+    "updated": "2026-12-20T21:46:07Z",
+    "exists": true
+  },
+  {
+    "repo": "NVIDIA/Model-Optimizer",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-19T18:15:57Z",
+    "exists": true
+  },
+  {
+    "repo": "databricks-solutions/ai-runtime-cookbook",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-13T16:09:08Z",
+    "exists": true
+  },
+  {
+    "repo": "modelscope/ms-swift",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-18T13:05:47Z",
+    "exists": true
+  },
+  {
+    "repo": "HazyResearch/ncm",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 hermann kumbong\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (t",
+    "updated": "2026-12-07T02:07:07Z",
+    "exists": true
+  },
+  {
+    "repo": "WorldPlay2/WorldPlay2",
+    "license_file": "main/LICENSE.txt",
+    "license": "other",
+    "license_excerpt": "license: cc-by-nc-4.0",
+    "updated": "2026-10-07T00:10:16Z",
+    "exists": true
+  },
+  {
+    "repo": "yu1ut/MSFlow",
+    "license_file": "main/LICENSE.txt",
+    "license": "other",
+    "license_excerpt": "Creative Commons Legal Code\n\nCC0 1.0 Universal\n\n    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE\n    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT C",
+    "updated": "2026-10-12T10:48:29Z",
+    "exists": true
+  },
+  {
+    "repo": "amazon-science/ALoDLM",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Creative Commons Attribution-NonCommercial 4.0 International\n\n Creative Commons Corporation (\u201cCreative Commons\u201d) is not a law firm and does not provide legal services or legal advi",
+    "updated": "2026-10-08T19:49:32Z",
+    "exists": true
+  },
+  {
+    "repo": "spicylemonade/compensated-magnet-ledger",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "This repository contains two kinds of material, under two licenses.\n\n1. Code: everything under tools/ and reproduce/, every *.py and *.sh file under materials/, and docs/*.py\n   is",
+    "updated": "2026-10-05T02:35:53Z",
+    "exists": true
+  },
+  {
+    "repo": "Holiday-Robot/FlashDexRetarget",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 Holiday Robotics\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (",
+    "updated": "2026-11-23T05:06:56Z",
+    "exists": true
+  },
+  {
+    "repo": "speridlabs/iris-3b",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-10-15T07:33:19Z",
+    "exists": true
+  },
+  {
+    "repo": "amathislab/terra",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-10-09T16:51:23Z",
+    "exists": true
+  },
+  {
+    "repo": "amathislab/musclemimic",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-09-23T15:49:41Z",
+    "exists": true
+  },
+  {
+    "repo": "amathislab/Kinesis",
+    "license_file": "main/LICENSE.md",
+    "license": "other",
+    "license_excerpt": "# License\n\nBSD 3-Clause License\n\nCopyright (c) 2025 Mathis Group for Computational Neuroscience and AI, EPFL\nAll rights reserved.\n\nRedistribution and use in source and binary forms",
+    "updated": "2026-10-16T12:23:53Z",
+    "exists": true
+  },
+  {
+    "repo": "amathislab/musclemimic_models",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-09-11T15:29:49Z",
+    "exists": true
+  },
+  {
+    "repo": "MyoHub/myo_sim",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-11T00:38:00Z",
+    "exists": true
+  },
+  {
+    "repo": "inspatio/inspatio-world-v1.5",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-09-28T08:20:10Z",
+    "exists": true
+  },
+  {
+    "repo": "cactus-compute/cactus",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-20T00:36:32Z",
+    "exists": true
+  },
+  {
+    "repo": "fermionresearch/llama.cpp",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2023-2026 The ggml authors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation fi",
+    "updated": "2026-08-01T20:46:57Z",
+    "exists": true
+  },
+  {
+    "repo": "nv-tlabs/PixelUMM",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-10-02T01:51:45Z",
+    "exists": true
+  },
+  {
+    "repo": "Yzmblog/DMAD",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-18T00:40:42Z",
+    "exists": true
+  },
+  {
+    "repo": "ZeamoxWang/pdmd",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-10-08T04:05:04Z",
+    "exists": true
+  },
+  {
+    "repo": "Coral79/PAMI-Code",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Copyright (c) 2026 Chuqiao Li\n\nPlease read carefully the following terms and conditions and any accompanying documentation before you download and/or use this software and associat",
+    "updated": "2026-11-19T14:35:08Z",
+    "exists": true
+  },
+  {
+    "repo": "henrytsui000/Point2Part",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-18T06:20:38Z",
+    "exists": true
+  },
+  {
+    "repo": "allenai/ai2-scholarqa-lib",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-14T23:33:56Z",
+    "exists": true
+  },
+  {
+    "repo": "allenai/ai2-scholarqa-eval",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-03-12T20:55:25Z",
+    "exists": true
+  },
+  {
+    "repo": "allenai/olmo-core",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        https://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-16T03:09:38Z",
+    "exists": true
+  },
+  {
+    "repo": "VectorSpaceLab/AREX-2",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-17T06:03:41Z",
+    "exists": true
+  },
+  {
+    "repo": "TencentARC/WorldCrafter",
+    "license_file": "main/LICENSE.txt",
+    "license": "MIT",
+    "license_excerpt": "Tencent is pleased to support the community by making WorldCrafter available.\n\nCopyright (C) 2026 Tencent. All rights reserved.\n\nThe open-source software and/or model(s) included i",
+    "updated": "2026-12-17T08:53:14Z",
+    "exists": true
+  },
+  {
+    "repo": "black-forest-labs/flux-action",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-17T09:15:17Z",
+    "exists": true
+  },
+  {
+    "repo": "pacocoursey/next-themes",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2025-05-31T02:15:53Z",
+    "exists": true
+  },
+  {
+    "repo": "TencentARC/GAE-GeometricAutoEncoder",
+    "license_file": "main/LICENSE.txt",
+    "license": "MIT",
+    "license_excerpt": "Tencent is pleased to support the open source community by making \"Learning a Geometry-Native Latent Space for 3D-Consistent World Generation\" available. \n\nCopyright (C) 2026 Tence",
+    "updated": "2026-12-17T12:44:21Z",
+    "exists": true
+  },
+  {
+    "repo": "Contrastive-LM/CLM",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-28T02:27:27Z",
+    "exists": true
+  },
+  {
+    "repo": "paradigma-inc/limite-violetto",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-20T12:44:18Z",
+    "exists": true
+  },
+  {
+    "repo": "opengrep/opengrep",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "                  GNU LESSER GENERAL PUBLIC LICENSE\n                       Version 2.1, February 1999\n\n Copyright (C) 1991, 1999 Free Software Foundation, Inc.\n 51 Franklin Street,",
+    "updated": "2026-12-18T12:36:30Z",
+    "exists": true
+  },
+  {
+    "repo": "betterleaks/betterleaks",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 Zachary Rice\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the ",
+    "updated": "2026-12-20T04:18:11Z",
+    "exists": true
+  },
+  {
+    "repo": "turboderp-org/exllamav3",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 Turboderp\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"So",
+    "updated": "2026-12-19T23:19:17Z",
+    "exists": true
+  },
+  {
+    "repo": "0xSero/model-toolkit",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 0xSero\n\nPortions adapted from reap-bench: Copyright (c) 2026 MadeBy561\n\nPermission is hereby granted, free of charge, to any person obtaining a copy",
+    "updated": "2026-09-10T09:13:28Z",
+    "exists": true
+  },
+  {
+    "repo": "facebookresearch/vggt-omega",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "FAIR Noncommercial Research License\nv1 Last Updated: October 16, 2024\n\n\u201cAcceptable Use Policy\u201d means the FAIR Acceptable Use Policy, applicable to Research Materials, that is incor",
+    "updated": "2026-09-22T23:55:22Z",
+    "exists": true
+  },
+  {
+    "repo": "netease-youdao/Confucius4-R2T2",
+    "license_file": "master/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-17T12:03:06Z",
+    "exists": true
+  },
+  {
+    "repo": "zhengkid/Dream-RSI",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-10-23T18:30:23Z",
+    "exists": true
+  },
+  {
+    "repo": "cheng-haha/GPT-Policy",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "This source distribution is published for review and evaluation.\n\nNo license has been selected for redistribution or commercial use yet.\nUntil a project license is added, copyright",
+    "updated": "2026-10-12T11:56:34Z",
+    "exists": true
+  },
+  {
+    "repo": "typesafe-ai/system-one-adapter-python",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 TypeSafe AI\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"",
+    "updated": "2026-09-22T12:24:27Z",
+    "exists": true
+  },
+  {
+    "repo": "NandhaKishorM/laya",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-19T19:18:18Z",
+    "exists": true
+  },
+  {
+    "repo": "bespokelabsai/nimble",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-12-07T04:25:41Z",
+    "exists": true
+  },
+  {
+    "repo": "discourse/discourse",
+    "license_file": "main/LICENSE.txt",
+    "license": "GPL",
+    "license_excerpt": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street, Fifth Flo",
+    "updated": "2026-12-19T12:52:17Z",
+    "exists": true
+  },
+  {
+    "repo": "strukturag/libheif",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-10-26T11:16:56Z",
+    "exists": true
+  },
+  {
+    "repo": "PrismML-Eng/Bonsai-demo",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\r\n                           Version 2.0, January 2004\r\n                        http://www.apache.org/licenses/\r\n\r\n   TERMS AND CONDI",
+    "updated": "2026-12-11T02:16:05Z",
+    "exists": true
+  },
+  {
+    "repo": "Accio-Lab/Dressage",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-08-27T16:41:35Z",
+    "exists": true
+  },
+  {
+    "repo": "openclaw/openclaw",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 OpenClaw Foundation\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation file",
+    "updated": "2026-12-20T22:04:37Z",
+    "exists": true
+  },
+  {
+    "repo": "NousResearch/hermes-agent",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2025 Nous Research\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the",
+    "updated": "2026-12-20T20:27:29Z",
+    "exists": true
+  },
+  {
+    "repo": "Accio-Lab/occamy",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-09-21T20:33:38Z",
+    "exists": true
+  },
+  {
+    "repo": "Friedrich-M/UniMate",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 Linzhan Mou\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"",
+    "updated": "2026-10-08T02:52:24Z",
+    "exists": true
+  },
+  {
+    "repo": "videomimic-1/videomimic-1.github.io",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2025-11-25T00:29:37Z",
+    "exists": true
+  },
+  {
+    "repo": "AlayaLab/WorldSculpt",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "WorldSculpt \u2014 License\n=====================\n\nThis repository is licensed per component. A single blanket statement would be\nwrong: the `pixal3d/` directory is third-party code redi",
+    "updated": "2026-12-17T16:56:13Z",
+    "exists": true
+  },
+  {
+    "repo": "xiahongchi/Fire3D",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 Hongchi Xia\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"",
+    "updated": "2026-12-17T16:15:11Z",
+    "exists": true
+  },
+  {
+    "repo": "facebookresearch/efm3d",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-08T13:12:28Z",
+    "exists": true
+  },
+  {
+    "repo": "xiahongchi/HoloScene",
+    "license_file": "master/LICENSE.txt",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-12T01:49:57Z",
+    "exists": true
+  },
+  {
+    "repo": "deepseek-ai/DeepSeek-R1",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2023 DeepSeek\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Sof",
+    "updated": "2025-04-09T05:36:23Z",
+    "exists": true
+  },
+  {
+    "repo": "deepseek-ai/DeepSeek-V3",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2025-08-28T03:24:26Z",
+    "exists": true
+  },
+  {
+    "repo": "deepseek-ai/DeepSeek-Coder-V2",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2025-11-11T06:44:45Z",
+    "exists": true
+  },
+  {
+    "repo": "openai/NavierStokesAndEuler",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-09-10T13:40:53Z",
+    "exists": true
+  },
+  {
+    "repo": "showlab/Show-Harness",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-21T13:03:16Z",
+    "exists": true
+  },
+  {
+    "repo": "multimodal-art-projection/YuE",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-01T05:46:34Z",
+    "exists": true
+  },
+  {
+    "repo": "paulrosen/abcjs",
+    "license_file": "main/LICENSE.md",
+    "license": "MIT",
+    "license_excerpt": "Copyright (c) 2009-2026 Paul Rosen and Gregory Dyke\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation file",
+    "updated": "2026-11-18T17:24:43Z",
+    "exists": true
+  },
+  {
+    "repo": "map-yue2/map-yue2.github.io",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2026-09-29T16:14:03Z",
+    "exists": true
+  },
+  {
+    "repo": "hanyang9/UMR",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "Copyright (c) 2026 Hanyang Cao and UMR contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation file",
+    "updated": "2026-10-02T01:04:42Z",
+    "exists": true
+  },
+  {
+    "repo": "xbpeng/MimicKit",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-11-18T17:35:48Z",
+    "exists": true
+  },
+  {
+    "repo": "shunzh/project_website",
+    "license": null,
+    "license_excerpt": "",
+    "updated": "2025-04-14T22:27:49Z",
+    "exists": true
+  },
+  {
+    "repo": "fan-ziqi/robot_viewer",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-10-21T04:11:55Z",
+    "exists": true
+  },
+  {
+    "repo": "unitreerobotics/unifolm-wla",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-09-29T11:09:45Z",
+    "exists": true
+  },
+  {
+    "repo": "OpenBMB/MiniCPM",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-14T08:50:11Z",
+    "exists": true
+  },
+  {
+    "repo": "ziplab/Block3D",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "BLOCK3D DERIVATIVE WORK NOTICE\n\nLicensed Derivative:\nBlock3D and the training, inference, and evaluation source code distributed\nwith it.\n\nUpstream Licensed Artifact:\nCube3D-v0.1 a",
+    "updated": "2026-08-25T07:10:16Z",
+    "exists": true
+  },
+  {
+    "repo": "AlexanderTsui/AlexanderTsui.github.io",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "The MIT License (MIT)\n\nCopyright (c) 2016 Michael Rose\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation f",
+    "updated": "2026-12-20T00:25:43Z",
+    "exists": true
+  },
+  {
+    "repo": "yisuanwang/OVOW",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 OVOW authors\n\nScope: this MIT License applies only to code and documentation authored by the\nOVOW authors. It does not relicense third-party compone",
+    "updated": "2026-09-10T12:12:17Z",
+    "exists": true
+  },
+  {
+    "repo": "kvuong2711/fix-anything",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-08-25T18:19:27Z",
+    "exists": true
+  },
+  {
+    "repo": "buaacyw/code-world-model",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-08-27T17:06:30Z",
+    "exists": true
+  },
+  {
+    "repo": "xzf-thu/VoiceMem",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-09-14T06:01:07Z",
+    "exists": true
+  },
+  {
+    "repo": "NVlabs/FastGen",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-12-10T09:37:05Z",
+    "exists": true
+  },
+  {
+    "repo": "adityatelange/hugo-PaperMod",
+    "license_file": "master/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2020 nanxiaobei and adityatelange\nCopyright (c) 2021-2026 adityatelange\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof ",
+    "updated": "2026-12-20T13:45:52Z",
+    "exists": true
+  },
+  {
+    "repo": "lightseekorg/tokenspeed",
+    "license_file": "main/LICENSE",
+    "license": "MIT",
+    "license_excerpt": "MIT License\n\nCopyright (c) 2026 LightSeek Foundation <contact@lightseek.org>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and asso",
+    "updated": "2026-12-20T22:01:57Z",
+    "exists": true
+  },
+  {
+    "repo": "kvcache-ai/ktransformers",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-12-19T01:42:04Z",
+    "exists": true
+  },
+  {
+    "repo": "Tencent-Hunyuan/Hy4-preview",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Tencent is pleased to support the open source community by making Tencent Hy4 preview available. \n\nCopyright (C) 2026 Tencent.  All rights reserved. \n\nTencent Hy4 preview is licens",
+    "updated": "2026-08-28T12:48:34Z",
+    "exists": true
+  },
+  {
+    "repo": "tencent/AngelSlim",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "Tencent is pleased to support the open source community by making AngelSlim-model compression tools available. \n\nCopyright (C) 2025 Tencent.  All rights reserved. \n\nAngelSlim-model",
+    "updated": "2026-11-30T03:05:04Z",
+    "exists": true
+  },
+  {
+    "repo": "google-deepmind/orbit_sfm",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIO",
+    "updated": "2026-08-26T20:23:19Z",
+    "exists": true
+  },
+  {
+    "repo": "worldbench/DiffusionOPSD",
+    "license_file": "main/LICENSE",
+    "license": "Apache-2.0",
+    "license_excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITION",
+    "updated": "2026-11-25T16:27:15Z",
+    "exists": true
+  },
+  {
+    "repo": "Bria-AI/FIBO",
+    "license_file": "main/LICENSE",
+    "license": "other",
+    "license_excerpt": "Attribution-NonCommercial 4.0 International\r\n\r\n=======================================================================\r\n\r\nCreative Commons Corporation (\"Creative Commons\") is not a",
+    "updated": "2026-11-24T08:46:59Z",
+    "exists": true
+  }
+]

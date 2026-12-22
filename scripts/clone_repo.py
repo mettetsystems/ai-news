@@ -1,0 +1,265 @@
+#!/usr/bin/env python3
+"""Clone GitHub or Hugging Face repos into the local downloads folder."""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+import subprocess
+import urllib.request
+from pathlib import Path
+
+from settings import clone_dir
+from tokens import auth_headers, load_tokens
+
+UA = {"User-Agent": "ai-news-site/1.0"}
+
+ROOT = Path("/home/ojoseph/ai-news")
+DOWNLOADS = ROOT / "downloads"
+REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+
+
+def repo_from_url(url: str | None, host: str) -> str | None:
+    if not url:
+        return None
+    marker = f"{host}/"
+    if marker not in url:
+        return None
+    ident = url.split(marker, 1)[1].strip("/")
+    parts = [part for part in ident.split("/") if part]
+    if len(parts) < 2:
+        return None
+    repo = f"{parts[0]}/{parts[1]}"
+    return repo if REPO_RE.match(repo) else None
+
+
+def pull_target(item: dict) -> dict | None:
+    hf_repo = repo_from_url(item.get("huggingface_url"), "huggingface.co")
+    gh_repo = repo_from_url(item.get("github_url"), "github.com")
+    if item.get("download_url"):
+        download_hf = repo_from_url(item.get("download_url"), "huggingface.co")
+        download_gh = repo_from_url(item.get("download_url"), "github.com")
+        if download_hf:
+            return {"kind": "huggingface", "repo": download_hf}
+        if download_gh:
+            return {"kind": "github", "repo": download_gh}
+    if item.get("is_model") and hf_repo:
+        return {"kind": "huggingface", "repo": hf_repo}
+    if gh_repo:
+        return {"kind": "github", "repo": gh_repo}
+    if hf_repo:
+        return {"kind": "huggingface", "repo": hf_repo}
+    return None
+
+
+def destination(kind: str, repo: str, base: Path | None = None) -> Path:
+    owner, name = repo.split("/", 1)
+    return (base or clone_dir()) / kind / owner / name
+
+
+def zip_destination(kind: str, repo: str, base: Path | None = None) -> Path:
+    owner, name = repo.split("/", 1)
+    return (base or clone_dir()) / "zip" / kind / f"{owner}-{name}.zip"
+
+
+def _fetch_json(url: str):
+    req = urllib.request.Request(url, headers={**UA, "Accept": "application/json", **auth_headers(url)})
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return json.loads(resp.read().decode("utf-8", "replace"))
+
+
+def _choose_zip(names: list[str]) -> str | None:
+    zips = [name for name in names if name.lower().endswith(".zip")]
+    if not zips:
+        return None
+    preferred = [
+        name
+        for name in zips
+        if not any(skip in name.lower() for skip in ("dataset", "ablation", "tokenized"))
+    ]
+    pool = preferred or zips
+    modelish = [name for name in pool if "model" in name.lower()]
+    if modelish:
+        return sorted(modelish, key=lambda name: (name.count("/"), len(name), name))[0]
+    root = [name for name in pool if "/" not in name]
+    if root:
+        return sorted(root, key=lambda name: (len(name), name))[0]
+    return sorted(pool, key=lambda name: (name.count("/"), len(name), name))[0]
+
+
+def github_zip_url(repo: str) -> str:
+    try:
+        release = _fetch_json(f"https://api.github.com/repos/{repo}/releases/latest")
+        assets = release.get("assets") or []
+        zip_assets = [asset for asset in assets if str(asset.get("name") or "").lower().endswith(".zip")]
+        if zip_assets:
+            chosen = sorted(zip_assets, key=lambda asset: (0 if "model" in str(asset.get("name")).lower() else 1, asset.get("name") or ""))[0]
+            return chosen.get("browser_download_url") or chosen.get("url")
+    except Exception:
+        pass
+    return f"https://github.com/{repo}/archive/HEAD.zip"
+
+
+def github_zip_urls(repo: str) -> list[str]:
+    urls = []
+    primary = github_zip_url(repo)
+    urls.append(primary)
+    for branch in ("HEAD", "main", "master"):
+        candidate = f"https://github.com/{repo}/archive/refs/heads/{branch}.zip" if branch != "HEAD" else f"https://github.com/{repo}/archive/HEAD.zip"
+        if candidate not in urls:
+            urls.append(candidate)
+    return urls
+
+
+def huggingface_zip_url(repo: str) -> str | None:
+    try:
+        meta = _fetch_json(f"https://huggingface.co/api/models/{repo}")
+    except Exception:
+        return None
+    names = [str(row.get("rfilename") or "") for row in meta.get("siblings") or []]
+    chosen = _choose_zip(names)
+    if not chosen:
+        return None
+    return f"https://huggingface.co/{repo}/resolve/main/{chosen}"
+
+
+def resolve_zip_url(kind: str, repo: str) -> str | None:
+    if kind == "github":
+        return github_zip_url(repo)
+    if kind == "huggingface":
+        return huggingface_zip_url(repo)
+    return None
+
+
+def download_zip(kind: str, repo: str, url: str, base: Path | None = None) -> dict:
+    dest = zip_destination(kind, repo, base)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(".zip.part")
+    req = urllib.request.Request(url, headers={**UA, **auth_headers(url)})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as resp, tmp.open("wb") as handle:
+            while True:
+                chunk = resp.read(1024 * 256)
+                if not chunk:
+                    break
+                handle.write(chunk)
+        tmp.replace(dest)
+    except Exception:
+        if tmp.exists():
+            tmp.unlink()
+        raise
+    with dest.open("rb") as handle:
+        magic = handle.read(2)
+    if dest.stat().st_size < 4 or magic != b"PK":
+        dest.unlink(missing_ok=True)
+        raise RuntimeError(f"{url} did not return a zip file")
+    return {
+        "ok": True,
+        "kind": kind,
+        "repo": repo,
+        "path": str(dest),
+        "action": "downloaded",
+        "format": "zip",
+        "url": url,
+    }
+
+
+def _git_env(token: str | None) -> dict:
+    env = os.environ.copy()
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    if token:
+        env["GIT_CONFIG_COUNT"] = "1"
+        env["GIT_CONFIG_KEY_0"] = "http.extraHeader"
+        env["GIT_CONFIG_VALUE_0"] = f"Authorization: Bearer {token}"
+    return env
+
+
+def _run_git(args: list[str], token: str | None) -> None:
+    subprocess.run(args, check=True, env=_git_env(token), capture_output=True, text=True)
+
+
+def clone_github(repo: str, base: Path | None = None) -> dict:
+    if not REPO_RE.match(repo):
+        raise ValueError("invalid GitHub repo")
+    dest = destination("github", repo, base)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    token = load_tokens()["github_token"] or None
+    url = f"https://github.com/{repo}.git"
+    updating = dest.exists() and (dest / ".git").exists()
+    if dest.exists() and not updating:
+        raise RuntimeError(f"{dest} exists and is not a git checkout")
+
+    def run(auth_token: str | None) -> str:
+        if updating:
+            _run_git(["git", "-C", str(dest), "pull", "--ff-only"], auth_token)
+            return "updated"
+        if dest.exists():
+            raise RuntimeError(f"{dest} exists and is not a git checkout")
+        _run_git(["git", "clone", "--depth", "1", url, str(dest)], auth_token)
+        return "cloned"
+
+    try:
+        action = run(token)
+    except subprocess.CalledProcessError as exc:
+        if dest.exists() and not updating:
+            subprocess.run(["rm", "-rf", str(dest)], check=False)
+        if token:
+            try:
+                action = run(None)
+            except subprocess.CalledProcessError as retry_exc:
+                detail = (retry_exc.stderr or retry_exc.stdout or str(retry_exc)).strip()
+                raise RuntimeError(detail or f"git failed for {repo}") from retry_exc
+        else:
+            detail = (exc.stderr or exc.stdout or str(exc)).strip()
+            raise RuntimeError(detail or f"git failed for {repo}") from exc
+    return {"ok": True, "kind": "github", "repo": repo, "path": str(dest), "action": action}
+
+
+def download_huggingface(repo: str, base: Path | None = None) -> dict:
+    if not REPO_RE.match(repo):
+        raise ValueError("invalid Hugging Face repo")
+    dest = destination("huggingface", repo, base)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    existed = dest.exists() and any(dest.iterdir())
+    token = load_tokens()["huggingface_token"] or None
+    from huggingface_hub import snapshot_download
+
+    try:
+        snapshot_download(repo_id=repo, local_dir=str(dest), token=token)
+    except Exception:
+        if not token:
+            raise
+        snapshot_download(repo_id=repo, local_dir=str(dest), token=None)
+    action = "updated" if existed else "cloned"
+    return {"ok": True, "kind": "huggingface", "repo": repo, "path": str(dest), "action": action}
+
+
+def pull_repo(
+    kind: str,
+    repo: str,
+    base: Path | None = None,
+    prefer_zip: bool = False,
+    zip_only: bool = False,
+) -> dict:
+    if prefer_zip or zip_only:
+        zip_urls = github_zip_urls(repo) if kind == "github" else [resolve_zip_url(kind, repo)]
+        last_error = None
+        for zip_url in zip_urls:
+            if not zip_url:
+                continue
+            try:
+                return download_zip(kind, repo, zip_url, base)
+            except Exception as exc:  # noqa: BLE001
+                last_error = exc
+                continue
+        if zip_only:
+            detail = f": {last_error}" if last_error else ""
+            raise RuntimeError(
+                f"no zip file is available for {repo}{detail}. Use Pull repo to clone the directory."
+            )
+    if kind == "github":
+        return clone_github(repo, base)
+    if kind == "huggingface":
+        return download_huggingface(repo, base)
+    raise ValueError("kind must be github or huggingface")

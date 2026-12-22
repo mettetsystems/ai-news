@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Serve the local AI News Desk and persist tokens or clone repos."""
+
+from __future__ import annotations
+
+import json
+import sys
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import urlparse
+
+SCRIPTS = Path(__file__).resolve().parent
+ROOT = SCRIPTS.parent
+SITE = ROOT / "site"
+sys.path.insert(0, str(SCRIPTS))
+
+from clone_repo import pull_repo, pull_target  # noqa: E402
+from settings import clone_dir, load_settings, save_settings  # noqa: E402
+from tokens import save_tokens, token_status  # noqa: E402
+
+HOST = "127.0.0.1"
+PORT = 8765
+
+
+def load_items() -> list[dict]:
+    path = SITE / "data.json"
+    if not path.exists():
+        return []
+    payload = json.loads(path.read_text())
+    return payload.get("items") or []
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(SITE), **kwargs)
+
+    def log_message(self, format: str, *args) -> None:  # noqa: A003
+        sys.stderr.write("%s - %s\n" % (self.address_string(), format % args))
+
+    def _json(self, code: int, payload: dict) -> None:
+        body = json.dumps(payload).encode("utf-8")
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def _read_json(self) -> dict:
+        length = int(self.headers.get("Content-Length") or 0)
+        if length <= 0:
+            return {}
+        raw = self.rfile.read(length)
+        data = json.loads(raw.decode("utf-8"))
+        return data if isinstance(data, dict) else {}
+
+    def do_GET(self) -> None:  # noqa: N802
+        path = urlparse(self.path).path
+        if path == "/api/tokens":
+            self._json(200, {**token_status(), **load_settings(), "downloads": str(clone_dir())})
+            return
+        if path == "/api/settings":
+            self._json(200, load_settings())
+            return
+        if path == "/api/downloads":
+            items = []
+            downloads = clone_dir()
+            if downloads.exists():
+                for kind_dir in sorted(downloads.iterdir()):
+                    if not kind_dir.is_dir():
+                        continue
+                    for owner_dir in sorted(kind_dir.iterdir()):
+                        if not owner_dir.is_dir():
+                            continue
+                        for repo_dir in sorted(owner_dir.iterdir()):
+                            if repo_dir.is_dir():
+                                items.append(
+                                    {
+                                        "kind": kind_dir.name,
+                                        "repo": f"{owner_dir.name}/{repo_dir.name}",
+                                        "path": str(repo_dir),
+                                    }
+                                )
+            self._json(200, {"downloads": items, "path": str(downloads)})
+            return
+        super().do_GET()
+
+    def do_POST(self) -> None:  # noqa: N802
+        path = urlparse(self.path).path
+        try:
+            payload = self._read_json()
+        except json.JSONDecodeError:
+            self._json(400, {"ok": False, "error": "invalid JSON"})
+            return
+
+        if path == "/api/tokens":
+            status = save_tokens(
+                github_token=payload.get("github_token"),
+                huggingface_token=payload.get("huggingface_token"),
+                clear_github=bool(payload.get("clear_github")),
+                clear_huggingface=bool(payload.get("clear_huggingface")),
+            )
+            self._json(200, {"ok": True, **status, **load_settings(), "downloads": str(clone_dir())})
+            return
+
+        if path == "/api/settings":
+            try:
+                settings = save_settings(clone_dir=payload.get("clone_dir"))
+            except Exception as exc:  # noqa: BLE001
+                self._json(400, {"ok": False, "error": str(exc)})
+                return
+            self._json(200, {"ok": True, **settings})
+            return
+
+        if path == "/api/clone":
+            item = None
+            item_id = payload.get("i")
+            if item_id is not None:
+                item = next((row for row in load_items() if row.get("i") == item_id), None)
+            target = pull_target(item) if item else None
+            if not target and payload.get("kind") and payload.get("repo"):
+                target = {"kind": payload["kind"], "repo": payload["repo"]}
+                allowed = False
+                for row in load_items():
+                    candidate = pull_target(row)
+                    if candidate and candidate["kind"] == target["kind"] and candidate["repo"] == target["repo"]:
+                        allowed = True
+                        break
+                if not allowed:
+                    self._json(403, {"ok": False, "error": "repo is not in the current catalog"})
+                    return
+            if not target:
+                self._json(400, {"ok": False, "error": "no GitHub or Hugging Face repo for this card"})
+                return
+            try:
+                action = str(payload.get("action") or "").strip().lower()
+                if action not in {"zip", "clone"}:
+                    action = "zip" if item and item.get("download_url") else "clone"
+                result = pull_repo(
+                    target["kind"],
+                    target["repo"],
+                    clone_dir(),
+                    prefer_zip=action == "zip",
+                    zip_only=action == "zip",
+                )
+            except Exception as exc:  # noqa: BLE001
+                self._json(500, {"ok": False, "error": str(exc)})
+                return
+            self._json(200, result)
+            return
+
+        self._json(404, {"ok": False, "error": "not found"})
+
+
+def main() -> None:
+    destination = clone_dir()
+    server = ThreadingHTTPServer((HOST, PORT), Handler)
+    print(f"AI News Desk at http://{HOST}:{PORT}", flush=True)
+    print(f"Downloads go to {destination}", flush=True)
+    server.serve_forever()
+
+
+if __name__ == "__main__":
+    main()
