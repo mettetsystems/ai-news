@@ -7,7 +7,9 @@ import json
 import os
 import re
 import subprocess
+import tempfile
 import urllib.request
+import zipfile
 from pathlib import Path
 
 from settings import clone_dir
@@ -58,9 +60,24 @@ def destination(kind: str, repo: str, base: Path | None = None) -> Path:
     return (base or clone_dir()) / kind / owner / name
 
 
+def zip_folder(kind: str, repo: str, base: Path | None = None) -> Path:
+    owner, name = repo.split("/", 1)
+    return (base or clone_dir()) / "zip" / kind / f"{owner}-{name}"
+
+
 def zip_destination(kind: str, repo: str, base: Path | None = None) -> Path:
     owner, name = repo.split("/", 1)
-    return (base or clone_dir()) / "zip" / kind / f"{owner}-{name}.zip"
+    return zip_folder(kind, repo, base) / f"{owner}-{name}.zip"
+
+
+def write_summary(folder: Path, title: str | None, summary: str | None) -> Path:
+    folder.mkdir(parents=True, exist_ok=True)
+    path = folder / "summary.txt"
+    heading = (title or folder.name).strip()
+    body = (summary or "").strip()
+    text = f"{heading}\n\n{body}\n" if body else f"{heading}\n"
+    path.write_text(text, encoding="utf-8")
+    return path
 
 
 def _fetch_json(url: str):
@@ -132,9 +149,90 @@ def resolve_zip_url(kind: str, repo: str) -> str | None:
     return None
 
 
-def download_zip(kind: str, repo: str, url: str, base: Path | None = None) -> dict:
+def _zip_tree(source: Path, dest: Path) -> None:
+    tmp = dest.with_suffix(".zip.part")
+    try:
+        with zipfile.ZipFile(tmp, "w") as archive:
+            for path in sorted(source.rglob("*")):
+                if not path.is_file():
+                    continue
+                relative = path.relative_to(source)
+                if relative.parts and relative.parts[0] in {".cache", ".git"}:
+                    continue
+                compress = zipfile.ZIP_DEFLATED if path.stat().st_size < 1_000_000 else zipfile.ZIP_STORED
+                archive.write(path, relative.as_posix(), compress_type=compress)
+        tmp.replace(dest)
+    except Exception:
+        if tmp.exists():
+            tmp.unlink()
+        raise
+    with dest.open("rb") as handle:
+        magic = handle.read(2)
+    if dest.stat().st_size < 4 or magic != b"PK":
+        dest.unlink(missing_ok=True)
+        raise RuntimeError(f"{dest} is not a zip file")
+
+
+def pack_huggingface_zip(
+    repo: str,
+    base: Path | None = None,
+    title: str | None = None,
+    summary: str | None = None,
+) -> dict:
+    if not REPO_RE.match(repo):
+        raise ValueError("invalid Hugging Face repo")
+    folder = zip_folder("huggingface", repo, base)
+    dest = zip_destination("huggingface", repo, base)
+    folder.mkdir(parents=True, exist_ok=True)
+    tmp_root = (base or clone_dir()) / ".tmp"
+    tmp_root.mkdir(parents=True, exist_ok=True)
+    token = load_tokens()["huggingface_token"] or None
+    from huggingface_hub import snapshot_download
+
+    with tempfile.TemporaryDirectory(dir=tmp_root) as tmp:
+        snapshot_dir = Path(tmp) / "repo"
+        try:
+            snapshot_download(
+                repo_id=repo,
+                local_dir=str(snapshot_dir),
+                token=token,
+                ignore_patterns=[".cache/**", ".git/**"],
+            )
+        except Exception:
+            if not token:
+                raise
+            snapshot_download(
+                repo_id=repo,
+                local_dir=str(snapshot_dir),
+                token=None,
+                ignore_patterns=[".cache/**", ".git/**"],
+            )
+        _zip_tree(snapshot_dir, dest)
+    summary_path = write_summary(folder, title or repo, summary)
+    return {
+        "ok": True,
+        "kind": "huggingface",
+        "repo": repo,
+        "path": str(folder),
+        "file": str(dest),
+        "summary": str(summary_path),
+        "action": "downloaded",
+        "format": "zip",
+        "url": f"https://huggingface.co/{repo}",
+    }
+
+
+def download_zip(
+    kind: str,
+    repo: str,
+    url: str,
+    base: Path | None = None,
+    title: str | None = None,
+    summary: str | None = None,
+) -> dict:
+    folder = zip_folder(kind, repo, base)
     dest = zip_destination(kind, repo, base)
-    dest.parent.mkdir(parents=True, exist_ok=True)
+    folder.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_suffix(".zip.part")
     req = urllib.request.Request(url, headers={**UA, **auth_headers(url)})
     try:
@@ -154,11 +252,14 @@ def download_zip(kind: str, repo: str, url: str, base: Path | None = None) -> di
     if dest.stat().st_size < 4 or magic != b"PK":
         dest.unlink(missing_ok=True)
         raise RuntimeError(f"{url} did not return a zip file")
+    summary_path = write_summary(folder, title or repo, summary)
     return {
         "ok": True,
         "kind": kind,
         "repo": repo,
-        "path": str(dest),
+        "path": str(folder),
+        "file": str(dest),
+        "summary": str(summary_path),
         "action": "downloaded",
         "format": "zip",
         "url": url,
@@ -241,6 +342,8 @@ def pull_repo(
     base: Path | None = None,
     prefer_zip: bool = False,
     zip_only: bool = False,
+    title: str | None = None,
+    summary: str | None = None,
 ) -> dict:
     if prefer_zip or zip_only:
         zip_urls = github_zip_urls(repo) if kind == "github" else [resolve_zip_url(kind, repo)]
@@ -249,10 +352,15 @@ def pull_repo(
             if not zip_url:
                 continue
             try:
-                return download_zip(kind, repo, zip_url, base)
+                return download_zip(kind, repo, zip_url, base, title=title, summary=summary)
             except Exception as exc:  # noqa: BLE001
                 last_error = exc
                 continue
+        if kind == "huggingface":
+            try:
+                return pack_huggingface_zip(repo, base, title=title, summary=summary)
+            except Exception as exc:  # noqa: BLE001
+                last_error = exc
         if zip_only:
             detail = f": {last_error}" if last_error else ""
             raise RuntimeError(

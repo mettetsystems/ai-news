@@ -2,7 +2,7 @@
 
 A local site of AI projects, refreshed from the description sections of the top 50 AI news YouTube channels.
 
-Each project card includes a three-sentence summary. When a GitHub or Hugging Face page exists, the card links to it. Open-source models also get a Download button that saves a zip file. Pull repo clones the directory only when you ask for it, which keeps the default download smaller. News stays in a rolling six-month window. Downloadable models stay for up to two years.
+Each project card includes a three-sentence summary. When a GitHub or Hugging Face page exists, the card links to it. Open-source models also get a Download button that saves a zip file into a new folder, along with a `summary.txt` copy of the card summary. Hugging Face models use a published zip when one exists, otherwise the repo is packed into a zip. Pull repo clones the directory only when you ask for it, which keeps the default download smaller. News stays in a rolling six-month window. Downloadable models stay for up to two years.
 
 ## Update
 

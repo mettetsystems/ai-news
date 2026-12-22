@@ -125,6 +125,7 @@ class Handler(SimpleHTTPRequestHandler):
                     candidate = pull_target(row)
                     if candidate and candidate["kind"] == target["kind"] and candidate["repo"] == target["repo"]:
                         allowed = True
+                        item = row
                         break
                 if not allowed:
                     self._json(403, {"ok": False, "error": "repo is not in the current catalog"})
@@ -142,6 +143,8 @@ class Handler(SimpleHTTPRequestHandler):
                     clone_dir(),
                     prefer_zip=action == "zip",
                     zip_only=action == "zip",
+                    title=(item or {}).get("name"),
+                    summary=(item or {}).get("description"),
                 )
             except Exception as exc:  # noqa: BLE001
                 self._json(500, {"ok": False, "error": str(exc)})

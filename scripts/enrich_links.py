@@ -181,7 +181,7 @@ def enrich_item(item: dict, page: dict, hf_ids: set[str], hf_by_name: dict, gh_r
         if target["kind"] == "github":
             zip_url = f"https://github.com/{target['repo']}/archive/HEAD.zip"
         else:
-            zip_url = huggingface_zip_url(target["repo"])
+            zip_url = huggingface_zip_url(target["repo"]) or huggingface_url
         if zip_url:
             record["download_url"] = zip_url
             record["zip_url"] = zip_url
