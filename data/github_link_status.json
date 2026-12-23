@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T21:08:48.498200+00:00",
+  "updated": "2026-12-23T14:16:32.178535+00:00",
   "browser": "firefox-headless",
-  "checked": 476,
-  "live": 438,
+  "checked": 470,
+  "live": 440,
   "dead": 30,
-  "unknown": 8,
+  "unknown": 0,
   "results": {
     "https://github.com/NousResearch/hermes-agent": {
       "url": "https://github.com/NousResearch/hermes-agent",
@@ -4235,6 +4235,24 @@
       "title": "GitHub - hao-ai-lab/FastVideo: A unified inference and post-training framework for accelerated video generation. · GitHub",
       "final_url": "https://github.com/hao-ai-lab/FastVideo",
       "checked_at": "2026-12-22T21:08:48.401630+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/mattvideoproductions/Underglass": {
+      "url": "https://github.com/mattvideoproductions/Underglass",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - mattvideoproductions/Underglass: UNDERGLASS: one small jelly, one enormous cannonball. Unreal Engine 5.9 demo, MIT source. · GitHub",
+      "final_url": "https://github.com/mattvideoproductions/Underglass",
+      "checked_at": "2026-12-23T11:01:31.188963+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/anthropics/rattle": {
+      "url": "https://github.com/anthropics/rattle",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - anthropics/rattle · GitHub",
+      "final_url": "https://github.com/anthropics/rattle",
+      "checked_at": "2026-12-23T11:01:32.329080+00:00",
       "browser": "firefox-headless"
     }
   }

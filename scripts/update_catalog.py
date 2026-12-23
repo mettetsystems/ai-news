@@ -15,7 +15,7 @@ SCRIPTS = Path(__file__).resolve().parent
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
-from github_links import is_github_live, live_github_url
+from github_links import canonical_github_url, is_github_live, live_github_url, load_status
 from tokens import auth_headers
 from window import filter_videos
 
@@ -109,18 +109,87 @@ def is_mit_or_apache(license_name: str | None) -> bool:
     return value in {"mit", "apache-2.0", "apache 2.0", "apache-2"}
 
 
+def github_aliases(url: str | None) -> set[str]:
+    aliases = set()
+    canonical = canonical_github_url(url)
+    live = live_github_url(url)
+    for value in (url, canonical, live):
+        if not value:
+            continue
+        text = str(value).lower().rstrip("/")
+        aliases.add(text)
+        ident = canonical_github_url(value)
+        if ident:
+            aliases.add(ident.lower())
+            aliases.add(ident.rstrip("/").split("github.com/")[-1].lower())
+    status = load_status()
+    wanted = {(live or canonical or "").lower()}
+    for key, record in (status.get("results") or {}).items():
+        final = canonical_github_url((record or {}).get("final_url"))
+        original = canonical_github_url(key) or canonical_github_url((record or {}).get("url"))
+        if final and final.lower() in wanted and original:
+            aliases.update(github_aliases_basic(original))
+    return {alias for alias in aliases if alias}
+
+
+def github_aliases_basic(url: str | None) -> set[str]:
+    aliases = set()
+    canonical = canonical_github_url(url)
+    if not canonical:
+        return aliases
+    aliases.add(canonical.lower())
+    aliases.add(canonical.rstrip("/").split("github.com/")[-1].lower())
+    return aliases
+
+
+def item_keys(item: dict) -> set[str]:
+    keys = set()
+    for field in ("url", "github_url", "huggingface_url", "repo"):
+        value = item.get(field)
+        if not value:
+            continue
+        keys.add(str(value).lower().rstrip("/"))
+        if "github.com" in str(value).lower():
+            keys.update(github_aliases(value))
+    repo = item.get("repo")
+    if repo:
+        keys.add(str(repo).lower())
+        if item.get("huggingface_url") or "huggingface.co" in str(item.get("url") or "").lower():
+            keys.add(f"https://huggingface.co/{repo}".lower().rstrip("/"))
+        if item.get("github_url") or "github.com" in str(item.get("url") or "").lower():
+            keys.add(f"https://github.com/{repo}".lower().rstrip("/"))
+            keys.update(github_aliases(repo))
+            keys.update(github_aliases(item.get("github_url") or item.get("url")))
+    return {key for key in keys if key}
+
+
 def existing_keys(items: list[dict]) -> set[str]:
     keys = set()
     for item in items:
-        for field in ("url", "github_url", "huggingface_url", "repo"):
-            value = item.get(field)
-            if value:
-                keys.add(str(value).lower().rstrip("/"))
-        if item.get("repo"):
-            keys.add(item["repo"].lower())
-            keys.add(f"https://github.com/{item['repo']}".lower())
-            keys.add(f"https://huggingface.co/{item['repo']}".lower())
+        keys.update(item_keys(item))
     return keys
+
+
+def dedupe_items(items: list[dict]) -> list[dict]:
+    kept: list[dict] = []
+    index: dict[str, dict] = {}
+    for item in items:
+        keys = item_keys(item)
+        match = next((index[key] for key in keys if key in index), None)
+        if not match:
+            kept.append(item)
+            for key in keys:
+                index[key] = item
+            continue
+        mentions = match.setdefault("mentioned_in", [])
+        for mention in item.get("mentioned_in") or []:
+            if mention not in mentions:
+                mentions.append(mention)
+        if not match.get("github_url") and item.get("github_url"):
+            match["github_url"] = item["github_url"]
+        if not match.get("huggingface_url") and item.get("huggingface_url"):
+            match["huggingface_url"] = item["huggingface_url"]
+    return kept
 
 
 def next_index(items: list[dict]) -> int:
@@ -246,6 +315,10 @@ def attach_mentions(items: list[dict], videos: list[dict]) -> None:
             if not item and "/" in link:
                 ident = "/".join(link.rstrip("/").split("/")[-2:])
                 item = index.get(ident.lower())
+            if not item:
+                live = live_github_url(link)
+                if live:
+                    item = index.get(live.lower()) or index.get(live.rstrip("/").split("github.com/")[-1].lower())
             if item:
                 bucket = item.setdefault("mentioned_in", [])
                 if mention not in bucket:
@@ -281,7 +354,9 @@ def main() -> None:
 
     for (kind, link), mentions in grouped.items():
         ident = "/".join(link.split("/")[-2:]).lower()
-        if link.lower() in keys or ident in keys:
+        live = live_github_url(link) if kind == "gh" else None
+        live_ident = live.rstrip("/").split("github.com/")[-1].lower() if live else None
+        if link.lower() in keys or ident in keys or (live and live.lower() in keys) or (live_ident and live_ident in keys):
             continue
         if kind == "gh" and not is_github_live(link):
             print(f" skip dead GitHub {link}", flush=True)
@@ -292,6 +367,7 @@ def main() -> None:
             continue
         items.append(record)
         added.append(record["name"])
+        keys.update(item_keys(record))
         keys.add(link.lower())
         keys.add(ident)
         index += 1
@@ -322,6 +398,10 @@ def main() -> None:
         if github_url and not is_github_live(github_url):
             item["github_url"] = None
             print(f" strip dead GitHub {item.get('name')}: {github_url}", flush=True)
+    before = len(items)
+    items = dedupe_items(items)
+    if len(items) != before:
+        print(f" removed {before - len(items)} duplicate catalog items", flush=True)
     catalog_path.write_text(json.dumps(items, indent=2, ensure_ascii=False))
     print(f"catalog {len(items)} items, added {len(added)}")
     for name in added[:30]:

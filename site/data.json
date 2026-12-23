@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-22T14:15:02.715050+00:00",
+  "updated": "2026-12-23T14:16:31.968123+00:00",
   "channels_scanned": 50,
-  "videos_scanned": 675,
+  "videos_scanned": 786,
   "window": {
     "days": 180,
     "news_days": 180,
     "model_days": 730,
-    "start": "2026-06-25",
-    "end": "2026-12-22",
-    "model_start": "2024-12-22",
-    "videos": 675,
-    "model_videos": 675
+    "start": "2026-06-26",
+    "end": "2026-12-23",
+    "model_start": "2024-12-23",
+    "videos": 765,
+    "model_videos": 786
   },
   "counts": {
-    "total": 480,
-    "research": 119,
+    "total": 473,
+    "research": 114,
     "closed": 56,
-    "open": 305,
-    "downloadable": 131
+    "open": 303,
+    "downloadable": 128
   },
   "items": [
     {
@@ -486,27 +486,62 @@
       "active": true,
       "mit_or_apache": true,
       "description": "OpenAI Beal’s Conjecture is a mathematical preprint in OpenAI’s public math repository. It presents a machine-assisted argument about Beal’s conjecture and primes of order three. The write-up and supporting files are published in openai/math under Apache 2.0.",
-      "huggingface_url": null,
-      "github_url": "https://github.com/openai/math",
-      "is_model": false,
-      "download_url": null,
-      "pull": {
-        "kind": "github",
-        "repo": "openai/math"
-      }
-    },
-    {
-      "i": 25,
-      "name": "OpenAI Arithmetic Tensor Geometry",
-      "url": "https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026",
-      "title": "math/preprints/Arithmetic-tensor-geometry-December-11-2026 at main · openai/math · GitHub",
-      "category": "research",
-      "repo": "openai/math",
-      "license": "Apache-2.0",
-      "updated": "2026-12-20",
-      "active": true,
-      "mit_or_apache": true,
-      "description": "OpenAI Arithmetic Tensor Geometry is a mathematical preprint released in OpenAI’s public math repository. It develops an arithmetic-geometry argument with formal supporting materials. The files are published in openai/math under Apache 2.0.",
+      "mentioned_in": [
+        {
+          "channel": "AI Search",
+          "title": "Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS",
+          "url": "https://www.youtube.com/watch?v=_mWaFIeaLiU",
+          "published": "2026-12-20T03:28:55+00:00"
+        },
+        {
+          "channel": "AI Search",
+          "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
+          "url": "https://www.youtube.com/watch?v=QuMcMALeG8I",
+          "published": "2026-12-06T03:32:10+00:00"
+        },
+        {
+          "channel": "Brendan Dell",
+          "title": "The Most Hyped AI Math Breakthrough in History is a Brilliant Lie",
+          "url": "https://www.youtube.com/watch?v=b214h6jh6JA",
+          "published": "2026-12-01T16:08:47+00:00"
+        },
+        {
+          "channel": "AI Revolution",
+          "title": "OpenAI Just Nuked Math Again... Only 3 Problems Are LEFT",
+          "url": "https://www.youtube.com/watch?v=dzVDiVgF9XU",
+          "published": "2026-12-21T01:06:33+00:00"
+        },
+        {
+          "channel": "AI Revolution",
+          "title": "OpenAI Just Did It Again... Another $1 Million Math Problem CRACKED",
+          "url": "https://www.youtube.com/watch?v=E7i3sB5zvxE",
+          "published": "2026-12-17T01:07:09+00:00"
+        },
+        {
+          "channel": "AI Revolution",
+          "title": "OpenAI's AI Just Created Math That Humans Can't Understand... And It WORKS",
+          "url": "https://www.youtube.com/watch?v=lHpkLmgezHo",
+          "published": "2026-12-13T23:56:39+00:00"
+        },
+        {
+          "channel": "AI Revolution",
+          "title": "The AI Singularity Started In Math... Every Legendary Math Problem AI Solved This Month",
+          "url": "https://www.youtube.com/watch?v=-jmCKjpkvuI",
+          "published": "2026-12-09T23:29:50+00:00"
+        },
+        {
+          "channel": "AI Explained",
+          "title": "AI Labs Warn Race Makes Breach ‘Inevitable’",
+          "url": "https://www.youtube.com/watch?v=C4Sq3Rot8FU",
+          "published": "2026-10-12T22:52:31+00:00"
+        },
+        {
+          "channel": "Two Minute Papers",
+          "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+          "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+          "published": "2026-12-22T17:09:08+00:00"
+        }
+      ],
       "huggingface_url": null,
       "github_url": "https://github.com/openai/math",
       "is_model": false,
@@ -600,6 +635,26 @@
       "active": true,
       "mit_or_apache": true,
       "description": "DeepSeek-V4.1-Flash-1214 is DeepSeek’s open multimodal model for image and text understanding and generation. The 763B-parameter checkpoint is published on Hugging Face for download and local or hosted inference. The model card lists the MIT license.",
+      "mentioned_in": [
+        {
+          "channel": "AI Search",
+          "title": "Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS",
+          "url": "https://www.youtube.com/watch?v=_mWaFIeaLiU",
+          "published": "2026-12-20T03:28:55+00:00"
+        },
+        {
+          "channel": "AI Search",
+          "title": "Deepseek did it again!",
+          "url": "https://www.youtube.com/watch?v=1XM6xhu2R2I",
+          "published": "2026-12-18T03:28:32+00:00"
+        },
+        {
+          "channel": "Matthew Berman",
+          "title": "Open Source AI Just Got Scary Good",
+          "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
+          "published": "2026-12-16T15:46:13+00:00"
+        }
+      ],
       "huggingface_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "github_url": "https://github.com/deepseek-ai/deepseek-recipe",
       "is_model": true,
@@ -1608,27 +1663,6 @@
       "is_model": false,
       "download_url": null,
       "pull": null
-    },
-    {
-      "i": 76,
-      "name": "OpenAI Math — Exotic Four-Spheres",
-      "url": "https://github.com/openai/math/blob/main/history.md",
-      "title": "math/history.md at main · openai/math · GitHub",
-      "category": "research",
-      "repo": "openai/math",
-      "license": "Apache-2.0",
-      "updated": "2026-12-20",
-      "active": true,
-      "mit_or_apache": true,
-      "description": "OpenAI Math — Exotic Four-Spheres is a mathematical result documented in OpenAI’s public math history. It records a machine-assisted advance on exotic four-sphere constructions. The supporting materials live in openai/math under Apache 2.0.",
-      "huggingface_url": null,
-      "github_url": "https://github.com/openai/math",
-      "is_model": false,
-      "download_url": null,
-      "pull": {
-        "kind": "github",
-        "repo": "openai/math"
-      }
     },
     {
       "i": 77,
@@ -3016,6 +3050,14 @@
       "active": true,
       "mit_or_apache": true,
       "description": "SenseNova Loop 9B is SenseTime's open model that uses deeper computation for stronger reasoning. The public release provides the 9B checkpoint and related files. The release is published under Apache 2.0.",
+      "mentioned_in": [
+        {
+          "channel": "Sam Witteveen",
+          "title": "SenseNova Loop-9B: The In-Between Looped Model",
+          "url": "https://www.youtube.com/watch?v=UauJ9ELI0xQ",
+          "published": "2026-11-29T14:00:32+00:00"
+        }
+      ],
       "huggingface_url": null,
       "github_url": "https://github.com/OpenSenseNova/SenseNova-Loop",
       "is_model": true,
@@ -3404,27 +3446,6 @@
       }
     },
     {
-      "i": 156,
-      "name": "ACE Music v1",
-      "url": "https://acemusic.ai/acemusic-v1/",
-      "title": "ACE Music v1: #1 on AA’s Vocal Music Leaderboard",
-      "category": "open",
-      "repo": "ACE-Music/ACE-Music-V1-Flash",
-      "license": "other",
-      "updated": "2026-12-12",
-      "active": true,
-      "mit_or_apache": false,
-      "description": "ACE Music v1 is ACE Studio's vocal music generation model. It ranks first on Artificial Analysis's vocal music leaderboard and can create songs from ideas and lyrics. The public materials use a custom license rather than MIT or Apache 2.0.",
-      "huggingface_url": null,
-      "github_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "is_model": false,
-      "download_url": null,
-      "pull": {
-        "kind": "github",
-        "repo": "ACE-Music/ACE-Music-V1-Flash"
-      }
-    },
-    {
       "i": 157,
       "name": "MPEG-Diffusion",
       "url": "https://dennismenn.github.io/mpeg-diffusion/",
@@ -3444,24 +3465,6 @@
         "kind": "github",
         "repo": "Roblox/MPEG-Diffusion"
       }
-    },
-    {
-      "i": 158,
-      "name": "Muse Ember",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "title": "Muse Ember | Meta",
-      "category": "closed",
-      "repo": null,
-      "license": null,
-      "updated": null,
-      "active": false,
-      "mit_or_apache": false,
-      "description": "Muse Ember is Meta's hosted model for high-volume agent workflow execution. It is aimed at coding subtasks, tool calls, document summarization, and extraction. The model is a closed Meta product.",
-      "huggingface_url": null,
-      "github_url": null,
-      "is_model": false,
-      "download_url": null,
-      "pull": null
     },
     {
       "i": 159,
@@ -3804,27 +3807,6 @@
       }
     },
     {
-      "i": 175,
-      "name": "OpenAI scientific discoveries",
-      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
-      "title": "Working with academic communities to build scientific understanding | OpenAI",
-      "category": "research",
-      "repo": "openai/math",
-      "license": "Apache-2.0",
-      "updated": "2026-12-20",
-      "active": true,
-      "mit_or_apache": true,
-      "description": "This listing is OpenAI's note on working with academic communities to build scientific understanding. It shares model results on the Kakeya conjecture, the Exponential Time Hypothesis, and quantum chromodynamics. The supporting math materials are published in openai/math under Apache 2.0.",
-      "huggingface_url": null,
-      "github_url": "https://github.com/openai/math",
-      "is_model": false,
-      "download_url": null,
-      "pull": {
-        "kind": "github",
-        "repo": "openai/math"
-      }
-    },
-    {
       "i": 176,
       "name": "Anthropic S-1",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
@@ -3861,28 +3843,6 @@
       "pull": {
         "kind": "github",
         "repo": "Shuyun-Wang/MatAnyone-E"
-      }
-    },
-    {
-      "i": 178,
-      "name": "Open-H3-Regenerate-2K",
-      "url": "https://nvlabs.github.io/Sana/Open-H3-Regenerate-2K/",
-      "title": "Open-H3-Regenerate-2K: High-Resolution Video Refinement with Few-Step DiffusionA real clip is downsampled, resized back and encoded as the input latent; the original is encoded as the target latent.A ",
-      "category": "open",
-      "repo": "NVlabs/Sana",
-      "license": "Apache-2.0",
-      "updated": "2026-12-17",
-      "active": true,
-      "mit_or_apache": true,
-      "description": "Open-H3-Regenerate-2K is an open high-resolution video refinement model. It regenerates low-resolution H3 drafts into sharper video with a short diffusion pass. The code is released with NVIDIA’s Sana research repository under Apache 2.0.",
-      "huggingface_url": null,
-      "github_url": "https://github.com/NVlabs/Sana",
-      "is_model": true,
-      "download_url": "https://github.com/NVlabs/Sana/archive/HEAD.zip",
-      "zip_url": "https://github.com/NVlabs/Sana/archive/HEAD.zip",
-      "pull": {
-        "kind": "github",
-        "repo": "NVlabs/Sana"
       }
     },
     {
@@ -4209,36 +4169,6 @@
       "pull": {
         "kind": "huggingface",
         "repo": "XHToken/Spark-X2.6-1.7B"
-      }
-    },
-    {
-      "i": 196,
-      "name": "SenseNova-Loop 9B",
-      "url": "https://github.com/OpenSenseNova/SenseNova-Loop",
-      "title": "GitHub - OpenSenseNova/SenseNova-Loop · GitHub",
-      "category": "open",
-      "repo": "OpenSenseNova/SenseNova-Loop",
-      "license": "Apache-2.0",
-      "updated": "2026-12-02",
-      "active": true,
-      "mit_or_apache": true,
-      "description": "SenseNova-Loop 9B is the same SenseTime Loop 9B open model listed again from its GitHub repository. It uses deeper computation to improve reasoning. The public release is published under Apache 2.0.",
-      "mentioned_in": [
-        {
-          "channel": "Sam Witteveen",
-          "title": "SenseNova Loop-9B: The In-Between Looped Model",
-          "url": "https://www.youtube.com/watch?v=UauJ9ELI0xQ",
-          "published": "2026-11-29T14:00:32+00:00"
-        }
-      ],
-      "huggingface_url": null,
-      "github_url": "https://github.com/OpenSenseNova/SenseNova-Loop",
-      "is_model": true,
-      "download_url": "https://github.com/OpenSenseNova/SenseNova-Loop/archive/HEAD.zip",
-      "zip_url": "https://github.com/OpenSenseNova/SenseNova-Loop/archive/HEAD.zip",
-      "pull": {
-        "kind": "github",
-        "repo": "OpenSenseNova/SenseNova-Loop"
       }
     },
     {
@@ -4763,6 +4693,24 @@
       }
     },
     {
+      "i": 229,
+      "name": "Muse Wonder",
+      "url": "https://research.meta.ai/blog/muse-wonder",
+      "title": "Muse Wonder: A Frontier Model For Personal & Professional AI Agents",
+      "category": "closed",
+      "repo": null,
+      "license": null,
+      "updated": null,
+      "active": false,
+      "mit_or_apache": false,
+      "description": "Muse Wonder is Meta's frontier model for personal and professional agents. It uses Active Memory and Active Focus to keep track of goals at work and in life. The model is a closed Meta product.",
+      "huggingface_url": null,
+      "github_url": null,
+      "is_model": false,
+      "download_url": null,
+      "pull": null
+    },
+    {
       "i": 230,
       "name": "Muse Spark Open",
       "url": "https://research.meta.ai/blog/muse-spark-open",
@@ -4799,48 +4747,6 @@
       "pull": {
         "kind": "github",
         "repo": "ziplab/ATAS"
-      }
-    },
-    {
-      "i": 232,
-      "name": "InfiniSplat v2",
-      "url": "https://zju3dv.github.io/InfiniSplat2/",
-      "title": "InfiniSplat v2: Analyzing and Improving Feed-Forward 3DGS from Any Views",
-      "category": "research",
-      "repo": "zju3dv/InfiniSplat",
-      "license": "MIT",
-      "updated": "2026-12-17",
-      "active": true,
-      "mit_or_apache": true,
-      "description": "InfiniSplat v2 analyzes and improves feed-forward 3D Gaussian splatting from any views. The project page explains the method and shows reconstruction results. The public code is released under the MIT license.",
-      "huggingface_url": null,
-      "github_url": "https://github.com/zju3dv/InfiniSplat",
-      "is_model": false,
-      "download_url": null,
-      "pull": {
-        "kind": "github",
-        "repo": "zju3dv/InfiniSplat"
-      }
-    },
-    {
-      "i": 233,
-      "name": "StreamRender-H3",
-      "url": "https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/",
-      "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render",
-      "category": "research",
-      "repo": "NVlabs/Sana",
-      "license": "Apache-2.0",
-      "updated": "2026-12-17",
-      "active": true,
-      "mit_or_apache": true,
-      "description": "StreamRender-H3 lets a code game engine keep the world state while a two-step streaming MiniMax-H3 video model renders it in real time. The research page shows interactive coding worlds with streaming diffusion render. The public code is released with NVIDIA’s Sana repository under Apache 2.0.",
-      "huggingface_url": null,
-      "github_url": "https://github.com/NVlabs/Sana",
-      "is_model": true,
-      "download_url": null,
-      "pull": {
-        "kind": "github",
-        "repo": "NVlabs/Sana"
       }
     },
     {
@@ -5072,71 +4978,6 @@
       "pull": {
         "kind": "github",
         "repo": "google-deepmind/alphaprotein-novo"
-      }
-    },
-    {
-      "i": 249,
-      "name": "OpenAI math breakthroughs",
-      "url": "https://github.com/openai/math",
-      "title": "GitHub - openai/math · GitHub",
-      "category": "research",
-      "repo": "openai/math",
-      "license": "Apache-2.0",
-      "updated": "2026-12-20",
-      "active": true,
-      "mit_or_apache": true,
-      "description": "OpenAI math breakthroughs is the public collection of OpenAI’s machine-assisted mathematical preprints and formalizations. It gathers papers, Lean files, and supporting notes in one repository. The collection is published under Apache 2.0.",
-      "mentioned_in": [
-        {
-          "channel": "AI Search",
-          "title": "Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS",
-          "url": "https://www.youtube.com/watch?v=_mWaFIeaLiU",
-          "published": "2026-12-20T03:28:55+00:00"
-        },
-        {
-          "channel": "AI Search",
-          "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
-          "url": "https://www.youtube.com/watch?v=QuMcMALeG8I",
-          "published": "2026-12-06T03:32:10+00:00"
-        },
-        {
-          "channel": "Brendan Dell",
-          "title": "The Most Hyped AI Math Breakthrough in History is a Brilliant Lie",
-          "url": "https://www.youtube.com/watch?v=b214h6jh6JA",
-          "published": "2026-12-01T16:08:47+00:00"
-        },
-        {
-          "channel": "AI Revolution",
-          "title": "OpenAI Just Nuked Math Again... Only 3 Problems Are LEFT",
-          "url": "https://www.youtube.com/watch?v=dzVDiVgF9XU",
-          "published": "2026-12-21T01:06:33+00:00"
-        },
-        {
-          "channel": "AI Revolution",
-          "title": "OpenAI Just Did It Again... Another $1 Million Math Problem CRACKED",
-          "url": "https://www.youtube.com/watch?v=E7i3sB5zvxE",
-          "published": "2026-12-17T01:07:09+00:00"
-        },
-        {
-          "channel": "AI Revolution",
-          "title": "OpenAI's AI Just Created Math That Humans Can't Understand... And It WORKS",
-          "url": "https://www.youtube.com/watch?v=lHpkLmgezHo",
-          "published": "2026-12-13T23:56:39+00:00"
-        },
-        {
-          "channel": "AI Revolution",
-          "title": "The AI Singularity Started In Math... Every Legendary Math Problem AI Solved This Month",
-          "url": "https://www.youtube.com/watch?v=-jmCKjpkvuI",
-          "published": "2026-12-09T23:29:50+00:00"
-        }
-      ],
-      "huggingface_url": null,
-      "github_url": "https://github.com/openai/math",
-      "is_model": false,
-      "download_url": null,
-      "pull": {
-        "kind": "github",
-        "repo": "openai/math"
       }
     },
     {
@@ -5980,6 +5821,24 @@
       "pull": null
     },
     {
+      "i": 317,
+      "name": "Xiaomi realtime RL",
+      "url": "https://mimo.xiaomi.com/rl/",
+      "title": "mimo-v2.6 RL",
+      "category": "research",
+      "repo": null,
+      "license": null,
+      "updated": null,
+      "active": false,
+      "mit_or_apache": false,
+      "description": "This listing is Xiaomi's live dashboard of MiMo-V2.6 reinforcement-learning training metrics. It shows Pro and Flash run metrics from the trainer logs. It is a research and training report, not a packaged app.",
+      "huggingface_url": null,
+      "github_url": null,
+      "is_model": false,
+      "download_url": null,
+      "pull": null
+    },
+    {
       "i": 318,
       "name": "In context learning",
       "url": "https://cheng-haha.github.io/GPT-Policy/",
@@ -6270,48 +6129,6 @@
       "is_model": true,
       "download_url": null,
       "pull": null
-    },
-    {
-      "i": 338,
-      "name": "Deepseek v4.1 Flash",
-      "url": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
-      "title": "DeepSeek | Introducing DeepSeek-V4.1-Flash: smarter, faster, more efficient.",
-      "category": "open",
-      "repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "license": "MIT",
-      "updated": "2026-12-14",
-      "active": true,
-      "mit_or_apache": true,
-      "description": "DeepSeek-V4.1-Flash is DeepSeek's smaller architecture-family model with native visual understanding. It is designed for greater capability, faster inference, and higher throughput. The public checkpoint is released under the MIT license.",
-      "mentioned_in": [
-        {
-          "channel": "AI Search",
-          "title": "Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS",
-          "url": "https://www.youtube.com/watch?v=_mWaFIeaLiU",
-          "published": "2026-12-20T03:28:55+00:00"
-        },
-        {
-          "channel": "AI Search",
-          "title": "Deepseek did it again!",
-          "url": "https://www.youtube.com/watch?v=1XM6xhu2R2I",
-          "published": "2026-12-18T03:28:32+00:00"
-        },
-        {
-          "channel": "Matthew Berman",
-          "title": "Open Source AI Just Got Scary Good",
-          "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
-          "published": "2026-12-16T15:46:13+00:00"
-        }
-      ],
-      "huggingface_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "github_url": "https://github.com/deepseek-ai/DeepSeek-R1",
-      "is_model": true,
-      "download_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "zip_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "pull": {
-        "kind": "huggingface",
-        "repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
-      }
     },
     {
       "i": 339,
@@ -6913,7 +6730,7 @@
       "category": "open",
       "repo": "Comfy-Org/workflow_templates",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "workflow templates is a public GitHub project from Comfy-Org. The public source is available on GitHub under MIT. The repository documents how workflow templates is installed and used.",
@@ -7033,7 +6850,7 @@
       "category": "open",
       "repo": "NousResearch/hermes-agent",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "hermes-agent is a public GitHub project from NousResearch. The public source is available on GitHub. The repository documents how hermes-agent is installed and used.",
@@ -7177,7 +6994,7 @@
       "category": "open",
       "repo": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
       "license": "mit",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "DeepSeek-V4.1-Flash-1214-Uncensored is a public image-text-to-text release from OpenUncensored on Hugging Face. The weights are published on Hugging Face under mit. The model card describes how DeepSeek-V4.1-Flash-1214-Uncensored is meant to be used.",
@@ -7313,7 +7130,7 @@
       "category": "open",
       "repo": "ggml-org/llama.cpp",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "llama.cpp is a public GitHub project from ggml-org. The public source is available on GitHub under MIT. The repository documents how llama.cpp is installed and used.",
@@ -7451,6 +7268,12 @@
           "title": "StepFun Step 5 Is HERE – Does THIS Really Challenge DeepSeek?",
           "url": "https://www.youtube.com/watch?v=JarkfEBZtbw",
           "published": "2026-12-06T15:36:56+00:00"
+        },
+        {
+          "channel": "Bijan Bowen",
+          "title": "Claude Opus 5.6 Is INSANE – The BEST Results I've Ever Seen!",
+          "url": "https://www.youtube.com/watch?v=nQc3uZ7E3eI",
+          "published": "2026-12-22T16:20:35+00:00"
         },
         {
           "channel": "Bijan Bowen",
@@ -7627,7 +7450,7 @@
       "category": "open",
       "repo": "jesdga95/basalt",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Local inference engine optimized for NVIDIA Blackwell. basalt is a public GitHub project from jesdga95. The public source is available on GitHub under MIT.",
@@ -7831,7 +7654,7 @@
       "category": "open",
       "repo": "SamG-Coder/Fastback-GT",
       "license": null,
-      "updated": "2026-12-13",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "Interactive Fastback GT 3D viewer and reference comparison built with BlenderCLI. Fastback-GT is a public GitHub project from SamG-Coder. The public source is available on GitHub.",
@@ -7853,11 +7676,19 @@
       "category": "open",
       "repo": "harbor-framework/terminal-bench-science",
       "license": "Apache-2.0",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Terminal-Bench-Science: Evaluating AI agents on research workflows across scientific domains. terminal-bench-science is a public GitHub project from harbor-framework. The public source is available on GitHub under Apache-2.0.",
       "source": "youtube-description",
+      "mentioned_in": [
+        {
+          "channel": "AI Explained",
+          "title": "GPT 6 Astra, so good even OpenAI are worried",
+          "url": "https://www.youtube.com/watch?v=Spuza-KwTJ4",
+          "published": "2026-09-04T11:37:27+00:00"
+        }
+      ],
       "huggingface_url": null,
       "github_url": "https://github.com/harbor-framework/terminal-bench-science",
       "is_model": false,
@@ -7875,7 +7706,7 @@
       "category": "open",
       "repo": "scottstts/NeDO-Web-Sim",
       "license": "Apache-2.0",
-      "updated": "2026-12-12",
+      "updated": "2026-12-22",
       "active": true,
       "mit_or_apache": true,
       "description": "A 3D deformation simulation library compatible with any Three.js project built on NeDO, a drop-in neural simulation engine. NeDO-Web-Sim is a public GitHub project from scottstts. The public source is available on GitHub under Apache-2.0.",
@@ -7967,7 +7798,7 @@
       "category": "open",
       "repo": "storytold/photocraft",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust. photocraft is a public GitHub project from storytold. The public source is available on GitHub under Apache-2.0.",
@@ -8003,7 +7834,7 @@
       "category": "open",
       "repo": "radixark/miles",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Miles is an enterprise-facing reinforcement learning framework for LLM and VLM post-training, forked from and co-evolving with slime. miles is a public GitHub project from radixark. The public source is available on GitHub under Apache-2.0.",
@@ -8064,7 +7895,7 @@
       "category": "open",
       "repo": "NVIDIA/Megatron-LM",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "Framework for distributed pre-training and post-training of generative AI models. Megatron-LM is a public GitHub project from NVIDIA. The public source is available on GitHub.",
@@ -8249,6 +8080,14 @@
       "mit_or_apache": true,
       "description": "laya is a public text-classification release from convaiinnovations on Hugging Face. The weights are published on Hugging Face under apache-2.0. The model card describes how laya is meant to be used.",
       "source": "youtube-description",
+      "mentioned_in": [
+        {
+          "channel": "bycloud",
+          "title": "Decision Models: How Can A Model Be Better Without Generating Words?",
+          "url": "https://www.youtube.com/watch?v=OxD4MtEmP-k",
+          "published": "2026-10-02T18:56:45+00:00"
+        }
+      ],
       "huggingface_url": "https://huggingface.co/convaiinnovations/laya",
       "github_url": null,
       "is_model": true,
@@ -8272,6 +8111,14 @@
       "mit_or_apache": false,
       "description": "Batched single-token choice inference for open language models, compatible with TypeSafe. system-one is a public GitHub project from sgoedecke. The public source is available on GitHub.",
       "source": "youtube-description",
+      "mentioned_in": [
+        {
+          "channel": "bycloud",
+          "title": "Decision Models: How Can A Model Be Better Without Generating Words?",
+          "url": "https://www.youtube.com/watch?v=OxD4MtEmP-k",
+          "published": "2026-10-02T18:56:45+00:00"
+        }
+      ],
       "huggingface_url": null,
       "github_url": "https://github.com/sgoedecke/system-one",
       "is_model": true,
@@ -8295,6 +8142,14 @@
       "mit_or_apache": true,
       "description": "Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. SemIf-OpenJev is a public GitHub project from TheoLeeCJ.",
       "source": "youtube-description",
+      "mentioned_in": [
+        {
+          "channel": "bycloud",
+          "title": "Decision Models: How Can A Model Be Better Without Generating Words?",
+          "url": "https://www.youtube.com/watch?v=OxD4MtEmP-k",
+          "published": "2026-10-02T18:56:45+00:00"
+        }
+      ],
       "huggingface_url": null,
       "github_url": "https://github.com/TheoLeeCJ/SemIf-OpenJev",
       "is_model": false,
@@ -8462,7 +8317,7 @@
       "category": "open",
       "repo": "alphaXiv/OpenResearch",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Turn your coding agents into research agents. OpenResearch is a public GitHub project from alphaXiv. The public source is available on GitHub under MIT.",
@@ -8645,6 +8500,12 @@
           "title": "Claude Fable 5.2 just proves Anthropic is Ahead of the Curve",
           "url": "https://www.youtube.com/watch?v=8fNfcx25q24",
           "published": "2026-11-17T16:45:59+00:00"
+        },
+        {
+          "channel": "MattVidPro AI",
+          "title": "Claude Opus 5.6 Is a 3D Game Dev Genius",
+          "url": "https://www.youtube.com/watch?v=QaIkIWzN0Pg",
+          "published": "2026-12-22T23:52:49+00:00"
         }
       ],
       "huggingface_url": null,
@@ -8776,7 +8637,7 @@
       "category": "open",
       "repo": "coleam00/Archon",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable. Archon is a public GitHub project from coleam00.",
@@ -8854,7 +8715,7 @@
       "category": "open",
       "repo": "walidboulanouar/freefall",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "The 1 open-source alternative to OpenAI Skydive. Voice + screen agent for macOS that works with any model. freefall is a public GitHub project from walidboulanouar.",
@@ -8950,7 +8811,7 @@
       "category": "open",
       "repo": "inngest/inngest",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "The leading workflow orchestration platform. Run stateful step functions and AI workflows on serverless, servers, or the edge. inngest is a public GitHub project from inngest.",
@@ -9481,7 +9342,7 @@
       "category": "open",
       "repo": "perplexity-ai/hydra-1-flash",
       "license": "mit",
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "active": true,
       "mit_or_apache": true,
       "description": "hydra-1-flash is a public text-generation release from perplexity-ai on Hugging Face. The weights are published on Hugging Face under mit. The model card describes how hydra-1-flash is meant to be used.",
@@ -9512,7 +9373,7 @@
       "category": "open",
       "repo": "perplexityai/hydra",
       "license": "Apache-2.0",
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "active": true,
       "mit_or_apache": true,
       "description": "An asynchronous multi-agent reinforcement learning system for research. hydra is a public GitHub project from perplexityai. The public source is available on GitHub under Apache-2.0.",
@@ -9665,7 +9526,7 @@
       "category": "open",
       "repo": "docling-project/docling",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "docling is a public GitHub project from docling-project. The public source is available on GitHub under MIT. The repository documents how docling is installed and used.",
@@ -10038,7 +9899,7 @@
       "category": "open",
       "repo": "heygen-com/hyperframes",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. hyperframes is a public GitHub project from heygen-com. The public source is available on GitHub under Apache-2.0.",
@@ -10129,7 +9990,7 @@
       "category": "open",
       "repo": "mattpocock/skills",
       "license": "MIT",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "skills is a public GitHub project from mattpocock. The public source is available on GitHub under MIT. The repository documents how skills is installed and used.",
@@ -10376,7 +10237,7 @@
       "category": "open",
       "repo": "nvdriver/nvdriver",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility. nvdriver is a public GitHub project from nvdriver. The public source is available on GitHub under MIT.",
@@ -10441,6 +10302,14 @@
       "mit_or_apache": false,
       "description": "Mistral-Medium-3.5-128B is a public model release from mistralai on Hugging Face. The weights are published on Hugging Face under other. The model card describes how Mistral-Medium-3.5-128B is meant to be used.",
       "source": "youtube-description",
+      "mentioned_in": [
+        {
+          "channel": "Ai Flux",
+          "title": "Mistral Medium 3.5: NEW Powerful Agentic Local AI, Beats Qwen 3.6? 3090?",
+          "url": "https://www.youtube.com/watch?v=ng_ZAm1Ctxc",
+          "published": "2026-04-29T22:00:52+00:00"
+        }
+      ],
       "huggingface_url": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
       "github_url": null,
       "is_model": true,
@@ -10459,7 +10328,7 @@
       "category": "open",
       "repo": "BitterSecurity/Decepticon",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Decepticon is a public GitHub project from BitterSecurity. The public source is available on GitHub under Apache-2.0. The repository documents how Decepticon is installed and used.",
@@ -10525,7 +10394,7 @@
       "category": "open",
       "repo": "mksglu/context-mode",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents.",
@@ -10585,7 +10454,7 @@
       "category": "open",
       "repo": "langbot-app/LangBot",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica. LangBot is a public GitHub project from langbot-app. The public source is available on GitHub under Apache-2.0.",
@@ -10621,7 +10490,7 @@
       "category": "open",
       "repo": "Ray-lea/Argus",
       "license": "AGPL-3.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. Argus is a public GitHub project from Ray-lea. The public source is available on GitHub under AGPL-3.0.",
@@ -10651,7 +10520,7 @@
       "category": "open",
       "repo": "zed-industries/gpui",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. gpui is a public GitHub project from zed-industries. The public source is available on GitHub.",
@@ -10681,7 +10550,7 @@
       "category": "open",
       "repo": "shanraisshan/claude-code-best-practice",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "from vibe coding to agentic engineering - practice makes claude perfect. claude-code-best-practice is a public GitHub project from shanraisshan. The public source is available on GitHub under MIT.",
@@ -10711,7 +10580,7 @@
       "category": "open",
       "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. PathOfBuilding-PoE2 is a public GitHub project from PathOfBuildingCommunity.",
@@ -10741,7 +10610,7 @@
       "category": "open",
       "repo": "magnitudedev/magnitude",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. magnitude is a public GitHub project from magnitudedev.",
@@ -10807,7 +10676,7 @@
       "category": "open",
       "repo": "SakanaAI/SakanaCode",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs. SakanaCode is a public GitHub project from SakanaAI.",
@@ -10837,7 +10706,7 @@
       "category": "open",
       "repo": "anshpay/simbox",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "simbox is a public GitHub project from anshpay. The public source is available on GitHub under MIT. The repository documents how simbox is installed and used.",
@@ -10867,7 +10736,7 @@
       "category": "open",
       "repo": "rokartur/rscode",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "rscode is a public GitHub project from rokartur. The public source is available on GitHub under Apache-2.0. The repository documents how rscode is installed and used.",
@@ -10957,7 +10826,7 @@
       "category": "open",
       "repo": "agentnativeinc/v2",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Version control for video projects made with coding agents. v2 is a public GitHub project from agentnativeinc. The public source is available on GitHub under MIT.",
@@ -11030,7 +10899,7 @@
       "category": "open",
       "repo": "altic-dev/FluidVoice",
       "license": "GPL-3.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! FluidVoice is a public GitHub project from altic-dev.",
@@ -11060,7 +10929,7 @@
       "category": "open",
       "repo": "toeverything/AFFiNE",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. AFFiNE is a public GitHub project from toeverything.",
@@ -11090,7 +10959,7 @@
       "category": "open",
       "repo": "nyllon-software/SignuDoc",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Open-source document signature platform. SignuDoc is a public GitHub project from nyllon-software. The public source is available on GitHub under MIT.",
@@ -11120,7 +10989,7 @@
       "category": "open",
       "repo": "google-deepmind/mujoco",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "mujoco is a public GitHub project from google-deepmind. The public source is available on GitHub under Apache-2.0. The repository documents how mujoco is installed and used.",
@@ -11150,7 +11019,7 @@
       "category": "open",
       "repo": "agent0ai/agent-zero",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "agent-zero is a public GitHub project from agent0ai. The public source is available on GitHub. The repository documents how agent-zero is installed and used.",
@@ -11180,7 +11049,7 @@
       "category": "open",
       "repo": "block/buzz",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "buzz is a public GitHub project from block. The public source is available on GitHub under Apache-2.0. The repository documents how buzz is installed and used.",
@@ -11210,7 +11079,7 @@
       "category": "open",
       "repo": "elie222/rakazo",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "rakazo is a public GitHub project from elie222. The public source is available on GitHub under Apache-2.0. The repository documents how rakazo is installed and used.",
@@ -11246,7 +11115,7 @@
       "category": "open",
       "repo": "milind-soni/OpenMausBot",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use. OpenMausBot is a public GitHub project from milind-soni. The public source is available on GitHub under Apache-2.0.",
@@ -11276,7 +11145,7 @@
       "category": "open",
       "repo": "thesysdev/openui",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "openui is a public GitHub project from thesysdev. The public source is available on GitHub under MIT. The repository documents how openui is installed and used.",
@@ -11306,7 +11175,7 @@
       "category": "open",
       "repo": "Niko1221/Strata",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. Strata is a public GitHub project from Niko1221.",
@@ -11396,7 +11265,7 @@
       "category": "open",
       "repo": "jundot/omlx",
       "license": "Apache-2.0",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar. omlx is a public GitHub project from jundot. The public source is available on GitHub under Apache-2.0.",
@@ -11427,7 +11296,7 @@
       "category": "open",
       "repo": "Infisical/infisical",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. infisical is a public GitHub project from Infisical. The public source is available on GitHub.",
@@ -11487,7 +11356,7 @@
       "category": "open",
       "repo": "vshulcz/deja-vu",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search. deja-vu is a public GitHub project from vshulcz.",
@@ -11547,7 +11416,7 @@
       "category": "open",
       "repo": "jacobcowanr/InfinityKeys",
       "license": "MIT",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Local AI gateway and encrypted API key vault. One key for coding agents, automatic LLM provider failover, Ollama and MCP. InfinityKeys is a public GitHub project from jacobcowanr.",
@@ -11698,7 +11567,7 @@
       "category": "open",
       "repo": "elie222/inbox-zero",
       "license": null,
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast. inbox-zero is a public GitHub project from elie222.",
@@ -11728,7 +11597,7 @@
       "category": "open",
       "repo": "elie222/botdirectory.ai",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai. botdirectory.ai is a public GitHub project from elie222. The public source is available on GitHub under MIT.",
@@ -11788,7 +11657,7 @@
       "category": "open",
       "repo": "bilawalsidhu/gods-eye-view",
       "license": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": false,
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. gods-eye-view is a public GitHub project from bilawalsidhu.",
@@ -11818,7 +11687,7 @@
       "category": "open",
       "repo": "pingdotgg/t3code",
       "license": "MIT",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "active": true,
       "mit_or_apache": true,
       "description": "The best way to control Claude Code, Codex and more from any computer or phone. t3code is a public GitHub project from pingdotgg. The public source is available on GitHub under MIT.",
@@ -11992,6 +11861,66 @@
       "pull": {
         "kind": "huggingface",
         "repo": "LoyalAI/Pack-of-Pups"
+      }
+    },
+    {
+      "i": 533,
+      "name": "Underglass",
+      "url": "https://github.com/mattvideoproductions/Underglass",
+      "title": "Underglass",
+      "category": "open",
+      "repo": "mattvideoproductions/Underglass",
+      "license": "MIT",
+      "updated": "2026-12-22",
+      "active": true,
+      "mit_or_apache": true,
+      "description": "UNDERGLASS: one small jelly, one enormous cannonball. Underglass is a public GitHub project from mattvideoproductions. The public source is available on GitHub under MIT.",
+      "source": "youtube-description",
+      "mentioned_in": [
+        {
+          "channel": "MattVidPro AI",
+          "title": "Claude Opus 5.6 Is a 3D Game Dev Genius",
+          "url": "https://www.youtube.com/watch?v=QaIkIWzN0Pg",
+          "published": "2026-12-22T23:52:49+00:00"
+        }
+      ],
+      "huggingface_url": null,
+      "github_url": "https://github.com/mattvideoproductions/Underglass",
+      "is_model": false,
+      "download_url": null,
+      "pull": {
+        "kind": "github",
+        "repo": "mattvideoproductions/Underglass"
+      }
+    },
+    {
+      "i": 534,
+      "name": "rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "title": "rattle",
+      "category": "open",
+      "repo": "anthropics/rattle",
+      "license": "Apache-2.0",
+      "updated": "2026-12-17",
+      "active": true,
+      "mit_or_apache": true,
+      "description": "Not maintained and not accepting contributions. [!WARNING] Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. rattle is a public GitHub project from anthropics.",
+      "source": "youtube-description",
+      "mentioned_in": [
+        {
+          "channel": "Sam Witteveen",
+          "title": "Rattle - Anthropic's NEW Language for Verification",
+          "url": "https://www.youtube.com/watch?v=kh-JRyFcs60",
+          "published": "2026-12-22T15:00:20+00:00"
+        }
+      ],
+      "huggingface_url": null,
+      "github_url": "https://github.com/anthropics/rattle",
+      "is_model": false,
+      "download_url": null,
+      "pull": {
+        "kind": "github",
+        "repo": "anthropics/rattle"
       }
     }
   ]
