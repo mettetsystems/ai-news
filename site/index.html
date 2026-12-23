@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AI News Desk</title>
-    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="styles.css?v=6" />
   </head>
   <body>
     <header class="top">
@@ -14,7 +14,8 @@
         <p class="lede">
           Each project has a three-sentence summary, a GitHub or Hugging Face
           link when one exists, and a Download button for open-source models that saves a zip file
-          into a new folder with the same summary. Pull repo clones the directory only when you ask for it.
+          into a new folder with the same summary. Interrupted downloads can be recovered and resumed.
+          Pull repo clones the directory only when you ask for it.
           News stays in a rolling six-month window, and downloadable models stay for up to two years.
         </p>
         <p class="meta" id="status">Loading catalog…</p>
@@ -54,6 +55,19 @@
         <p class="meta" id="token-status">Checking saved tokens…</p>
       </section>
 
+      <section class="recovery" aria-label="Download recovery">
+        <h2>Download recovery</h2>
+        <p class="hint">
+          Resume interrupted zip downloads and Hugging Face packs, move loose zip files into their
+          folders, and restore missing <code>summary.txt</code> files.
+        </p>
+        <p class="meta" id="recovery-status">Checking downloads…</p>
+        <div id="recovery-list"></div>
+        <div class="token-actions">
+          <button type="button" id="recover-all">Recover incomplete downloads</button>
+        </div>
+      </section>
+
       <section class="controls" aria-label="Filters">
         <label class="search">
           <span>Search</span>
@@ -71,6 +85,6 @@
       <section class="grid" id="grid"></section>
     </main>
 
-    <script src="app.js?v=8"></script>
+    <script src="app.js?v=9"></script>
   </body>
 </html>

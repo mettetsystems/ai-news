@@ -74,16 +74,33 @@ input,
   font-size: 14px;
 }
 
-.tokens {
+.tokens,
+.recovery {
   margin: 28px 0 8px;
   padding: 18px;
   border: 1px solid var(--line);
   background: var(--card);
 }
 
-.tokens h2 {
+.tokens h2,
+.recovery h2 {
   margin: 0 0 8px;
   font-size: 22px;
+}
+
+.recovery-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.recovery-item p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .hint {

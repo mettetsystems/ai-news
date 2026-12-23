@@ -10,6 +10,9 @@ const tokenStatus = document.getElementById("token-status");
 const clearTokens = document.getElementById("clear-tokens");
 const cloneForm = document.getElementById("clone-form");
 const cloneDir = document.getElementById("clone-dir");
+const recoveryStatus = document.getElementById("recovery-status");
+const recoveryList = document.getElementById("recovery-list");
+const recoverAll = document.getElementById("recover-all");
 
 let items = [];
 let filter = "all";
@@ -57,6 +60,77 @@ async function refreshTokenStatus() {
   }
 }
 
+function formatBytes(value) {
+  const size = Number(value) || 0;
+  if (size < 1024) return `${size} B`;
+  if (size < 1024 ** 2) return `${(size / 1024).toFixed(1)} KB`;
+  if (size < 1024 ** 3) return `${(size / 1024 ** 2).toFixed(1)} MB`;
+  return `${(size / 1024 ** 3).toFixed(1)} GB`;
+}
+
+async function refreshRecovery() {
+  try {
+    const res = await fetch("/api/recovery");
+    if (!res.ok) throw new Error("recovery API unavailable");
+    const payload = await res.json();
+    const incomplete = payload.incomplete || [];
+    recoveryList.replaceChildren();
+    if (!incomplete.length) {
+      recoveryStatus.textContent = "No interrupted downloads.";
+      recoverAll.disabled = true;
+      return;
+    }
+    recoveryStatus.textContent = `${incomplete.length} incomplete download${incomplete.length === 1 ? "" : "s"}`;
+    recoverAll.disabled = !incomplete.some((row) => row.recoverable);
+    for (const row of incomplete) {
+      const item = document.createElement("div");
+      item.className = "recovery-item";
+      const text = document.createElement("div");
+      const title = document.createElement("strong");
+      title.textContent = row.name || row.repo;
+      const detail = document.createElement("p");
+      const issues = (row.issues || []).join(" · ");
+      detail.textContent = `${row.kind} · ${row.repo} · ${formatBytes(row.bytes_saved)} saved${issues ? ` · ${issues}` : ""}`;
+      text.append(title, detail);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = row.recoverable ? "Recover" : "Unavailable";
+      button.disabled = !row.recoverable;
+      button.addEventListener("click", () => recoverDownload(row, button));
+      item.append(text, button);
+      recoveryList.append(item);
+    }
+  } catch (error) {
+    recoveryStatus.textContent = "Start the site with make start to recover downloads.";
+    recoverAll.disabled = true;
+  }
+}
+
+async function recoverDownload(row, button) {
+  button.disabled = true;
+  const original = button.textContent;
+  button.textContent = "Recovering…";
+  recoveryStatus.textContent = `Recovering ${row.name || row.repo}…`;
+  try {
+    const res = await fetch("/api/recover", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ kind: row.kind, repo: row.repo }),
+    });
+    const payload = await res.json();
+    if (!res.ok || payload.ok === false) {
+      throw new Error(payload.error || "recovery failed");
+    }
+    recoveryStatus.textContent = `Recovered ${row.name || row.repo} to ${payload.path}`;
+  } catch (error) {
+    button.textContent = original;
+    button.disabled = false;
+    recoveryStatus.textContent = error.message;
+    return;
+  }
+  await refreshRecovery();
+}
+
 async function pullRepo(item, button, note, action) {
   button.disabled = true;
   const original = button.textContent;
@@ -78,6 +152,7 @@ async function pullRepo(item, button, note, action) {
       button.textContent = payload.action === "updated" ? "Updated" : "Pulled";
     }
     note.textContent = `Saved to ${payload.path}`;
+    refreshRecovery();
   } catch (error) {
     button.textContent = original;
     note.textContent = error.message;
@@ -199,6 +274,28 @@ cloneForm.addEventListener("submit", async (event) => {
   }
   cloneDir.value = payload.clone_dir;
   await refreshTokenStatus();
+  await refreshRecovery();
+});
+
+recoverAll.addEventListener("click", async () => {
+  recoverAll.disabled = true;
+  recoveryStatus.textContent = "Recovering incomplete downloads…";
+  try {
+    const res = await fetch("/api/recover", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ all: true }),
+    });
+    const payload = await res.json();
+    const recovered = (payload.recovered || []).length;
+    const failed = (payload.failed || []).length;
+    recoveryStatus.textContent = failed
+      ? `Recovered ${recovered}, ${failed} still incomplete`
+      : `Recovered ${recovered} download${recovered === 1 ? "" : "s"}`;
+  } catch (error) {
+    recoveryStatus.textContent = error.message;
+  }
+  await refreshRecovery();
 });
 
 fetch("data.json")
@@ -217,3 +314,4 @@ fetch("data.json")
   });
 
 refreshTokenStatus();
+refreshRecovery();

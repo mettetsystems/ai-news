@@ -15,6 +15,7 @@ SITE = ROOT / "site"
 sys.path.insert(0, str(SCRIPTS))
 
 from clone_repo import pull_repo, pull_target  # noqa: E402
+from download_recovery import recover_all, recover_one, scan_downloads  # noqa: E402
 from settings import clone_dir, load_settings, save_settings  # noqa: E402
 from tokens import save_tokens, token_status  # noqa: E402
 
@@ -61,6 +62,9 @@ class Handler(SimpleHTTPRequestHandler):
             return
         if path == "/api/settings":
             self._json(200, load_settings())
+            return
+        if path == "/api/recovery":
+            self._json(200, scan_downloads(clone_dir(), load_items()))
             return
         if path == "/api/downloads":
             items = []
@@ -110,6 +114,24 @@ class Handler(SimpleHTTPRequestHandler):
                 self._json(400, {"ok": False, "error": str(exc)})
                 return
             self._json(200, {"ok": True, **settings})
+            return
+
+        if path == "/api/recover":
+            try:
+                if payload.get("all"):
+                    result = recover_all(clone_dir(), load_items())
+                    self._json(200 if result.get("ok") else 500, result)
+                    return
+                kind = str(payload.get("kind") or "").strip()
+                repo = str(payload.get("repo") or "").strip()
+                if not kind or not repo:
+                    self._json(400, {"ok": False, "error": "kind and repo are required"})
+                    return
+                result = recover_one(kind, repo, clone_dir(), load_items())
+            except Exception as exc:  # noqa: BLE001
+                self._json(500, {"ok": False, "error": str(exc)})
+                return
+            self._json(200, result)
             return
 
         if path == "/api/clone":

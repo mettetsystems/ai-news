@@ -6,8 +6,9 @@ from __future__ import annotations
 import json
 import os
 import re
+import shutil
 import subprocess
-import tempfile
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -68,6 +69,42 @@ def zip_folder(kind: str, repo: str, base: Path | None = None) -> Path:
 def zip_destination(kind: str, repo: str, base: Path | None = None) -> Path:
     owner, name = repo.split("/", 1)
     return zip_folder(kind, repo, base) / f"{owner}-{name}.zip"
+
+
+def zip_part_path(kind: str, repo: str, base: Path | None = None) -> Path:
+    dest = zip_destination(kind, repo, base)
+    return dest.with_name(dest.name + ".part")
+
+
+def legacy_zip_path(kind: str, repo: str, base: Path | None = None) -> Path:
+    owner, name = repo.split("/", 1)
+    return (base or clone_dir()) / "zip" / kind / f"{owner}-{name}.zip"
+
+
+def staging_dir(kind: str, repo: str, base: Path | None = None) -> Path:
+    owner, name = repo.split("/", 1)
+    return (base or clone_dir()) / ".tmp" / kind / f"{owner}-{name}"
+
+
+def valid_zip(path: Path) -> bool:
+    if not path.is_file() or path.stat().st_size < 4:
+        return False
+    with path.open("rb") as handle:
+        if handle.read(2) != b"PK":
+            return False
+    return zipfile.is_zipfile(path)
+
+
+def migrate_legacy_zip(kind: str, repo: str, base: Path | None = None) -> Path | None:
+    dest = zip_destination(kind, repo, base)
+    legacy = legacy_zip_path(kind, repo, base)
+    if valid_zip(dest):
+        return dest
+    if valid_zip(legacy):
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        legacy.replace(dest)
+        return dest
+    return dest if dest.exists() else None
 
 
 def write_summary(folder: Path, title: str | None, summary: str | None) -> Path:
@@ -150,7 +187,7 @@ def resolve_zip_url(kind: str, repo: str) -> str | None:
 
 
 def _zip_tree(source: Path, dest: Path) -> None:
-    tmp = dest.with_suffix(".zip.part")
+    tmp = dest.with_name(dest.name + ".part")
     try:
         with zipfile.ZipFile(tmp, "w") as archive:
             for path in sorted(source.rglob("*")):
@@ -184,31 +221,46 @@ def pack_huggingface_zip(
     folder = zip_folder("huggingface", repo, base)
     dest = zip_destination("huggingface", repo, base)
     folder.mkdir(parents=True, exist_ok=True)
-    tmp_root = (base or clone_dir()) / ".tmp"
-    tmp_root.mkdir(parents=True, exist_ok=True)
+    migrate_legacy_zip("huggingface", repo, base)
+    if valid_zip(dest):
+        summary_path = write_summary(folder, title or repo, summary)
+        return {
+            "ok": True,
+            "kind": "huggingface",
+            "repo": repo,
+            "path": str(folder),
+            "file": str(dest),
+            "summary": str(summary_path),
+            "action": "already downloaded",
+            "format": "zip",
+            "url": f"https://huggingface.co/{repo}",
+        }
+    stage = staging_dir("huggingface", repo, base)
+    snapshot_dir = stage / "repo"
+    stage.mkdir(parents=True, exist_ok=True)
+    (stage / "repo_id.txt").write_text(repo + "\n", encoding="utf-8")
     token = load_tokens()["huggingface_token"] or None
     from huggingface_hub import snapshot_download
 
-    with tempfile.TemporaryDirectory(dir=tmp_root) as tmp:
-        snapshot_dir = Path(tmp) / "repo"
-        try:
-            snapshot_download(
-                repo_id=repo,
-                local_dir=str(snapshot_dir),
-                token=token,
-                ignore_patterns=[".cache/**", ".git/**"],
-            )
-        except Exception:
-            if not token:
-                raise
-            snapshot_download(
-                repo_id=repo,
-                local_dir=str(snapshot_dir),
-                token=None,
-                ignore_patterns=[".cache/**", ".git/**"],
-            )
-        _zip_tree(snapshot_dir, dest)
+    try:
+        snapshot_download(
+            repo_id=repo,
+            local_dir=str(snapshot_dir),
+            token=token,
+            ignore_patterns=[".cache/**", ".git/**"],
+        )
+    except Exception:
+        if not token:
+            raise
+        snapshot_download(
+            repo_id=repo,
+            local_dir=str(snapshot_dir),
+            token=None,
+            ignore_patterns=[".cache/**", ".git/**"],
+        )
+    _zip_tree(snapshot_dir, dest)
     summary_path = write_summary(folder, title or repo, summary)
+    shutil.rmtree(stage, ignore_errors=True)
     return {
         "ok": True,
         "kind": "huggingface",
@@ -233,23 +285,57 @@ def download_zip(
     folder = zip_folder(kind, repo, base)
     dest = zip_destination(kind, repo, base)
     folder.mkdir(parents=True, exist_ok=True)
-    tmp = dest.with_suffix(".zip.part")
-    req = urllib.request.Request(url, headers={**UA, **auth_headers(url)})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as resp, tmp.open("wb") as handle:
-            while True:
-                chunk = resp.read(1024 * 256)
-                if not chunk:
-                    break
-                handle.write(chunk)
-        tmp.replace(dest)
-    except Exception:
-        if tmp.exists():
+    migrate_legacy_zip(kind, repo, base)
+    if valid_zip(dest):
+        summary_path = write_summary(folder, title or repo, summary)
+        return {
+            "ok": True,
+            "kind": kind,
+            "repo": repo,
+            "path": str(folder),
+            "file": str(dest),
+            "summary": str(summary_path),
+            "action": "already downloaded",
+            "format": "zip",
+            "url": url,
+        }
+    tmp = zip_part_path(kind, repo, base)
+    headers = {**UA, **auth_headers(url)}
+    existing = tmp.stat().st_size if tmp.exists() else 0
+    if existing:
+        with tmp.open("rb") as handle:
+            magic = handle.read(2)
+        if magic != b"PK":
             tmp.unlink()
+            existing = 0
+        else:
+            headers["Range"] = f"bytes={existing}-"
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            status = getattr(resp, "status", 200)
+            mode = "ab" if existing and status == 206 else "wb"
+            if mode == "wb":
+                existing = 0
+            with tmp.open(mode) as handle:
+                while True:
+                    chunk = resp.read(1024 * 256)
+                    if not chunk:
+                        break
+                    handle.write(chunk)
+        tmp.replace(dest)
+    except urllib.error.HTTPError as exc:
+        if exc.code == 416 and valid_zip(tmp):
+            tmp.replace(dest)
+        elif exc.code in {401, 403, 404}:
+            if tmp.exists():
+                tmp.unlink()
+            raise
+        else:
+            raise
+    except Exception:
         raise
-    with dest.open("rb") as handle:
-        magic = handle.read(2)
-    if dest.stat().st_size < 4 or magic != b"PK":
+    if not valid_zip(dest):
         dest.unlink(missing_ok=True)
         raise RuntimeError(f"{url} did not return a zip file")
     summary_path = write_summary(folder, title or repo, summary)
