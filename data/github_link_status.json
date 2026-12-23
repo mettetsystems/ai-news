@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T14:16:32.178535+00:00",
+  "updated": "2026-12-23T16:33:41.958856+00:00",
   "browser": "firefox-headless",
-  "checked": 470,
-  "live": 440,
-  "dead": 30,
+  "checked": 485,
+  "live": 449,
+  "dead": 36,
   "unknown": 0,
   "results": {
     "https://github.com/NousResearch/hermes-agent": {
@@ -4253,6 +4253,141 @@
       "title": "GitHub - anthropics/rattle · GitHub",
       "final_url": "https://github.com/anthropics/rattle",
       "checked_at": "2026-12-23T11:01:32.329080+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/Transl9/Nested-MoE": {
+      "url": "https://github.com/Transl9/Nested-MoE",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - Transl9/Nested-MoE: Train once. Export to fit. Turn one pretrained MoE into a family of models for different GPU memory budgets. arXiv:2612.37744 · GitHub",
+      "final_url": "https://github.com/Transl9/Nested-MoE",
+      "checked_at": "2026-12-23T16:33:28.534751+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/lorenzo-27/otla-rebasin": {
+      "url": "https://github.com/lorenzo-27/otla-rebasin",
+      "status": "dead",
+      "ok": false,
+      "title": "Page not found · GitHub · GitHub",
+      "final_url": "https://github.com/lorenzo-27/otla-rebasin",
+      "checked_at": "2026-12-23T16:33:29.200135+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/123yaroslav/debate-replays": {
+      "url": "https://github.com/123yaroslav/debate-replays",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - 123yaroslav/debate-replays: How peer votes change LLM decisions and what the models say about it. · GitHub",
+      "final_url": "https://github.com/123yaroslav/debate-replays",
+      "checked_at": "2026-12-23T16:33:30.583067+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/hungchun0201/attunekv-release": {
+      "url": "https://github.com/hungchun0201/attunekv-release",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - hungchun0201/attunekv-release · GitHub",
+      "final_url": "https://github.com/hungchun0201/attunekv-release",
+      "checked_at": "2026-12-23T16:33:31.600514+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/microsoft/FocalRL.": {
+      "url": "https://github.com/microsoft/FocalRL.",
+      "status": "dead",
+      "ok": false,
+      "title": "Page not found · GitHub · GitHub",
+      "final_url": "https://github.com/microsoft/FocalRL.",
+      "checked_at": "2026-12-23T16:33:32.096688+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/microsoft/FocalRL": {
+      "url": "https://github.com/microsoft/FocalRL",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - microsoft/FocalRL: Official code for \"Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning\" · GitHub",
+      "final_url": "https://github.com/microsoft/FocalRL",
+      "checked_at": "2026-12-23T16:33:33.308811+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/xwzhang221/RUA-Arena": {
+      "url": "https://github.com/xwzhang221/RUA-Arena",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - xwzhang221/RUA-Arena: RUA-Arena: Benchmarking Recursive Self-Improvement Harnesses for Robot-Use Agents · GitHub",
+      "final_url": "https://github.com/xwzhang221/RUA-Arena",
+      "checked_at": "2026-12-23T16:33:35.406961+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/PolyU-VCLab/AURA.": {
+      "url": "https://github.com/PolyU-VCLab/AURA.",
+      "status": "dead",
+      "ok": false,
+      "title": "Page not found · GitHub · GitHub",
+      "final_url": "https://github.com/PolyU-VCLab/AURA.",
+      "checked_at": "2026-12-23T16:33:35.885147+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/PolyU-VCLab/AURA": {
+      "url": "https://github.com/PolyU-VCLab/AURA",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - PolyU-VCLab/AURA: [NeurIPS 2026] AURA: An Autonomous Retouching Agent with Photographic Visual Thinking · GitHub",
+      "final_url": "https://github.com/PolyU-VCLab/AURA",
+      "checked_at": "2026-12-23T16:33:37.191070+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/JosepPeiro/2PTC.": {
+      "url": "https://github.com/JosepPeiro/2PTC.",
+      "status": "dead",
+      "ok": false,
+      "title": "Page not found · GitHub · GitHub",
+      "final_url": "https://github.com/JosepPeiro/2PTC.",
+      "checked_at": "2026-12-23T16:33:37.713692+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/JosepPeiro/2PTC": {
+      "url": "https://github.com/JosepPeiro/2PTC",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - JosepPeiro/2PTC: Official code for the ICLR 2027 paper \"Two-pass Trajectory Calibration for Compensation-based Post-training Quantization\" (2PTC). 2PTC refits learned per-channel codebooks on the trajectory that GPTQ/LDLQ actually round, then reruns the engine: same storage, unchanged inference, largest gains at 2 bits. · GitHub",
+      "final_url": "https://github.com/JosepPeiro/2PTC",
+      "checked_at": "2026-12-23T16:33:38.678468+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/xu-0502/MCTS-EPPL.": {
+      "url": "https://github.com/xu-0502/MCTS-EPPL.",
+      "status": "dead",
+      "ok": false,
+      "title": "Page not found · GitHub · GitHub",
+      "final_url": "https://github.com/xu-0502/MCTS-EPPL.",
+      "checked_at": "2026-12-23T16:33:39.142996+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/xu-0502/MCTS-EPPL": {
+      "url": "https://github.com/xu-0502/MCTS-EPPL",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - xu-0502/MCTS-EPPL: Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design · GitHub",
+      "final_url": "https://github.com/xu-0502/MCTS-EPPL",
+      "checked_at": "2026-12-23T16:33:40.264661+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/mehrshaad/REGLAR.": {
+      "url": "https://github.com/mehrshaad/REGLAR.",
+      "status": "dead",
+      "ok": false,
+      "title": "Page not found · GitHub · GitHub",
+      "final_url": "https://github.com/mehrshaad/REGLAR.",
+      "checked_at": "2026-12-23T16:33:40.749216+00:00",
+      "browser": "firefox-headless"
+    },
+    "https://github.com/mehrshaad/REGLAR": {
+      "url": "https://github.com/mehrshaad/REGLAR",
+      "status": "live",
+      "ok": true,
+      "title": "GitHub - mehrshaad/REGLAR · GitHub",
+      "final_url": "https://github.com/mehrshaad/REGLAR",
+      "checked_at": "2026-12-23T16:33:41.857678+00:00",
       "browser": "firefox-headless"
     }
   }

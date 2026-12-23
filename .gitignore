@@ -1,5 +1,7 @@
 data/tokens.json
 data/settings.json
+data/skipped_downloads.json
+data/download_queue.json
 downloads/
 __pycache__/
 *.pyc

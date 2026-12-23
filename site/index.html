@@ -4,12 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AI News Desk</title>
-    <link rel="stylesheet" href="styles.css?v=8" />
+    <link rel="stylesheet" href="styles.css?v=9" />
   </head>
   <body>
     <header class="top">
       <div class="wrap">
-        <p class="eyebrow">Updated from AI news channel descriptions</p>
+        <p class="eyebrow">Updated from AI news channel descriptions and arXiv</p>
         <h1>AI News Desk</h1>
         <p class="lede">
           Each project has a three-sentence summary, a GitHub or Hugging Face
@@ -18,6 +18,7 @@
           Interrupted downloads can be recovered and resumed.
           Pull repo clones the directory only when you ask for it.
           News stays in a rolling six-month window, and downloadable models stay for up to two years.
+          The research side also looks through arXiv for the 50 latest AI research papers, using SEO as a filter when search-interest data is available.
         </p>
         <p class="meta" id="status">Loading catalog…</p>
       </div>
@@ -61,7 +62,10 @@
         <p class="hint">
           Download, Pull repo, and Recover add jobs to this queue. Jobs stay queued until you start
           the queue. Then one job runs at a time so large model files do not compete for the same
-          disk and network connection.
+          disk and network connection. Smaller remaining downloads run first. A large download can
+          be set aside and later resumed in the same file, without splitting the zip or packing
+          extra fragments. Skip a running job if a download is broken, and the queue continues with
+          the next item.
         </p>
         <p class="meta" id="queue-status">Queue is idle.</p>
         <div id="queue-list"></div>
@@ -75,12 +79,15 @@
         <h2>Download recovery</h2>
         <p class="hint">
           Resume interrupted zip downloads and Hugging Face packs, move loose zip files into their
-          folders, and restore missing <code>summary.txt</code> files.
+          folders, and restore missing <code>summary.txt</code> files. Skip a broken download to
+          leave its partial files in place and keep it out of recovery until you restore skipped
+          downloads.
         </p>
         <p class="meta" id="recovery-status">Checking downloads…</p>
         <div id="recovery-list"></div>
         <div class="token-actions">
           <button type="button" id="recover-all">Recover incomplete downloads</button>
+          <button type="button" id="restore-skipped" hidden>Restore skipped downloads</button>
         </div>
       </section>
 
@@ -101,6 +108,6 @@
       <section class="grid" id="grid"></section>
     </main>
 
-    <script src="app.js?v=11"></script>
+    <script src="app.js?v=14"></script>
   </body>
 </html>

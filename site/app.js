@@ -13,6 +13,7 @@ const cloneDir = document.getElementById("clone-dir");
 const recoveryStatus = document.getElementById("recovery-status");
 const recoveryList = document.getElementById("recovery-list");
 const recoverAll = document.getElementById("recover-all");
+const restoreSkipped = document.getElementById("restore-skipped");
 const queueStatus = document.getElementById("queue-status");
 const queueList = document.getElementById("queue-list");
 const startQueue = document.getElementById("start-queue");
@@ -78,14 +79,23 @@ async function refreshRecovery() {
     if (!res.ok) throw new Error("recovery API unavailable");
     const payload = await res.json();
     const incomplete = payload.incomplete || [];
+    const skipped = payload.skipped || [];
     recoveryList.replaceChildren();
+    restoreSkipped.hidden = !skipped.length;
+    restoreSkipped.disabled = !skipped.length;
     if (!incomplete.length) {
-      recoveryStatus.textContent = "No interrupted downloads.";
+      recoveryStatus.textContent = skipped.length
+        ? `No interrupted downloads · ${skipped.length} skipped`
+        : "No interrupted downloads.";
       recoverAll.disabled = true;
       return;
     }
-    recoveryStatus.textContent = `${incomplete.length} incomplete download${incomplete.length === 1 ? "" : "s"}`;
+    recoveryStatus.textContent = skipped.length
+      ? `${incomplete.length} incomplete download${incomplete.length === 1 ? "" : "s"} · ${skipped.length} skipped`
+      : `${incomplete.length} incomplete download${incomplete.length === 1 ? "" : "s"}`;
     recoverAll.disabled = !incomplete.some((row) => row.recoverable);
+    restoreSkipped.hidden = !skipped.length;
+    restoreSkipped.disabled = !skipped.length;
     for (const row of incomplete) {
       const item = document.createElement("div");
       item.className = "recovery-item";
@@ -96,25 +106,37 @@ async function refreshRecovery() {
       const issues = (row.issues || []).join(" · ");
       detail.textContent = `${row.kind} · ${row.repo} · ${formatBytes(row.bytes_saved)} saved${issues ? ` · ${issues}` : ""}`;
       text.append(title, detail);
+      const actions = document.createElement("div");
+      actions.className = "token-actions";
       const button = document.createElement("button");
       button.type = "button";
       button.textContent = row.recoverable ? "Recover" : "Unavailable";
       button.disabled = !row.recoverable;
       button.addEventListener("click", () => recoverDownload(row, button));
-      item.append(text, button);
+      const skip = document.createElement("button");
+      skip.type = "button";
+      skip.textContent = "Skip";
+      skip.addEventListener("click", () => skipBrokenDownload(row, skip));
+      actions.append(button, skip);
+      item.append(text, actions);
       recoveryList.append(item);
     }
   } catch (error) {
     recoveryStatus.textContent = "Start the site with make start to recover downloads.";
     recoverAll.disabled = true;
+    restoreSkipped.hidden = true;
   }
 }
 
 function jobLabel(job) {
   if (job.status === "running") return job.message || "Running";
-  if (job.status === "queued") return `Queued · ${job.position} in line · waiting to start`;
+  if (job.status === "queued") {
+    const wait = job.deferred ? "set aside · will resume the same file" : "waiting to start";
+    return `Queued · ${job.position} in line · ${wait}`;
+  }
   if (job.status === "done") return job.message || "Done";
   if (job.status === "cancelled") return "Cancelled";
+  if (job.status === "skipped") return "Skipped";
   return job.error || job.message || "Failed";
 }
 
@@ -132,11 +154,11 @@ function renderQueue(payload) {
   }
   const running = payload.running;
   if (running) {
-    queueStatus.textContent = `Running ${running.name || running.repo} · ${active.length - 1} waiting`;
+    queueStatus.textContent = `Running ${running.name || running.repo} · ${active.length - 1} waiting · smaller downloads first`;
   } else if (payload.paused) {
-    queueStatus.textContent = `${active.length} queued · press Start queue to begin`;
+    queueStatus.textContent = `${active.length} queued · smaller downloads first · press Start queue to begin`;
   } else {
-    queueStatus.textContent = `${active.length} waiting`;
+    queueStatus.textContent = `${active.length} waiting · smaller downloads first`;
   }
   for (const job of active) {
     const item = document.createElement("div");
@@ -145,15 +167,20 @@ function renderQueue(payload) {
     const title = document.createElement("strong");
     title.textContent = job.name || job.repo;
     const detail = document.createElement("p");
-    const bytes = job.bytes_done ? ` · ${formatBytes(job.bytes_done)}${job.bytes_total ? ` / ${formatBytes(job.bytes_total)}` : ""}` : "";
+    const done = job.bytes_done || job.bytes_saved || 0;
+    const total = job.bytes_total || job.bytes_estimate;
+    const remaining = job.bytes_remaining;
+    const bytes = done || total
+      ? ` · ${formatBytes(done)}${total ? ` / ${formatBytes(total)}` : ""}${remaining != null ? ` · ${formatBytes(remaining)} left` : ""}`
+      : "";
     detail.textContent = `${job.action} · ${job.kind} · ${job.repo} · ${jobLabel(job)}${bytes}`;
     text.append(title, detail);
     item.append(text);
-    if (job.status === "queued") {
+    if (job.status === "queued" || job.status === "running") {
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = "Cancel";
-      button.addEventListener("click", () => cancelJob(job.id));
+      button.textContent = job.status === "running" ? "Skip" : "Cancel";
+      button.addEventListener("click", () => (job.status === "running" ? skipJob(job.id) : cancelJob(job.id)));
       item.append(button);
     }
     queueList.append(item);
@@ -180,7 +207,7 @@ async function waitForJob(jobId, onUpdate) {
     if (onUpdate) onUpdate(job);
     await refreshQueue();
     if (job.status === "done") return job;
-    if (job.status === "error" || job.status === "cancelled") {
+    if (job.status === "error" || job.status === "cancelled" || job.status === "skipped") {
       throw new Error(job.error || job.message || "download failed");
     }
     await new Promise((resolve) => setTimeout(resolve, 700));
@@ -198,6 +225,44 @@ async function cancelJob(jobId) {
     queueStatus.textContent = payload.error || "Could not cancel job";
     return;
   }
+  await refreshQueue();
+}
+
+async function skipJob(jobId) {
+  const res = await fetch("/api/queue/skip", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ id: jobId }),
+  });
+  const payload = await res.json();
+  if (!res.ok || payload.ok === false) {
+    queueStatus.textContent = payload.error || "Could not skip job";
+    return;
+  }
+  await refreshQueue();
+  await refreshRecovery();
+}
+
+async function skipBrokenDownload(row, button) {
+  button.disabled = true;
+  recoveryStatus.textContent = `Skipping ${row.name || row.repo}`;
+  try {
+    const res = await fetch("/api/recovery/skip", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ kind: row.kind, repo: row.repo, name: row.name }),
+    });
+    const payload = await res.json();
+    if (!res.ok || payload.ok === false) {
+      throw new Error(payload.error || "could not skip download");
+    }
+    recoveryStatus.textContent = `Skipped ${row.name || row.repo}`;
+  } catch (error) {
+    button.disabled = false;
+    recoveryStatus.textContent = error.message;
+    return;
+  }
+  await refreshRecovery();
   await refreshQueue();
 }
 
@@ -292,7 +357,9 @@ function render() {
     links.className = "links";
     if (item.github_url) links.append(link(item.github_url, "GitHub"));
     if (item.huggingface_url) links.append(link(item.huggingface_url, "Hugging Face"));
-    if (!item.github_url && !item.huggingface_url && item.url && !/github\.com/i.test(item.url)) {
+    if (item.url && /arxiv\.org/i.test(item.url)) {
+      links.append(link(item.url, "arXiv"));
+    } else if (!item.github_url && !item.huggingface_url && item.url && !/github\.com/i.test(item.url)) {
       links.append(link(item.url, "Project page"));
     }
 
@@ -323,7 +390,7 @@ function render() {
       const mentions = document.createElement("p");
       mentions.className = "mentions";
       const first = item.mentioned_in[0];
-      mentions.append("Mentioned in ");
+      mentions.append(item.source === "arxiv" ? "Listed on " : "Mentioned in ");
       mentions.append(link(first.url, `${first.channel}: ${first.title}`));
       card.append(mentions);
     }
@@ -403,6 +470,27 @@ async function setQueueRunning(start) {
 startQueue.addEventListener("click", () => setQueueRunning(true));
 pauseQueue.addEventListener("click", () => setQueueRunning(false));
 
+restoreSkipped.addEventListener("click", async () => {
+  restoreSkipped.disabled = true;
+  recoveryStatus.textContent = "Restoring skipped downloads…";
+  try {
+    const res = await fetch("/api/recovery/restore", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({}),
+    });
+    const payload = await res.json();
+    if (!res.ok || payload.ok === false) {
+      throw new Error(payload.error || "could not restore skipped downloads");
+    }
+  } catch (error) {
+    recoveryStatus.textContent = error.message;
+    restoreSkipped.disabled = false;
+    return;
+  }
+  await refreshRecovery();
+});
+
 recoverAll.addEventListener("click", async () => {
   recoverAll.disabled = true;
   recoveryStatus.textContent = "Adding incomplete downloads to the queue…";
@@ -437,7 +525,8 @@ fetch("data.json")
     const windowText = payload.window
       ? ` · news last ${payload.window.news_days || payload.window.days} days · downloadable models last ${payload.window.model_days || 730} days`
       : "";
-    status.textContent = `${payload.counts.total} projects · ${payload.counts.open} open source · ${payload.counts.downloadable} downloadable models · ${updated}${windowText}`;
+    const papers = payload.counts.arxiv ? ` · ${payload.counts.arxiv} arXiv papers` : "";
+    status.textContent = `${payload.counts.total} projects · ${payload.counts.open} open source · ${payload.counts.research} research · ${payload.counts.downloadable} downloadable models${papers} · ${updated}${windowText}`;
     render();
   })
   .catch((error) => {

@@ -22,6 +22,72 @@ from settings import clone_dir
 
 ROOT = Path("/home/ojoseph/ai-news")
 SITE_DATA = ROOT / "site" / "data.json"
+SKIPPED_PATH = ROOT / "data" / "skipped_downloads.json"
+
+
+def _skip_key(kind: str, repo: str) -> str:
+    return f"{kind}:{repo}"
+
+
+def load_skipped() -> list[dict]:
+    if not SKIPPED_PATH.exists():
+        return []
+    try:
+        payload = json.loads(SKIPPED_PATH.read_text())
+    except json.JSONDecodeError:
+        return []
+    rows = payload.get("items") if isinstance(payload, dict) else payload
+    skipped = []
+    seen = set()
+    for row in rows or []:
+        if not isinstance(row, dict):
+            continue
+        kind = str(row.get("kind") or "").strip()
+        repo = str(row.get("repo") or "").strip()
+        if not kind or not repo:
+            continue
+        key = _skip_key(kind, repo)
+        if key in seen:
+            continue
+        seen.add(key)
+        skipped.append({"kind": kind, "repo": repo, "name": row.get("name") or repo})
+    return skipped
+
+
+def save_skipped(rows: list[dict]) -> list[dict]:
+    SKIPPED_PATH.parent.mkdir(parents=True, exist_ok=True)
+    SKIPPED_PATH.write_text(json.dumps({"items": rows}, indent=2) + "\n")
+    return rows
+
+
+def skipped_keys() -> set[str]:
+    return {_skip_key(row["kind"], row["repo"]) for row in load_skipped()}
+
+
+def skip_download(kind: str, repo: str, name: str | None = None) -> dict:
+    kind = str(kind or "").strip()
+    repo = str(repo or "").strip()
+    if not kind or not repo:
+        raise ValueError("kind and repo are required")
+    rows = load_skipped()
+    key = _skip_key(kind, repo)
+    if key not in {_skip_key(row["kind"], row["repo"]) for row in rows}:
+        rows.append({"kind": kind, "repo": repo, "name": name or repo})
+        save_skipped(rows)
+    return {"ok": True, "kind": kind, "repo": repo, "skipped": rows}
+
+
+def unskip_download(kind: str, repo: str) -> dict:
+    kind = str(kind or "").strip()
+    repo = str(repo or "").strip()
+    rows = [row for row in load_skipped() if not (row["kind"] == kind and row["repo"] == repo)]
+    save_skipped(rows)
+    return {"ok": True, "kind": kind, "repo": repo, "skipped": rows}
+
+
+def restore_skipped() -> dict:
+    save_skipped([])
+    return {"ok": True, "skipped": []}
 
 
 def load_items() -> list[dict]:
@@ -234,11 +300,22 @@ def scan_downloads(base: Path | None = None, items: list[dict] | None = None) ->
             found[(kind, repo)] = inspect_target(kind, repo, item, root)
 
     records = list(found.values())
-    incomplete = [row for row in records if row["status"] != "complete"]
+    skipped = skipped_keys()
+    incomplete = [
+        row
+        for row in records
+        if row["status"] != "complete" and _skip_key(row["kind"], row["repo"]) not in skipped
+    ]
+    skipped_rows = [
+        row
+        for row in records
+        if row["status"] != "complete" and _skip_key(row["kind"], row["repo"]) in skipped
+    ]
     return {
         "path": str(root),
         "complete": sum(1 for row in records if row["status"] == "complete"),
         "incomplete": incomplete,
+        "skipped": skipped_rows,
         "items": records,
     }
 

@@ -8392,7 +8392,7 @@
     "category": "open",
     "repo": "HaD0Yun/CozyClay",
     "license": "AGPL-3.0",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "active": true,
     "mit_or_apache": false,
     "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. CozyClay Desktop (Mac app) is a separate product: questions on Discord. CozyClay is a public GitHub project from HaD0Yun.",
@@ -9767,5 +9767,1962 @@
     ],
     "huggingface_url": null,
     "github_url": "https://github.com/anthropics/rattle"
+  },
+  {
+    "i": 535,
+    "name": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "url": "https://arxiv.org/abs/2612.37744",
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:59:11Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37744",
+    "pdf_url": "https://arxiv.org/pdf/2612.37744v1",
+    "seo": {
+      "score": 38,
+      "matched_terms": [
+        "rag",
+        "multimodal",
+        "reasoning",
+        "benchmark",
+        "moe"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+        "url": "https://arxiv.org/abs/2612.37744",
+        "published": "2026-12-22T18:59:11Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": "https://github.com/Transl9/Nested-MoE",
+    "is_model": false
+  },
+  {
+    "i": 536,
+    "name": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of…",
+    "url": "https://arxiv.org/abs/2612.37735",
+    "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:57:35Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37735",
+    "pdf_url": "https://arxiv.org/pdf/2612.37735v1",
+    "seo": {
+      "score": 39,
+      "matched_terms": [
+        "text-to-image",
+        "embedding",
+        "image generation"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+        "url": "https://arxiv.org/abs/2612.37735",
+        "published": "2026-12-22T18:57:35Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 537,
+    "name": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "url": "https://arxiv.org/abs/2612.37731",
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:56:53Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37731",
+    "pdf_url": "https://arxiv.org/pdf/2612.37731v1",
+    "seo": {
+      "score": 57,
+      "matched_terms": [
+        "llm",
+        "claude",
+        "agentic",
+        "reasoning",
+        "coding agent"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+        "url": "https://arxiv.org/abs/2612.37731",
+        "published": "2026-12-22T18:56:53Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 538,
+    "name": "Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking",
+    "url": "https://arxiv.org/abs/2612.37717",
+    "title": "Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:52:59Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "During a shared activity, an AI assistant may need to interrupt its own explanation, speak up after a prolonged silence, or remain quiet despite changes in the surrounding scene. Making these decisions requires understanding both the user's intent and the evolving visual context. We present Bandera, a cascaded multimodal full-duplex system that decouples reasoning from real-time turn-taking.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37717",
+    "pdf_url": "https://arxiv.org/pdf/2612.37717v1",
+    "seo": {
+      "score": 44,
+      "matched_terms": [
+        "language model",
+        "gpt",
+        "multimodal",
+        "vision-language",
+        "reasoning"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking",
+        "url": "https://arxiv.org/abs/2612.37717",
+        "published": "2026-12-22T18:52:59Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 539,
+    "name": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+    "url": "https://arxiv.org/abs/2612.37670",
+    "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:35:22Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ. To relax this constraint, we extend these methods with a weighted formulation that assigns correspondence weights between source and target layers.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37670",
+    "pdf_url": "https://arxiv.org/pdf/2612.37670v1",
+    "seo": {
+      "score": 39,
+      "matched_terms": [
+        "language model",
+        "rag",
+        "transformer",
+        "fine-tuning",
+        "alignment"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+        "url": "https://arxiv.org/abs/2612.37670",
+        "published": "2026-12-22T18:35:22Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 540,
+    "name": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+    "url": "https://arxiv.org/abs/2612.37656",
+    "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:24:47Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic rationality of LLMs, considerably less is known about what their uncertainty reveals about individual decisions and collective outcomes in strategic games. We evaluate uncertainty quantification methods based on self-consistency, reflexive assessment, and token-probabilities across nine classical game families and five open-weight LLMs.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37656",
+    "pdf_url": "https://arxiv.org/pdf/2612.37656v1",
+    "seo": {
+      "score": 43,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "rag"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+        "url": "https://arxiv.org/abs/2612.37656",
+        "published": "2026-12-22T18:24:47Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 541,
+    "name": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+    "url": "https://arxiv.org/abs/2612.37651",
+    "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:21:19Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37651",
+    "pdf_url": "https://arxiv.org/pdf/2612.37651v1",
+    "seo": {
+      "score": 70,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "reasoning",
+        "fine-tuning",
+        "open-source",
+        "coding agent"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+        "url": "https://arxiv.org/abs/2612.37651",
+        "published": "2026-12-22T18:21:19Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 542,
+    "name": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based…",
+    "url": "https://arxiv.org/abs/2612.37647",
+    "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:20:12Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other),.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37647",
+    "pdf_url": "https://arxiv.org/pdf/2612.37647v1",
+    "seo": {
+      "score": 38,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+        "url": "https://arxiv.org/abs/2612.37647",
+        "published": "2026-12-22T18:20:12Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 543,
+    "name": "Do LLM Debaters Mention the Votes That Change Their Answers?",
+    "url": "https://arxiv.org/abs/2612.37633",
+    "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:13:47Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "When a language model changes its mind about which argument is more convincing, does its explanation mention the votes that swayed it? Three copies of a model judged each of 499 argument pairs. After a two-to-one split, we replayed the dissenter's decision eight times with the votes and eight times without them.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37633",
+    "pdf_url": "https://arxiv.org/pdf/2612.37633v1",
+    "seo": {
+      "score": 42,
+      "matched_terms": [
+        "language model",
+        "llm",
+        "reasoning",
+        "lora"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
+        "url": "https://arxiv.org/abs/2612.37633",
+        "published": "2026-12-22T18:13:47Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": "https://github.com/123yaroslav/debate-replays",
+    "is_model": false
+  },
+  {
+    "i": 544,
+    "name": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through…",
+    "url": "https://arxiv.org/abs/2612.37618",
+    "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:08:57Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw on a rich persona modeling dataset, a range of relevant sociopolitical topics, and prevalent legislative procedure to generate social policy through deliberation.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37618",
+    "pdf_url": "https://arxiv.org/pdf/2612.37618v1",
+    "seo": {
+      "score": 46,
+      "matched_terms": [
+        "llm",
+        "multi-agent",
+        "alignment"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+        "url": "https://arxiv.org/abs/2612.37618",
+        "published": "2026-12-22T18:08:57Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 545,
+    "name": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent…",
+    "url": "https://arxiv.org/abs/2612.37611",
+    "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:06:18Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37611",
+    "pdf_url": "https://arxiv.org/pdf/2612.37611v1",
+    "seo": {
+      "score": 38,
+      "matched_terms": [
+        "rag",
+        "reasoning",
+        "coding agent",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+        "url": "https://arxiv.org/abs/2612.37611",
+        "published": "2026-12-22T18:06:18Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 546,
+    "name": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+    "url": "https://arxiv.org/abs/2612.37607",
+    "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:01:23Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37607",
+    "pdf_url": "https://arxiv.org/pdf/2612.37607v1",
+    "seo": {
+      "score": 60,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "multi-agent",
+        "code generation",
+        "inference"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+        "url": "https://arxiv.org/abs/2612.37607",
+        "published": "2026-12-22T18:01:23Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": "https://github.com/hungchun0201/attunekv-release",
+    "is_model": false
+  },
+  {
+    "i": 547,
+    "name": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+    "url": "https://arxiv.org/abs/2612.37604",
+    "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T18:00:12Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "While large language model (LLM)-based coding agents show promise in robotic manipulation, their whole-body physical reasoning capabilities remain poorly understood. We introduce Body-of-Thought (BoT), an integrated benchmark (BoTBench) and deployment framework (BoTSys) examining how coding agents rely on control abstractions at training time and adapt via real-world execution feedback at test time. BoTBench comprises 20 humanoid task domains involving coupled spatial, geometric, and dynamic constraints, non-prehensile manipulation, and tool use.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37604",
+    "pdf_url": "https://arxiv.org/pdf/2612.37604v1",
+    "seo": {
+      "score": 85,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "agentic",
+        "reasoning",
+        "robot",
+        "coding agent",
+        "tool use",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+        "url": "https://arxiv.org/abs/2612.37604",
+        "published": "2026-12-22T18:00:12Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 548,
+    "name": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.37570",
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T17:42:52Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts inherited from preceding history and stochasticity in subsequent interactions.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37570",
+    "pdf_url": "https://arxiv.org/pdf/2612.37570v1",
+    "seo": {
+      "score": 66,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "agentic",
+        "benchmark",
+        "reinforcement learning"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2612.37570",
+        "published": "2026-12-22T17:42:52Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": "https://github.com/microsoft/FocalRL",
+    "is_model": false
+  },
+  {
+    "i": 549,
+    "name": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "url": "https://arxiv.org/abs/2612.37545",
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T17:32:39Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about $2\\times10^{21}$ FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37545",
+    "pdf_url": "https://arxiv.org/pdf/2612.37545v1",
+    "seo": {
+      "score": 71,
+      "matched_terms": [
+        "language model",
+        "diffusion",
+        "transformer",
+        "reasoning",
+        "fine-tuning",
+        "benchmark",
+        "inference",
+        "reinforcement learning"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "url": "https://arxiv.org/abs/2612.37545",
+        "published": "2026-12-22T17:32:39Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 550,
+    "name": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+    "url": "https://arxiv.org/abs/2612.37544",
+    "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T17:32:13Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard model predictive control.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37544",
+    "pdf_url": "https://arxiv.org/pdf/2612.37544v1",
+    "seo": {
+      "score": 38,
+      "matched_terms": [
+        "rag",
+        "diffusion",
+        "world model",
+        "robot",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+        "url": "https://arxiv.org/abs/2612.37544",
+        "published": "2026-12-22T17:32:13Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 551,
+    "name": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "url": "https://arxiv.org/abs/2612.37536",
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T17:26:59Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37536",
+    "pdf_url": "https://arxiv.org/pdf/2612.37536v1",
+    "seo": {
+      "score": 47,
+      "matched_terms": [
+        "llm",
+        "ai agent",
+        "fine-tuning",
+        "benchmark",
+        "reinforcement learning"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+        "url": "https://arxiv.org/abs/2612.37536",
+        "published": "2026-12-22T17:26:59Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 552,
+    "name": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
+    "url": "https://arxiv.org/abs/2612.37520",
+    "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T17:20:34Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron states by fitting coherent amplitude models to data. With increasing data statistics and model complexity, PWA becomes time-consuming and computationally demanding, posing a major challenge for conventional expert-driven analyses. We present \\texttt{Auto-PWA}, a goal-driven agentic AI framework in which a large language model (LLM) autonomously performs PWA through an iterative loop of model selection, fitting, and physics validation.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37520",
+    "pdf_url": "https://arxiv.org/pdf/2612.37520v1",
+    "seo": {
+      "score": 45,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "agentic"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
+        "url": "https://arxiv.org/abs/2612.37520",
+        "published": "2026-12-22T17:20:34Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 553,
+    "name": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+    "url": "https://arxiv.org/abs/2612.37516",
+    "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T17:18:34Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episodes drawn from 539 verified instances.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37516",
+    "pdf_url": "https://arxiv.org/pdf/2612.37516v1",
+    "seo": {
+      "score": 38,
+      "matched_terms": [
+        "foundation model",
+        "robot",
+        "robotics",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+        "url": "https://arxiv.org/abs/2612.37516",
+        "published": "2026-12-22T17:18:34Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": "https://github.com/xwzhang221/RUA-Arena",
+    "is_model": false
+  },
+  {
+    "i": 554,
+    "name": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for…",
+    "url": "https://arxiv.org/abs/2612.37492",
+    "title": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T17:08:36Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "In modern manufacturing and industrial environments, engineers frequently need to consult large collections of technical documents to resolve domain-specific problems. This process demands significant time and expertise, becoming a major bottleneck for operational efficiency and workforce training. While large language models (LLMs) offer a promising interface for knowledge access, they often underperform on specialized industrial queries, cannot access external and proprietary domain-specific knowledge, and are prone to hallucination.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37492",
+    "pdf_url": "https://arxiv.org/pdf/2612.37492v1",
+    "seo": {
+      "score": 94,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "agentic",
+        "rag",
+        "retrieval-augmented",
+        "reasoning",
+        "fine-tuning",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
+        "url": "https://arxiv.org/abs/2612.37492",
+        "published": "2026-12-22T17:08:36Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 555,
+    "name": "MIRAGE: Generative Modeling Beyond Pixels with Any Pretrained Vision Transformers",
+    "url": "https://arxiv.org/abs/2612.37440",
+    "title": "MIRAGE: Generative Modeling Beyond Pixels with Any Pretrained Vision Transformers",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T16:39:13Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Many pretrained vision transformers produce representations that can be decoded into structured outputs through their task-specific heads. For example, VGGT maps a shared representation to depth maps, camera poses, and 3D point maps. We show that these representations can themselves be generated directly, turning a pretrained transformer into a generative model whose existing frozen heads decode the generated samples.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37440",
+    "pdf_url": "https://arxiv.org/pdf/2612.37440v1",
+    "seo": {
+      "score": 42,
+      "matched_terms": [
+        "rag",
+        "diffusion",
+        "transformer",
+        "alignment"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "MIRAGE: Generative Modeling Beyond Pixels with Any Pretrained Vision Transformers",
+        "url": "https://arxiv.org/abs/2612.37440",
+        "published": "2026-12-22T16:39:13Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 556,
+    "name": "AURA: An Autonomous Retouching Agent with Photographic Visual Thinking",
+    "url": "https://arxiv.org/abs/2612.37436",
+    "title": "AURA: An Autonomous Retouching Agent with Photographic Visual Thinking",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T16:37:15Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Professional image retouching is a sequential and reasoning-driven process. Photographers first analyze scene semantics, lighting structure, and depth cues to design a retouching plan, and then progressively apply global tone grading and mask-guided local corrections based on the evolving visual outcome. Recent MLLM-empowered retouching agents either predict global parameters or respond to user-provided retouching instructions.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37436",
+    "pdf_url": "https://arxiv.org/pdf/2612.37436v1",
+    "seo": {
+      "score": 41,
+      "matched_terms": [
+        "llm",
+        "agentic",
+        "reasoning",
+        "chain-of-thought",
+        "fine-tuning",
+        "reinforcement learning"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "AURA: An Autonomous Retouching Agent with Photographic Visual Thinking",
+        "url": "https://arxiv.org/abs/2612.37436",
+        "published": "2026-12-22T16:37:15Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": "https://github.com/PolyU-VCLab/AURA",
+    "is_model": false
+  },
+  {
+    "i": 557,
+    "name": "POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation",
+    "url": "https://arxiv.org/abs/2612.37429",
+    "title": "POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T16:32:55Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Retrieval-augmented (RAG) long video generation has recently attracted increasing attention for its ability to maintain temporal coherence by incorporating relevant historical information under a limited context budget. However, existing learning-based retrieval approaches often rely on frame-level representations and carefully designed training objectives, potentially overlooking fine-grained spatiotemporal information and introducing dependence on task-specific supervision. In this paper, we propose POT-RAG, a training-free retrieval framework that leverages Patch-level Optimal Transport (OT) to construct informative queries for long video generation.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37429",
+    "pdf_url": "https://arxiv.org/pdf/2612.37429v1",
+    "seo": {
+      "score": 54,
+      "matched_terms": [
+        "rag",
+        "retrieval-augmented",
+        "video generation"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation",
+        "url": "https://arxiv.org/abs/2612.37429",
+        "published": "2026-12-22T16:32:55Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 558,
+    "name": "Two-pass Trajectory Calibration for Post-training Quantization",
+    "url": "https://arxiv.org/abs/2612.37417",
+    "title": "Two-pass Trajectory Calibration for Post-training Quantization",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T16:26:35Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "In post-training quantization (PTQ), learned per-row codebooks are typically fitted once on the weights where an error compensation engine such as GPTQ or LDLQ starts from. The engine, however, does not round those weights: after each column is rounded, the remaining columns are updated to compensate for its rounding error. By the time a later column is rounded, its values have therefore already been shifted by the compensation from every column rounded before it.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37417",
+    "pdf_url": "https://arxiv.org/pdf/2612.37417v1",
+    "seo": {
+      "score": 40,
+      "matched_terms": [
+        "llm",
+        "gpt",
+        "rag",
+        "inference",
+        "quantization"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Two-pass Trajectory Calibration for Post-training Quantization",
+        "url": "https://arxiv.org/abs/2612.37417",
+        "published": "2026-12-22T16:26:35Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": "https://github.com/JosepPeiro/2PTC",
+    "is_model": false
+  },
+  {
+    "i": 559,
+    "name": "Correlation structures in English through the lens of large language models",
+    "url": "https://arxiv.org/abs/2612.37392",
+    "title": "Correlation structures in English through the lens of large language models",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T16:18:14Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "The conditional entropy of a character given the $N$ characters that precede it is a classical probe of the statistical structure of language, and its dependence on $N$ discriminates among qualitatively different classes of models. We use large language models (LLMs) as instruments to bound this conditional entropy for English texts out to $N\\sim 10^4$ characters, and we complement these model-based bounds with direct, model-independent estimates of the mutual information between characters. For most corpora of text, we find that the model code length $L(N)$, an upper bound on the conditional entropy, agrees well with a power-law-plus-floor decay, where the exponent of the power law resides in the range $0.5 < γ< 1.0$ and the asymptotic entropy rate $L \\infty$ is genre dependent.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37392",
+    "pdf_url": "https://arxiv.org/pdf/2612.37392v1",
+    "seo": {
+      "score": 51,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Correlation structures in English through the lens of large language models",
+        "url": "https://arxiv.org/abs/2612.37392",
+        "published": "2026-12-22T16:18:14Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 560,
+    "name": "Experience-Guided Behavior Adaptation for Large Language Models",
+    "url": "https://arxiv.org/abs/2612.37377",
+    "title": "Experience-Guided Behavior Adaptation for Large Language Models",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T16:13:41Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Large language models (LLMs) cannot accumulate experience across interactions without parameter updates. Retrieval-augmented generation and memory-based approaches attempt to leverage past interactions but typically rely on semantic similarity alone and ignore whether experiences actually improve performance. We introduce an uncertainty-aware guidance framework that distills compact guidance from past failures and selects it via a contextual bandit formulation.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37377",
+    "pdf_url": "https://arxiv.org/pdf/2612.37377v1",
+    "seo": {
+      "score": 72,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "rag",
+        "retrieval-augmented",
+        "lora",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Experience-Guided Behavior Adaptation for Large Language Models",
+        "url": "https://arxiv.org/abs/2612.37377",
+        "published": "2026-12-22T16:13:41Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 561,
+    "name": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
+    "url": "https://arxiv.org/abs/2612.37361",
+    "title": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T16:02:45Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Autonomous data-center operations require agents to interpret heterogeneous telemetry and manage faults that propagate across physical facilities and the IT stack. In modern operational environments, redundant and fragmented telemetry complicates reasoning while increasing context and computational costs. We propose StateBundle, a hierarchical, cause-centered evidence-selection method that constructs compact observation bundles for operational agents.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37361",
+    "pdf_url": "https://arxiv.org/pdf/2612.37361v1",
+    "seo": {
+      "score": 42,
+      "matched_terms": [
+        "agentic",
+        "rag",
+        "reasoning",
+        "alignment",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
+        "url": "https://arxiv.org/abs/2612.37361",
+        "published": "2026-12-22T16:02:45Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 562,
+    "name": "LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model",
+    "url": "https://arxiv.org/abs/2612.37338",
+    "title": "LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T15:49:19Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "In LOGOS v1, we introduced an autoregressive scientific modeling paradigm based on a unified scientific grammar, achieving cross-domain generation within a shared discrete space and taking a pioneering step toward general-purpose scientific foundation models. Continuing this paradigm, we present LOGOS v1.5, extending purely scientific-language generation into a unified scientific foundation model that deeply integrates scientific and natural languages, while incorporating DNA and RNA modalities upstream to span an interdisciplinary spectrum from genetic information. Organized around cross-language integration and native single-language modeling, LOGOS v1.5 establishes a unified training strategy through structured coupling and systematic empirical studies, advancing scientific language beyond a static representation carrier into an explicit reasoning medium that connects.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37338",
+    "pdf_url": "https://arxiv.org/pdf/2612.37338v1",
+    "seo": {
+      "score": 50,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "reasoning",
+        "foundation model",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model",
+        "url": "https://arxiv.org/abs/2612.37338",
+        "published": "2026-12-22T15:49:19Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 563,
+    "name": "Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic…",
+    "url": "https://arxiv.org/abs/2612.37335",
+    "title": "Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T15:48:24Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Automatic Heuristic Design (AHD) uses large language models (LLMs) to construct heuristics for complex optimization problems. Existing LLM adaptation methods largely learn from the immediate performance of generated heuristics, overlooking the longer-term evolutionary potential revealed by their descendants. Search trees naturally preserve parent--descendant relationships and the outcomes of subsequent exploration, providing preference supervision.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37335",
+    "pdf_url": "https://arxiv.org/pdf/2612.37335v1",
+    "seo": {
+      "score": 46,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "lora"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design",
+        "url": "https://arxiv.org/abs/2612.37335",
+        "published": "2026-12-22T15:48:24Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": "https://github.com/xu-0502/MCTS-EPPL",
+    "is_model": false
+  },
+  {
+    "i": 564,
+    "name": "Recursive Label-Driven Retrieval for Multi-Hop Question Answering",
+    "url": "https://arxiv.org/abs/2612.37322",
+    "title": "Recursive Label-Driven Retrieval for Multi-Hop Question Answering",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T15:40:14Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Multi-hop question answering requires retrieving and combining evidence that is distributed across multiple documents. Retrieval-augmented generation (RAG) can ground large language models (LLMs) in external evidence, but standard retrieval primarily ranks passages by semantic or lexical similarity to the original query. This can miss intermediate evidence whose relevance becomes apparent only after earlier retrieval steps.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37322",
+    "pdf_url": "https://arxiv.org/pdf/2612.37322v1",
+    "seo": {
+      "score": 45,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "gpt",
+        "rag",
+        "retrieval-augmented"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Recursive Label-Driven Retrieval for Multi-Hop Question Answering",
+        "url": "https://arxiv.org/abs/2612.37322",
+        "published": "2026-12-22T15:40:14Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": "https://github.com/mehrshaad/REGLAR",
+    "is_model": false
+  },
+  {
+    "i": 565,
+    "name": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language…",
+    "url": "https://arxiv.org/abs/2612.37295",
+    "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T15:31:12Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "LLM-based agents increasingly act as trustors in hybrid multi-agent systems, delegating tasks to humans and other agents. According to the socio-cognitive model of trust, task delegation should depend on the trustee's competence and willingness, which form its trustworthiness, and on the adequacy of the context, which can affect delegation although it is not a characteristic of the trustee. We present two studies examining whether LLMs rely on these components when evaluating a trustee and when delegating a task, and whether they are also influenced by sociability, a social feature unrelated to the task.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37295",
+    "pdf_url": "https://arxiv.org/pdf/2612.37295v1",
+    "seo": {
+      "score": 72,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "multi-agent"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
+        "url": "https://arxiv.org/abs/2612.37295",
+        "published": "2026-12-22T15:31:12Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 566,
+    "name": "When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?",
+    "url": "https://arxiv.org/abs/2612.37294",
+    "title": "When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T15:30:21Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "A masked diffusion model can confidently restore its own bug after remasking. When does blocking that copy repair code, and when do local edits repay a shorter retry? Choosing positions before penalizing copies gives an exact switch threshold at commitment and tight bounds of $k+1$ parallel or $2^k$ sequential trajectories for $k$ sites ($2T$ when penalty coupling shifts one target's priority over $T$ rounds).",
+    "source": "arxiv",
+    "arxiv_id": "2612.37294",
+    "pdf_url": "https://arxiv.org/pdf/2612.37294v1",
+    "seo": {
+      "score": 41,
+      "matched_terms": [
+        "language model",
+        "rag",
+        "diffusion"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?",
+        "url": "https://arxiv.org/abs/2612.37294",
+        "published": "2026-12-22T15:30:21Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 567,
+    "name": "Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of…",
+    "url": "https://arxiv.org/abs/2612.37250",
+    "title": "Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T15:11:48Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Test-time adaptation (TTA) enables vision-language models such as CLIP to adapt to distribution shifts using unlabelled test images. Recent training-free adapters update their state after each image but are typically evaluated on i.i.d. streams, obtained by shuffling the test set.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37250",
+    "pdf_url": "https://arxiv.org/pdf/2612.37250v1",
+    "seo": {
+      "score": 42,
+      "matched_terms": [
+        "language model",
+        "vision-language",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models",
+        "url": "https://arxiv.org/abs/2612.37250",
+        "published": "2026-12-22T15:11:48Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 568,
+    "name": "Diagnosing Target Preservation for Reliable MLLM-Based Referring Video Object…",
+    "url": "https://arxiv.org/abs/2612.37236",
+    "title": "Diagnosing Target Preservation for Reliable MLLM-Based Referring Video Object Segmentation",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T15:05:02Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Referring video object segmentation requires identifying a language-specified target and preserving its identity throughout a video. However, mean segmentation accuracy alone provides limited insight into system reliability and the sources of failure. In this work, we investigate target preservation in a multimodal large language model-based pipeline by tracing frame-level proposals, reference masks, and propagated predictions.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37236",
+    "pdf_url": "https://arxiv.org/pdf/2612.37236v1",
+    "seo": {
+      "score": 50,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "rag",
+        "multimodal"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Diagnosing Target Preservation for Reliable MLLM-Based Referring Video Object Segmentation",
+        "url": "https://arxiv.org/abs/2612.37236",
+        "published": "2026-12-22T15:05:02Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 569,
+    "name": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+    "url": "https://arxiv.org/abs/2612.37228",
+    "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T14:58:56Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Generative text-to-video synthesis has achieved striking visual realism, yet current models still struggle to ensure that scene geometry supports the requested interaction and that the resulting motion follows physical laws. Faithfully modeling the world requires understanding not only visual appearance, but also object geometry and material properties, physical states and interactions, and the causal dynamics that govern how these states evolve -- knowledge that is difficult to acquire implicitly from even massive collections of video. We present an agentic framework that addresses these challenges by constructing, validating, and simulating an explicit physical world before synthesizing its appearance.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37228",
+    "pdf_url": "https://arxiv.org/pdf/2612.37228v1",
+    "seo": {
+      "score": 53,
+      "matched_terms": [
+        "agentic",
+        "vision-language",
+        "text-to-video",
+        "video generation"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+        "url": "https://arxiv.org/abs/2612.37228",
+        "published": "2026-12-22T14:58:56Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 570,
+    "name": "Learning to Generalize across Visual Domains for Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2612.37227",
+    "title": "Learning to Generalize across Visual Domains for Vision-Language-Action Models",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T14:58:37Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "While Vision-Language-Action (VLA) models excel at mapping multimodal inputs to complex robotic actions within their training distributions, their success drops sharply under novel visual shifts (e.g., altered lighting or shifted camera poses), where fine-tuning requires costly target-domain data or gradient. To address this, we present COMET, a COndition-aware METa-learning framework that adapts VLA models to out-of-distribution visual domains. Specifically, we optimize a hypernetwork end-to-end across diverse visual domains using the action objective of the base VLA model.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37227",
+    "pdf_url": "https://arxiv.org/pdf/2612.37227v1",
+    "seo": {
+      "score": 44,
+      "matched_terms": [
+        "multimodal",
+        "vision-language",
+        "fine-tuning",
+        "lora",
+        "robot",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Learning to Generalize across Visual Domains for Vision-Language-Action Models",
+        "url": "https://arxiv.org/abs/2612.37227",
+        "published": "2026-12-22T14:58:37Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 571,
+    "name": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+    "url": "https://arxiv.org/abs/2612.37225",
+    "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T14:58:20Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Autonomous robotic ultrasound has relied on organ-specific imitation-learning policies or predesigned scan procedures, so data collection and training, or procedure design, must be repeated whenever the target organ or examination purpose changes. This paper proposes agentic robotic ultrasound, in which a large language model (LLM) coding agent writes the control code itself, instead of calling prepared tools, and scans autonomously from natural-language instructions. A general-purpose coding agent without task-specific training or fine-tuning was given only shell access, together with a device description, safety rules, and task instructions in natural language.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37225",
+    "pdf_url": "https://arxiv.org/pdf/2612.37225v1",
+    "seo": {
+      "score": 96,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "agentic",
+        "fine-tuning",
+        "robot",
+        "coding agent"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+        "url": "https://arxiv.org/abs/2612.37225",
+        "published": "2026-12-22T14:58:20Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 572,
+    "name": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens…",
+    "url": "https://arxiv.org/abs/2612.37223",
+    "title": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T14:57:16Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Alongside language, drawing is a fundamental means by which humans communicate ideas and reason visually. Despite growing interest in giving AI systems this capability, what it means for a model to draw remains poorly defined. Existing methods focus on individual drawing tasks, leaving open whether AI systems can acquire general-purpose drawing abilities.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37223",
+    "pdf_url": "https://arxiv.org/pdf/2612.37223v1",
+    "seo": {
+      "score": 58,
+      "matched_terms": [
+        "language model",
+        "rag",
+        "vision-language",
+        "reasoning",
+        "fine-tuning",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
+        "url": "https://arxiv.org/abs/2612.37223",
+        "published": "2026-12-22T14:57:16Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 573,
+    "name": "Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the…",
+    "url": "https://arxiv.org/abs/2612.37218",
+    "title": "Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T14:54:35Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Retrieval-Augmented Generation (RAG) systems are increasingly deployed in production environments; however, systematic methods for testing their reliability remain underdeveloped. This work adapts mutation testing to RAG pipelines by defining a set of operators across four stages: retrieval, context assembly, generation configuration, and query formulation. The approach is evaluated on a deployed heritage RAG system encompassing a multilingual collection of 15th-century incunabula, utilizing multiple independent large language model (LLM) judges and validation across two generator models.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37218",
+    "pdf_url": "https://arxiv.org/pdf/2612.37218v1",
+    "seo": {
+      "score": 47,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "rag",
+        "retrieval-augmented"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism",
+        "url": "https://arxiv.org/abs/2612.37218",
+        "published": "2026-12-22T14:54:35Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 574,
+    "name": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+    "url": "https://arxiv.org/abs/2612.37194",
+    "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T14:41:12Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignment with the teacher restricts exploration and copies redundant habits; and (ii) forward teacher distributions from the student's partial context can be inaccurate and propagate errors during on-policy training.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37194",
+    "pdf_url": "https://arxiv.org/pdf/2612.37194v1",
+    "seo": {
+      "score": 58,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "lora",
+        "alignment",
+        "benchmark",
+        "inference",
+        "reinforcement learning"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+        "url": "https://arxiv.org/abs/2612.37194",
+        "published": "2026-12-22T14:41:12Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 575,
+    "name": "Guardrails against herding and oscillation of large language model home energy…",
+    "url": "https://arxiv.org/abs/2612.37185",
+    "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T14:38:35Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs, their IoT agents can exhibit suboptimal behaviors. Under time-of-use pricing, simultaneous consumption scheduled by the IoT agents can create a new demand peak.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37185",
+    "pdf_url": "https://arxiv.org/pdf/2612.37185v1",
+    "seo": {
+      "score": 51,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+        "url": "https://arxiv.org/abs/2612.37185",
+        "published": "2026-12-22T14:38:35Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 576,
+    "name": "Efficient Adaptation of EEG Foundation Models: Exact Subspace Bayes and Calibrated…",
+    "url": "https://arxiv.org/abs/2612.37154",
+    "title": "Efficient Adaptation of EEG Foundation Models: Exact Subspace Bayes and Calibrated Fusion",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T14:23:53Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Pretrained EEG foundation models (FMs) emit high-dimensional, multi-token features (d in [192, 107,008]), yet cross-session few-shot adaptation exposes three failures: unfloored covariance priors collapse on ill-conditioned spectra, global token averaging erases electrode topography, and fixed-penalty linear probes. We resolve these for frozen embeddings and small budgets without backpropagation. First, under isotropic zero-mean NIW priors, full d-dim Bayesian LDA (kappa 0 tuning, Student-t scoring, incremental updates, Bartlett sampling) reduces losslessly via reduced QR to O(rd) memory (r 5.50 MB) while lowering ECE.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37154",
+    "pdf_url": "https://arxiv.org/pdf/2612.37154v1",
+    "seo": {
+      "score": 40,
+      "matched_terms": [
+        "rag",
+        "fine-tuning",
+        "lora",
+        "foundation model",
+        "embedding"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Efficient Adaptation of EEG Foundation Models: Exact Subspace Bayes and Calibrated Fusion",
+        "url": "https://arxiv.org/abs/2612.37154",
+        "published": "2026-12-22T14:23:53Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 577,
+    "name": "Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming…",
+    "url": "https://arxiv.org/abs/2612.37119",
+    "title": "Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos?",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T14:08:42Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Reliable streaming sports commentary requires models to decide whether, when, and what to say based on visual evidence available at each moment. However, existing benchmarks provide limited joint evaluation of these capabilities. We introduce Video2Commentary-Bench, a clue-grounded benchmark for streaming sports commentary, comprising 81 sports videos totaling 932.5 minutes.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37119",
+    "pdf_url": "https://arxiv.org/pdf/2612.37119v1",
+    "seo": {
+      "score": 52,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "multimodal",
+        "open-source",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos?",
+        "url": "https://arxiv.org/abs/2612.37119",
+        "published": "2026-12-22T14:08:42Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 578,
+    "name": "RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning",
+    "url": "https://arxiv.org/abs/2612.37097",
+    "title": "RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T13:58:37Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Multimodal large language models still struggle with spatial reasoning from video, most of all with direction. Existing video-based models typically reprocess frames for each query. Models that read world-frame scene descriptions must transform coordinates into the query's reference frame themselves, often confusing left and right.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37097",
+    "pdf_url": "https://arxiv.org/pdf/2612.37097v1",
+    "seo": {
+      "score": 51,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "rag",
+        "multimodal",
+        "reasoning"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning",
+        "url": "https://arxiv.org/abs/2612.37097",
+        "published": "2026-12-22T13:58:37Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 579,
+    "name": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA…",
+    "url": "https://arxiv.org/abs/2612.37085",
+    "title": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T13:53:08Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Recent work leverages effective reinforcement learning (RL) strategies to further improve pretrained Vision-Language-Action (VLA) models by steering action noise. However, applying such approaches to contact-rich manipulation faces three practical challenges. First, vision-only noise steering lacks explicit force/torque feedback to capture fine-grained contact dynamics that are important for action noise initialization.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37085",
+    "pdf_url": "https://arxiv.org/pdf/2612.37085v1",
+    "seo": {
+      "score": 39,
+      "matched_terms": [
+        "rag",
+        "vision-language",
+        "lora",
+        "robot",
+        "reinforcement learning"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2612.37085",
+        "published": "2026-12-22T13:53:08Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 580,
+    "name": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot…",
+    "url": "https://arxiv.org/abs/2612.37035",
+    "title": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T13:31:03Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Frontier vision-language models (VLMs) with native visuo-tactile understanding have catalyzed robot-use agents (RUAs) for contact-rich manipulation, yet translating this perceptual capability into efficient, reliable closed-loop control remains challenging under rapid physical contact dynamics. While existing tactile in-context learning (ICL) RUAs append touch as passive input tokens, they still face three coupled bottlenecks: context-density mismatch, reasoning granularity mismatch, and limited contact responsiveness and adaptability. To resolve these architectural bottlenecks, we propose TouchICL, a training-free framework that organizes tactile experience by three physical roles.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37035",
+    "pdf_url": "https://arxiv.org/pdf/2612.37035v1",
+    "seo": {
+      "score": 47,
+      "matched_terms": [
+        "language model",
+        "gpt",
+        "rag",
+        "vision-language",
+        "reasoning",
+        "robot",
+        "inference"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation",
+        "url": "https://arxiv.org/abs/2612.37035",
+        "published": "2026-12-22T13:31:03Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 581,
+    "name": "Bias-Optimal Neural Universal Search With Large Language Models",
+    "url": "https://arxiv.org/abs/2612.37003",
+    "title": "Bias-Optimal Neural Universal Search With Large Language Models",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T13:15:58Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Universal Search (US) is an asymptotically optimal search technique for all computational problems with quickly verifiable solutions [20]. Given some problem, the US-based Bias-Optimal Search [32] and the Optimal Ordered Problem Solver (OOPS) [33] start from a probability distribution over self-delimiting, possibly nonhalting programs that compute solution candidates. The runtime allocated to each program test is essentially the program's probability times the total search time so far.",
+    "source": "arxiv",
+    "arxiv_id": "2612.37003",
+    "pdf_url": "https://arxiv.org/pdf/2612.37003v1",
+    "seo": {
+      "score": 82,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "agentic",
+        "rag",
+        "chain-of-thought",
+        "foundation model",
+        "code generation"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Bias-Optimal Neural Universal Search With Large Language Models",
+        "url": "https://arxiv.org/abs/2612.37003",
+        "published": "2026-12-22T13:15:58Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 582,
+    "name": "Looping Can Improve LLM Self-Assessment",
+    "url": "https://arxiv.org/abs/2612.36998",
+    "title": "Looping Can Improve LLM Self-Assessment",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T13:10:55Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to increase reasoning computation without generating more intermediate tokens.",
+    "source": "arxiv",
+    "arxiv_id": "2612.36998",
+    "pdf_url": "https://arxiv.org/pdf/2612.36998v1",
+    "seo": {
+      "score": 43,
+      "matched_terms": [
+        "large language model",
+        "language model",
+        "llm",
+        "reasoning",
+        "benchmark"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Looping Can Improve LLM Self-Assessment",
+        "url": "https://arxiv.org/abs/2612.36998",
+        "published": "2026-12-22T13:10:55Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 583,
+    "name": "Ossa: A compact vision-language model trained on 2.36 million question-answer pairs…",
+    "url": "https://arxiv.org/abs/2612.36975",
+    "title": "Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T13:01:35Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "Most artificial intelligence systems for musculoskeletal radiographs address one region and one finding, and the field lacks the large image-report and question-answer collections that underpin chest radiograph vision-language models (VLMs). Here we show that a compact VLM fine-tuned on curated multisource data can interpret musculoskeletal radiographs across body regions and tasks. We converted hospital reports, public labels, literature figures and CT projections into 2.36 million question-answer pairs and fine-tuned Ossa, a 4-billion-parameter VLM for nine body regions.",
+    "source": "arxiv",
+    "arxiv_id": "2612.36975",
+    "pdf_url": "https://arxiv.org/pdf/2612.36975v1",
+    "seo": {
+      "score": 43,
+      "matched_terms": [
+        "language model",
+        "vision-language",
+        "artificial intelligence"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation",
+        "url": "https://arxiv.org/abs/2612.36975",
+        "published": "2026-12-22T13:01:35Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
+  },
+  {
+    "i": 584,
+    "name": "CoRE: Training-Free Failure Detection for Zero-Shot Vision-Language Models",
+    "url": "https://arxiv.org/abs/2612.36964",
+    "title": "CoRE: Training-Free Failure Detection for Zero-Shot Vision-Language Models",
+    "category": "research",
+    "repo": null,
+    "license": null,
+    "updated": "2026-12-22",
+    "published": "2026-12-22T12:59:35Z",
+    "active": true,
+    "mit_or_apache": false,
+    "description": "When vision-language models (VLMs) are deployed in safety-critical applications, only correctly classified predictions can be safely acted upon. However, existing research has largely addressed prediction reliability through two separate problems, where out-of-distribution (OOD) detection determines whether an input falls outside the predefined label space, whereas misclassification detection identifies incorrectly classified in-distribution (ID) inputs. A failure-detection framework is therefore required to distinguish correctly classified ID inputs from both misclassified ID and OOD inputs.",
+    "source": "arxiv",
+    "arxiv_id": "2612.36964",
+    "pdf_url": "https://arxiv.org/pdf/2612.36964v1",
+    "seo": {
+      "score": 51,
+      "matched_terms": [
+        "language model",
+        "rag",
+        "vision-language",
+        "benchmark",
+        "inference"
+      ],
+      "passed": true
+    },
+    "mentioned_in": [
+      {
+        "channel": "arXiv",
+        "title": "CoRE: Training-Free Failure Detection for Zero-Shot Vision-Language Models",
+        "url": "https://arxiv.org/abs/2612.36964",
+        "published": "2026-12-22T12:59:35Z"
+      }
+    ],
+    "huggingface_url": null,
+    "github_url": null,
+    "is_model": false
   }
 ]

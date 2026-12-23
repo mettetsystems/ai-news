@@ -67,6 +67,13 @@ def collect_urls() -> list[str]:
         for link in (video.get("links") or {}).get("github") or []:
             add(link)
 
+    arxiv = load_json(DATA / "arxiv.json") or {}
+    for paper in (arxiv.get("latest") or arxiv.get("papers") or []):
+        if not isinstance(paper, dict):
+            continue
+        for link in paper.get("github") or []:
+            add(link)
+
     catalog = load_json(DATA / "catalog.json") or load_json(ROOT / "classified_ai_tools.json") or []
     hf_ids = {
         str(row.get("id")).lower()

@@ -124,6 +124,9 @@ def is_downloadable_model(item: dict) -> bool:
 
 
 def item_visible(item: dict, videos: list[dict]) -> bool:
+    if item.get("source") == "arxiv":
+        last_seen = item_last_seen(item) or parse_dt(item.get("published") or item.get("updated"))
+        return bool(last_seen and last_seen >= cutoff(NEWS_DAYS))
     days = MODEL_DAYS if is_downloadable_model(item) else NEWS_DAYS
     return item_in_window(item, videos, days)
 
@@ -133,11 +136,16 @@ def filter_mentions(item: dict, videos: list[dict]) -> dict:
     window_videos = filter_videos(videos, days)
     allowed = {video.get("url") for video in window_videos}
     record = dict(item)
-    mentions = [
-        mention
-        for mention in item.get("mentioned_in") or []
-        if mention.get("url") in allowed and video_in_window(mention, days)
-    ]
+    mentions = []
+    for mention in item.get("mentioned_in") or []:
+        mention_url = mention.get("url") or ""
+        if item.get("source") == "arxiv" or "arxiv.org" in mention_url:
+            published = parse_dt(mention.get("published"))
+            if published and published >= cutoff(NEWS_DAYS):
+                mentions.append(mention)
+            continue
+        if mention_url in allowed and video_in_window(mention, days):
+            mentions.append(mention)
     if mentions:
         record["mentioned_in"] = mentions
     else:

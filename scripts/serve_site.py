@@ -16,7 +16,7 @@ sys.path.insert(0, str(SCRIPTS))
 
 from clone_repo import pull_target  # noqa: E402
 from download_queue import QUEUE  # noqa: E402
-from download_recovery import scan_downloads  # noqa: E402
+from download_recovery import restore_skipped, scan_downloads, skip_download  # noqa: E402
 from settings import clone_dir, load_settings, save_settings  # noqa: E402
 from tokens import save_tokens, token_status  # noqa: E402
 
@@ -186,6 +186,48 @@ class Handler(SimpleHTTPRequestHandler):
                 self._json(409, {"ok": False, "error": str(exc)})
                 return
             self._json(200, {"ok": True, "job": job, "queue": QUEUE.snapshot()})
+            return
+
+        if path == "/api/queue/skip":
+            job_id = str(payload.get("id") or "").strip()
+            if not job_id:
+                self._json(400, {"ok": False, "error": "id is required"})
+                return
+            try:
+                job = QUEUE.skip(job_id)
+            except KeyError:
+                self._json(404, {"ok": False, "error": "job not found"})
+                return
+            except RuntimeError as exc:
+                self._json(409, {"ok": False, "error": str(exc)})
+                return
+            self._json(200, {"ok": True, "job": job, "queue": QUEUE.snapshot()})
+            return
+
+        if path == "/api/recovery/skip":
+            kind = str(payload.get("kind") or "").strip()
+            repo = str(payload.get("repo") or "").strip()
+            if not kind or not repo:
+                self._json(400, {"ok": False, "error": "kind and repo are required"})
+                return
+            try:
+                result = skip_download(kind, repo, payload.get("name"))
+                for job in QUEUE.snapshot().get("jobs") or []:
+                    if (
+                        job.get("kind") == kind
+                        and job.get("repo") == repo
+                        and job.get("status") in {"queued", "running"}
+                    ):
+                        QUEUE.skip(job["id"])
+            except Exception as exc:  # noqa: BLE001
+                self._json(500, {"ok": False, "error": str(exc)})
+                return
+            self._json(200, {**result, "recovery": scan_downloads(clone_dir(), load_items()), "queue": QUEUE.snapshot()})
+            return
+
+        if path == "/api/recovery/restore":
+            result = restore_skipped()
+            self._json(200, {**result, "recovery": scan_downloads(clone_dir(), load_items())})
             return
 
         if path == "/api/clone":

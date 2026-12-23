@@ -170,12 +170,139 @@ def existing_keys(items: list[dict]) -> set[str]:
     return keys
 
 
+def is_arxiv_item(item: dict) -> bool:
+    return item.get("source") == "arxiv" or "arxiv.org" in str(item.get("url") or "").lower()
+
+
+def paper_sentences(text: str) -> list[str]:
+    cleaned = clean_markup(text)
+    parts = re.split(r"(?<=[.!?])\s+", cleaned)
+    out = []
+    for part in parts:
+        piece = part.strip(" -*")
+        if len(piece) < 40:
+            continue
+        if len(piece) > 320:
+            piece = piece[:317].rsplit(" ", 1)[0] + "."
+        out.append(piece if piece.endswith((".", "!", "?")) else piece + ".")
+    return out
+
+
+def paper_description(paper: dict) -> str:
+    title = paper.get("title") or paper.get("arxiv_id") or "This paper"
+    bits = paper_sentences(paper.get("abstract") or "")
+    extras = [
+        f"{title} is a recent arXiv AI research paper.",
+        f"The paper is published on arXiv as {paper.get('arxiv_id')}.",
+    ]
+    if paper.get("github") or paper.get("huggingface"):
+        extras.append("The authors link public code or model files from the paper.")
+    else:
+        extras.append("The listing points to the arXiv abstract and PDF for the full method.")
+    for extra in extras:
+        if extra:
+            bits.append(extra if extra.endswith((".", "!", "?")) else extra + ".")
+    uniq = []
+    seen = set()
+    for bit in bits:
+        key = bit.lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        uniq.append(bit)
+    while len(uniq) < 3:
+        uniq.append(extras[len(uniq) % len(extras)])
+    return " ".join(uniq[:3])
+
+
+def short_paper_name(title: str) -> str:
+    text = clean_markup(title)
+    if len(text) <= 88:
+        return text
+    cut = text[:85].rsplit(" ", 1)[0]
+    return (cut or text[:85]) + "…"
+
+
+def arxiv_record(paper: dict, index: int) -> dict:
+    github_url = None
+    for link in paper.get("github") or []:
+        live = live_github_url(link)
+        if live:
+            github_url = live
+            break
+        if not is_github_live(link):
+            print(f" skip dead GitHub {link}", flush=True)
+    huggingface_url = (paper.get("huggingface") or [None])[0]
+    published = (paper.get("published") or paper.get("updated") or "")[:10] or None
+    title = paper.get("title") or paper.get("arxiv_id")
+    return {
+        "i": index,
+        "name": short_paper_name(title or "arXiv paper"),
+        "url": paper.get("url"),
+        "title": title,
+        "category": "research",
+        "repo": None,
+        "license": None,
+        "updated": published,
+        "published": paper.get("published"),
+        "active": True,
+        "mit_or_apache": False,
+        "description": paper_description(paper),
+        "source": "arxiv",
+        "arxiv_id": paper.get("arxiv_id"),
+        "pdf_url": paper.get("pdf_url"),
+        "seo": paper.get("seo") or {},
+        "mentioned_in": [
+            {
+                "channel": "arXiv",
+                "title": title,
+                "url": paper.get("url"),
+                "published": paper.get("published"),
+            }
+        ],
+        "huggingface_url": huggingface_url,
+        "github_url": github_url,
+        "is_model": False,
+    }
+
+
+def merge_arxiv_papers(items: list[dict], index: int) -> tuple[list[dict], int, list[str]]:
+    path = DATA / "arxiv.json"
+    if not path.exists():
+        return items, index, []
+    payload = json.loads(path.read_text())
+    papers = payload.get("papers") or payload.get("latest") or []
+    by_url = {
+        str(item.get("url") or "").lower().rstrip("/"): item
+        for item in items
+        if is_arxiv_item(item)
+    }
+    added = []
+    for paper in papers:
+        url = str(paper.get("url") or "").lower().rstrip("/")
+        if not url:
+            continue
+        existing = by_url.get(url)
+        record = arxiv_record(paper, existing["i"] if existing else index)
+        if existing:
+            existing.clear()
+            existing.update(record)
+            continue
+        items.append(record)
+        by_url[url] = record
+        added.append(record["name"])
+        index += 1
+    return items, index, added
+
+
 def dedupe_items(items: list[dict]) -> list[dict]:
     kept: list[dict] = []
     index: dict[str, dict] = {}
     for item in items:
         keys = item_keys(item)
         match = next((index[key] for key in keys if key in index), None)
+        if match and is_arxiv_item(item) != is_arxiv_item(match):
+            match = None
         if not match:
             kept.append(item)
             for key in keys:
@@ -393,6 +520,8 @@ def main() -> None:
     items = refreshed
 
     attach_mentions(items, videos)
+    items, index, arxiv_added = merge_arxiv_papers(items, index)
+    added.extend(arxiv_added)
     for item in items:
         github_url = item.get("github_url")
         if github_url and not is_github_live(github_url):

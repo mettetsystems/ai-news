@@ -20,6 +20,16 @@ from tokens import auth_headers, load_tokens
 UA = {"User-Agent": "ai-news-site/1.0"}
 HF_MAX_WORKERS = 1
 _PROGRESS = threading.local()
+_SKIP = threading.local()
+_PAUSE = threading.local()
+
+
+class DownloadSkipped(Exception):
+    """Raised when the current download is skipped."""
+
+
+class DownloadPaused(Exception):
+    """Raised when the current download is set aside for a smaller job."""
 
 ROOT = Path("/home/ojoseph/ai-news")
 DOWNLOADS = ROOT / "downloads"
@@ -30,19 +40,52 @@ def set_progress_hook(hook) -> None:
     _PROGRESS.hook = hook
 
 
+def set_skip_check(check) -> None:
+    _SKIP.check = check
+
+
+def set_pause_check(check) -> None:
+    _PAUSE.check = check
+
+
+def check_skip() -> None:
+    check = getattr(_SKIP, "check", None)
+    if check and check():
+        raise DownloadSkipped("download skipped")
+    pause = getattr(_PAUSE, "check", None)
+    if pause and pause():
+        raise DownloadPaused("download paused")
+
+
 def report_progress(done: int | None = None, total: int | None = None, message: str | None = None) -> None:
+    check_skip()
     hook = getattr(_PROGRESS, "hook", None)
     if hook:
         hook(done=done, total=total, message=message)
 
 
 class _QueueTqdm:
+    """tqdm-compatible progress reporter for queued Hugging Face downloads."""
+
+    _lock = None
+
     def __init__(self, iterable=None, *args, **kwargs):
         self.iterable = iterable
         self.total = kwargs.get("total")
         self.desc = kwargs.get("desc") or "Downloading files"
-        self.n = 0
+        self.n = kwargs.get("initial") or 0
+        self.disable = bool(kwargs.get("disable"))
         report_progress(self.n, self.total, str(self.desc))
+
+    @classmethod
+    def get_lock(cls):
+        if getattr(cls, "_lock", None) is None:
+            cls._lock = threading.RLock()
+        return cls._lock
+
+    @classmethod
+    def set_lock(cls, lock):
+        cls._lock = lock
 
     def update(self, n=1):
         self.n += n or 0
@@ -57,11 +100,26 @@ class _QueueTqdm:
             self.desc = desc
             report_progress(self.n, self.total, str(self.desc))
 
+    def set_description_str(self, desc=None, refresh=True):
+        self.set_description(desc, refresh=refresh)
+
     def set_postfix(self, *args, **kwargs):
         return None
 
-    def refresh(self):
+    def set_postfix_str(self, *args, **kwargs):
+        return None
+
+    def refresh(self, *args, **kwargs):
         report_progress(self.n, self.total, str(self.desc))
+
+    def clear(self, *args, **kwargs):
+        return None
+
+    def reset(self, total=None):
+        self.n = 0
+        if total is not None:
+            self.total = total
+        self.refresh()
 
     def __iter__(self):
         if self.iterable is None:
@@ -232,7 +290,7 @@ def github_zip_urls(repo: str) -> list[str]:
 
 def huggingface_zip_url(repo: str) -> str | None:
     try:
-        meta = _fetch_json(f"https://huggingface.co/api/models/{repo}")
+        meta = _fetch_json(f"https://huggingface.co/api/models/{repo}?blobs=true")
     except Exception:
         return None
     names = [str(row.get("rfilename") or "") for row in meta.get("siblings") or []]
@@ -255,6 +313,7 @@ def _zip_tree(source: Path, dest: Path) -> None:
     try:
         with zipfile.ZipFile(tmp, "w") as archive:
             for path in sorted(source.rglob("*")):
+                check_skip()
                 if not path.is_file():
                     continue
                 relative = path.relative_to(source)
@@ -263,6 +322,10 @@ def _zip_tree(source: Path, dest: Path) -> None:
                 compress = zipfile.ZIP_DEFLATED if path.stat().st_size < 1_000_000 else zipfile.ZIP_STORED
                 archive.write(path, relative.as_posix(), compress_type=compress)
         tmp.replace(dest)
+    except (DownloadSkipped, DownloadPaused):
+        if tmp.exists():
+            tmp.unlink()
+        raise
     except Exception:
         if tmp.exists():
             tmp.unlink()
@@ -371,13 +434,17 @@ def download_zip(
             done = existing
             report_progress(done, total, f"Downloading {repo}")
             with tmp.open(mode) as handle:
+                handle.seek(0, 2)
                 while True:
+                    check_skip()
                     chunk = resp.read(1024 * 256)
                     if not chunk:
                         break
                     handle.write(chunk)
                     done += len(chunk)
                     report_progress(done, total, f"Downloading {repo}")
+                handle.flush()
+                os.fsync(handle.fileno())
         tmp.replace(dest)
     except urllib.error.HTTPError as exc:
         if exc.code == 416 and valid_zip(tmp):
@@ -388,6 +455,8 @@ def download_zip(
             raise
         else:
             raise
+    except (DownloadSkipped, DownloadPaused):
+        raise
     except Exception:
         raise
     if not valid_zip(dest):
@@ -428,11 +497,15 @@ def _snapshot_huggingface(repo: str, snapshot_dir: Path, token: str | None) -> N
         "max_workers": HF_MAX_WORKERS,
         "tqdm_class": _QueueTqdm,
     }
+    check_skip()
     try:
         snapshot_download(token=token, **kwargs)
+    except (DownloadSkipped, DownloadPaused):
+        raise
     except Exception:
         if not token:
             raise
+        check_skip()
         snapshot_download(token=None, **kwargs)
 
 
@@ -447,7 +520,29 @@ def _git_env(token: str | None) -> dict:
 
 
 def _run_git(args: list[str], token: str | None) -> None:
-    subprocess.run(args, check=True, env=_git_env(token), capture_output=True, text=True)
+    proc = subprocess.Popen(
+        args,
+        env=_git_env(token),
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+    )
+    try:
+        while True:
+            try:
+                stdout, stderr = proc.communicate(timeout=0.3)
+                break
+            except subprocess.TimeoutExpired:
+                try:
+                    check_skip()
+                except (DownloadSkipped, DownloadPaused):
+                    proc.kill()
+                    proc.communicate()
+                    raise
+    except (DownloadSkipped, DownloadPaused):
+        raise
+    if proc.returncode:
+        raise subprocess.CalledProcessError(proc.returncode, args, stdout, stderr)
 
 
 def clone_github(repo: str, base: Path | None = None) -> dict:
@@ -472,12 +567,16 @@ def clone_github(repo: str, base: Path | None = None) -> dict:
 
     try:
         action = run(token)
+    except (DownloadSkipped, DownloadPaused):
+        raise
     except subprocess.CalledProcessError as exc:
         if dest.exists() and not updating:
             subprocess.run(["rm", "-rf", str(dest)], check=False)
         if token:
             try:
                 action = run(None)
+            except (DownloadSkipped, DownloadPaused):
+                raise
             except subprocess.CalledProcessError as retry_exc:
                 detail = (retry_exc.stderr or retry_exc.stdout or str(retry_exc)).strip()
                 raise RuntimeError(detail or f"git failed for {repo}") from retry_exc
@@ -517,12 +616,16 @@ def pull_repo(
                 continue
             try:
                 return download_zip(kind, repo, zip_url, base, title=title, summary=summary)
+            except (DownloadSkipped, DownloadPaused):
+                raise
             except Exception as exc:  # noqa: BLE001
                 last_error = exc
                 continue
         if kind == "huggingface":
             try:
                 return pack_huggingface_zip(repo, base, title=title, summary=summary)
+            except (DownloadSkipped, DownloadPaused):
+                raise
             except Exception as exc:  # noqa: BLE001
                 last_error = exc
         if zip_only:

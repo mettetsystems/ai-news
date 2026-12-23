@@ -233,12 +233,16 @@ def main() -> None:
     harvest_path = DATA / "harvest.json"
     harvest = json.loads(harvest_path.read_text()) if harvest_path.exists() else {}
     videos = filter_videos(harvest.get("videos") or [])
+    arxiv_path = DATA / "arxiv.json"
+    arxiv = json.loads(arxiv_path.read_text()) if arxiv_path.exists() else {}
     site_items = [
         filter_mentions(item, videos)
         for item in site_items
         if item_visible(item, videos)
     ]
-    updated = harvest.get("updated")
+    updated = arxiv.get("updated") or harvest.get("updated")
+    if harvest.get("updated") and arxiv.get("updated"):
+        updated = max(harvest.get("updated"), arxiv.get("updated"))
 
     out = ROOT / "site" / "data.json"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -246,6 +250,8 @@ def main() -> None:
         "updated": updated,
         "channels_scanned": harvest.get("channels_scanned", 0),
         "videos_scanned": len(videos),
+        "papers_scanned": arxiv.get("latest_count") or len(arxiv.get("latest") or []),
+        "seo": arxiv.get("seo") or {},
         "window": window_payload(videos),
         "counts": {
             "total": len(site_items),
@@ -253,6 +259,7 @@ def main() -> None:
             "closed": sum(1 for x in site_items if x["category"] == "closed"),
             "open": sum(1 for x in site_items if x["category"] == "open"),
             "downloadable": sum(1 for x in site_items if x.get("download_url")),
+            "arxiv": sum(1 for x in site_items if x.get("source") == "arxiv"),
         },
         "items": site_items,
     }
