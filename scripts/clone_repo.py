@@ -8,6 +8,7 @@ import os
 import re
 import shutil
 import subprocess
+import threading
 import urllib.error
 import urllib.request
 import zipfile
@@ -17,10 +18,73 @@ from settings import clone_dir
 from tokens import auth_headers, load_tokens
 
 UA = {"User-Agent": "ai-news-site/1.0"}
+HF_MAX_WORKERS = 1
+_PROGRESS = threading.local()
 
 ROOT = Path("/home/ojoseph/ai-news")
 DOWNLOADS = ROOT / "downloads"
 REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+
+
+def set_progress_hook(hook) -> None:
+    _PROGRESS.hook = hook
+
+
+def report_progress(done: int | None = None, total: int | None = None, message: str | None = None) -> None:
+    hook = getattr(_PROGRESS, "hook", None)
+    if hook:
+        hook(done=done, total=total, message=message)
+
+
+class _QueueTqdm:
+    def __init__(self, iterable=None, *args, **kwargs):
+        self.iterable = iterable
+        self.total = kwargs.get("total")
+        self.desc = kwargs.get("desc") or "Downloading files"
+        self.n = 0
+        report_progress(self.n, self.total, str(self.desc))
+
+    def update(self, n=1):
+        self.n += n or 0
+        report_progress(self.n, self.total, str(self.desc))
+        return True
+
+    def close(self):
+        report_progress(self.n, self.total if self.total is not None else self.n, str(self.desc))
+
+    def set_description(self, desc=None, refresh=True):
+        if desc:
+            self.desc = desc
+            report_progress(self.n, self.total, str(self.desc))
+
+    def set_postfix(self, *args, **kwargs):
+        return None
+
+    def refresh(self):
+        report_progress(self.n, self.total, str(self.desc))
+
+    def __iter__(self):
+        if self.iterable is None:
+            return iter(())
+        for item in self.iterable:
+            yield item
+            self.update(1)
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *args):
+        self.close()
+
+    def __len__(self):
+        if self.total is not None:
+            return int(self.total)
+        if self.iterable is not None:
+            try:
+                return len(self.iterable)
+            except TypeError:
+                return 0
+        return 0
 
 
 def repo_from_url(url: str | None, host: str) -> str | None:
@@ -240,24 +304,9 @@ def pack_huggingface_zip(
     stage.mkdir(parents=True, exist_ok=True)
     (stage / "repo_id.txt").write_text(repo + "\n", encoding="utf-8")
     token = load_tokens()["huggingface_token"] or None
-    from huggingface_hub import snapshot_download
-
-    try:
-        snapshot_download(
-            repo_id=repo,
-            local_dir=str(snapshot_dir),
-            token=token,
-            ignore_patterns=[".cache/**", ".git/**"],
-        )
-    except Exception:
-        if not token:
-            raise
-        snapshot_download(
-            repo_id=repo,
-            local_dir=str(snapshot_dir),
-            token=None,
-            ignore_patterns=[".cache/**", ".git/**"],
-        )
+    report_progress(message=f"Downloading {repo} files one at a time")
+    _snapshot_huggingface(repo, snapshot_dir, token)
+    report_progress(message=f"Packing {repo} into a zip")
     _zip_tree(snapshot_dir, dest)
     summary_path = write_summary(folder, title or repo, summary)
     shutil.rmtree(stage, ignore_errors=True)
@@ -311,18 +360,24 @@ def download_zip(
         else:
             headers["Range"] = f"bytes={existing}-"
     req = urllib.request.Request(url, headers=headers)
+    report_progress(existing, None, f"Downloading {repo}")
     try:
         with urllib.request.urlopen(req, timeout=120) as resp:
             status = getattr(resp, "status", 200)
             mode = "ab" if existing and status == 206 else "wb"
             if mode == "wb":
                 existing = 0
+            total = _content_total(resp, existing if mode == "ab" else 0)
+            done = existing
+            report_progress(done, total, f"Downloading {repo}")
             with tmp.open(mode) as handle:
                 while True:
                     chunk = resp.read(1024 * 256)
                     if not chunk:
                         break
                     handle.write(chunk)
+                    done += len(chunk)
+                    report_progress(done, total, f"Downloading {repo}")
         tmp.replace(dest)
     except urllib.error.HTTPError as exc:
         if exc.code == 416 and valid_zip(tmp):
@@ -350,6 +405,35 @@ def download_zip(
         "format": "zip",
         "url": url,
     }
+
+
+def _content_total(resp, already: int) -> int | None:
+    length = resp.headers.get("Content-Length")
+    if not length:
+        return None
+    try:
+        size = int(length)
+    except ValueError:
+        return None
+    return already + size if already else size
+
+
+def _snapshot_huggingface(repo: str, snapshot_dir: Path, token: str | None) -> None:
+    from huggingface_hub import snapshot_download
+
+    kwargs = {
+        "repo_id": repo,
+        "local_dir": str(snapshot_dir),
+        "ignore_patterns": [".cache/**", ".git/**"],
+        "max_workers": HF_MAX_WORKERS,
+        "tqdm_class": _QueueTqdm,
+    }
+    try:
+        snapshot_download(token=token, **kwargs)
+    except Exception:
+        if not token:
+            raise
+        snapshot_download(token=None, **kwargs)
 
 
 def _git_env(token: str | None) -> dict:
@@ -410,14 +494,8 @@ def download_huggingface(repo: str, base: Path | None = None) -> dict:
     dest.parent.mkdir(parents=True, exist_ok=True)
     existed = dest.exists() and any(dest.iterdir())
     token = load_tokens()["huggingface_token"] or None
-    from huggingface_hub import snapshot_download
-
-    try:
-        snapshot_download(repo_id=repo, local_dir=str(dest), token=token)
-    except Exception:
-        if not token:
-            raise
-        snapshot_download(repo_id=repo, local_dir=str(dest), token=None)
+    report_progress(message=f"Pulling {repo} files one at a time")
+    _snapshot_huggingface(repo, dest, token)
     action = "updated" if existed else "cloned"
     return {"ok": True, "kind": "huggingface", "repo": repo, "path": str(dest), "action": action}
 

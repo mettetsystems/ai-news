@@ -75,6 +75,7 @@ input,
 }
 
 .tokens,
+.queue,
 .recovery {
   margin: 28px 0 8px;
   padding: 18px;
@@ -83,11 +84,13 @@ input,
 }
 
 .tokens h2,
+.queue h2,
 .recovery h2 {
   margin: 0 0 8px;
   font-size: 22px;
 }
 
+.queue-item,
 .recovery-item {
   display: flex;
   flex-wrap: wrap;
@@ -97,6 +100,7 @@ input,
   border-top: 1px solid var(--line);
 }
 
+.queue-item p,
 .recovery-item p {
   margin: 4px 0 0;
   color: var(--muted);

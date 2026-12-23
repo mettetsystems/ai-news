@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AI News Desk</title>
-    <link rel="stylesheet" href="styles.css?v=6" />
+    <link rel="stylesheet" href="styles.css?v=8" />
   </head>
   <body>
     <header class="top">
@@ -14,7 +14,8 @@
         <p class="lede">
           Each project has a three-sentence summary, a GitHub or Hugging Face
           link when one exists, and a Download button for open-source models that saves a zip file
-          into a new folder with the same summary. Interrupted downloads can be recovered and resumed.
+          into a new folder with the same summary. Downloads wait in a queue until you start it, then run one at a time.
+          Interrupted downloads can be recovered and resumed.
           Pull repo clones the directory only when you ask for it.
           News stays in a rolling six-month window, and downloadable models stay for up to two years.
         </p>
@@ -55,6 +56,21 @@
         <p class="meta" id="token-status">Checking saved tokens…</p>
       </section>
 
+      <section class="queue" aria-label="Download queue">
+        <h2>Download queue</h2>
+        <p class="hint">
+          Download, Pull repo, and Recover add jobs to this queue. Jobs stay queued until you start
+          the queue. Then one job runs at a time so large model files do not compete for the same
+          disk and network connection.
+        </p>
+        <p class="meta" id="queue-status">Queue is idle.</p>
+        <div id="queue-list"></div>
+        <div class="token-actions">
+          <button type="button" id="start-queue">Start queue</button>
+          <button type="button" id="pause-queue">Pause queue</button>
+        </div>
+      </section>
+
       <section class="recovery" aria-label="Download recovery">
         <h2>Download recovery</h2>
         <p class="hint">
@@ -85,6 +101,6 @@
       <section class="grid" id="grid"></section>
     </main>
 
-    <script src="app.js?v=9"></script>
+    <script src="app.js?v=11"></script>
   </body>
 </html>

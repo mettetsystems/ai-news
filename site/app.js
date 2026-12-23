@@ -13,6 +13,10 @@ const cloneDir = document.getElementById("clone-dir");
 const recoveryStatus = document.getElementById("recovery-status");
 const recoveryList = document.getElementById("recovery-list");
 const recoverAll = document.getElementById("recover-all");
+const queueStatus = document.getElementById("queue-status");
+const queueList = document.getElementById("queue-list");
+const startQueue = document.getElementById("start-queue");
+const pauseQueue = document.getElementById("pause-queue");
 
 let items = [];
 let filter = "all";
@@ -106,11 +110,102 @@ async function refreshRecovery() {
   }
 }
 
+function jobLabel(job) {
+  if (job.status === "running") return job.message || "Running";
+  if (job.status === "queued") return `Queued · ${job.position} in line · waiting to start`;
+  if (job.status === "done") return job.message || "Done";
+  if (job.status === "cancelled") return "Cancelled";
+  return job.error || job.message || "Failed";
+}
+
+function renderQueue(payload) {
+  const jobs = payload.jobs || [];
+  const active = jobs.filter((job) => job.status === "queued" || job.status === "running");
+  queueList.replaceChildren();
+  startQueue.disabled = !active.length || !payload.paused;
+  pauseQueue.disabled = Boolean(payload.paused);
+  if (!active.length) {
+    queueStatus.textContent = "Queue is idle.";
+    startQueue.disabled = true;
+    pauseQueue.disabled = true;
+    return payload;
+  }
+  const running = payload.running;
+  if (running) {
+    queueStatus.textContent = `Running ${running.name || running.repo} · ${active.length - 1} waiting`;
+  } else if (payload.paused) {
+    queueStatus.textContent = `${active.length} queued · press Start queue to begin`;
+  } else {
+    queueStatus.textContent = `${active.length} waiting`;
+  }
+  for (const job of active) {
+    const item = document.createElement("div");
+    item.className = "queue-item";
+    const text = document.createElement("div");
+    const title = document.createElement("strong");
+    title.textContent = job.name || job.repo;
+    const detail = document.createElement("p");
+    const bytes = job.bytes_done ? ` · ${formatBytes(job.bytes_done)}${job.bytes_total ? ` / ${formatBytes(job.bytes_total)}` : ""}` : "";
+    detail.textContent = `${job.action} · ${job.kind} · ${job.repo} · ${jobLabel(job)}${bytes}`;
+    text.append(title, detail);
+    item.append(text);
+    if (job.status === "queued") {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = "Cancel";
+      button.addEventListener("click", () => cancelJob(job.id));
+      item.append(button);
+    }
+    queueList.append(item);
+  }
+  return payload;
+}
+
+async function refreshQueue() {
+  try {
+    const res = await fetch("/api/queue");
+    if (!res.ok) throw new Error("queue API unavailable");
+    return renderQueue(await res.json());
+  } catch (error) {
+    queueStatus.textContent = "Start the site with make start to queue downloads.";
+    return { jobs: [] };
+  }
+}
+
+async function waitForJob(jobId, onUpdate) {
+  while (true) {
+    const res = await fetch(`/api/queue/${jobId}`);
+    const job = await res.json();
+    if (!res.ok) throw new Error(job.error || "queue job missing");
+    if (onUpdate) onUpdate(job);
+    await refreshQueue();
+    if (job.status === "done") return job;
+    if (job.status === "error" || job.status === "cancelled") {
+      throw new Error(job.error || job.message || "download failed");
+    }
+    await new Promise((resolve) => setTimeout(resolve, 700));
+  }
+}
+
+async function cancelJob(jobId) {
+  const res = await fetch("/api/queue/cancel", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ id: jobId }),
+  });
+  const payload = await res.json();
+  if (!res.ok || payload.ok === false) {
+    queueStatus.textContent = payload.error || "Could not cancel job";
+    return;
+  }
+  await refreshQueue();
+}
+
 async function recoverDownload(row, button) {
   button.disabled = true;
   const original = button.textContent;
-  button.textContent = "Recovering…";
-  recoveryStatus.textContent = `Recovering ${row.name || row.repo}…`;
+  button.textContent = "Queued…";
+  recoveryStatus.textContent = `Queued ${row.name || row.repo}`;
   try {
     const res = await fetch("/api/recover", {
       method: "POST",
@@ -121,7 +216,11 @@ async function recoverDownload(row, button) {
     if (!res.ok || payload.ok === false) {
       throw new Error(payload.error || "recovery failed");
     }
-    recoveryStatus.textContent = `Recovered ${row.name || row.repo} to ${payload.path}`;
+    const job = await waitForJob(payload.job.id, (current) => {
+      button.textContent = current.status === "queued" ? "Queued…" : "Recovering…";
+      recoveryStatus.textContent = `${jobLabel(current)} · ${row.name || row.repo}`;
+    });
+    recoveryStatus.textContent = `Recovered ${row.name || row.repo} to ${job.result.path}`;
   } catch (error) {
     button.textContent = original;
     button.disabled = false;
@@ -134,7 +233,7 @@ async function recoverDownload(row, button) {
 async function pullRepo(item, button, note, action) {
   button.disabled = true;
   const original = button.textContent;
-  button.textContent = action === "zip" ? "Downloading…" : "Pulling…";
+  button.textContent = "Queued…";
   note.textContent = "";
   try {
     const res = await fetch("/api/clone", {
@@ -146,12 +245,22 @@ async function pullRepo(item, button, note, action) {
     if (!res.ok || !payload.ok) {
       throw new Error(payload.error || "pull failed");
     }
-    if (payload.format === "zip") {
+    const job = await waitForJob(payload.job.id, (current) => {
+      if (current.status === "queued") {
+        button.textContent = "Queued…";
+        note.textContent = `Queued · ${current.position} in line · start the queue to download`;
+      } else {
+        button.textContent = action === "zip" ? "Downloading…" : "Pulling…";
+        note.textContent = current.message || "";
+      }
+    });
+    const result = job.result || {};
+    if (result.format === "zip") {
       button.textContent = "Downloaded";
     } else {
-      button.textContent = payload.action === "updated" ? "Updated" : "Pulled";
+      button.textContent = result.action === "updated" ? "Updated" : "Pulled";
     }
-    note.textContent = `Saved to ${payload.path}`;
+    note.textContent = `Saved to ${result.path}`;
     refreshRecovery();
   } catch (error) {
     button.textContent = original;
@@ -277,9 +386,26 @@ cloneForm.addEventListener("submit", async (event) => {
   await refreshRecovery();
 });
 
+async function setQueueRunning(start) {
+  const res = await fetch(start ? "/api/queue/start" : "/api/queue/pause", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({}),
+  });
+  const payload = await res.json();
+  if (!res.ok || payload.ok === false) {
+    queueStatus.textContent = payload.error || "Could not update the queue";
+    return;
+  }
+  renderQueue(payload);
+}
+
+startQueue.addEventListener("click", () => setQueueRunning(true));
+pauseQueue.addEventListener("click", () => setQueueRunning(false));
+
 recoverAll.addEventListener("click", async () => {
   recoverAll.disabled = true;
-  recoveryStatus.textContent = "Recovering incomplete downloads…";
+  recoveryStatus.textContent = "Adding incomplete downloads to the queue…";
   try {
     const res = await fetch("/api/recover", {
       method: "POST",
@@ -287,15 +413,20 @@ recoverAll.addEventListener("click", async () => {
       body: JSON.stringify({ all: true }),
     });
     const payload = await res.json();
-    const recovered = (payload.recovered || []).length;
-    const failed = (payload.failed || []).length;
-    recoveryStatus.textContent = failed
-      ? `Recovered ${recovered}, ${failed} still incomplete`
-      : `Recovered ${recovered} download${recovered === 1 ? "" : "s"}`;
+    if (!res.ok || payload.ok === false) {
+      throw new Error(payload.error || "recovery failed");
+    }
+    const queued = payload.queued || [];
+    const skipped = payload.skipped || [];
+    recoveryStatus.textContent = skipped.length
+      ? `Queued ${queued.length} ${queued.length === 1 ? "recovery" : "recoveries"}, ${skipped.length} skipped · start the queue to begin`
+      : `Queued ${queued.length} ${queued.length === 1 ? "recovery" : "recoveries"} · start the queue to begin`;
   } catch (error) {
     recoveryStatus.textContent = error.message;
   }
+  recoverAll.disabled = false;
   await refreshRecovery();
+  await refreshQueue();
 });
 
 fetch("data.json")
@@ -315,3 +446,7 @@ fetch("data.json")
 
 refreshTokenStatus();
 refreshRecovery();
+refreshQueue();
+setInterval(() => {
+  refreshQueue();
+}, 1500);

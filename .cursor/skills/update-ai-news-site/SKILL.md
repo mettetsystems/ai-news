@@ -63,6 +63,7 @@ python3 /home/ojoseph/ai-news/scripts/update_site.py
    - every `github_url` is marked live in `data/github_link_status.json`
    - open-source models have `download_url`, preferring a zip URL when one is available
    - Download saves a zip into a new folder with `summary.txt` and does not clone unless Pull repo is used
+   - Download, Pull repo, and Recover enter a queue and stay paused until the queue is started, then run one job at a time
    - Download recovery resumes interrupted zip and Hugging Face downloads and repairs missing `summary.txt` files
 
 6. Serve and verify the site:
@@ -71,7 +72,7 @@ python3 /home/ojoseph/ai-news/scripts/update_site.py
 make -C /home/ojoseph/ai-news start
 ```
 
-Open `http://127.0.0.1:8765` and confirm cards show the paragraph, source links, and Download buttons. Confirm the Local tokens form can save GitHub and Hugging Face tokens, that the clone directory can be changed, that Download saves a zip into a new folder with `summary.txt`, that Download recovery lists interrupted downloads, and that Pull repo clones only when requested.
+Open `http://127.0.0.1:8765` and confirm cards show the paragraph, source links, and Download buttons. Confirm the Local tokens form can save GitHub and Hugging Face tokens, that the clone directory can be changed, that Download saves a zip into a new folder with `summary.txt`, that Download recovery lists interrupted downloads, that Pull repo clones only when requested, that Download adds a job to the queue without starting it, and that Start queue runs one job at a time.
 
 ## 24-hour updates
 
@@ -87,6 +88,7 @@ bash /home/ojoseph/ai-news/scripts/install_daily_update.sh
 - Prefer Hugging Face for model downloads and GitHub for source-only projects.
 - Prefer zip downloads for models: published `.zip` files first, then the GitHub source archive zip. Hugging Face models without a published zip are packed into a zip locally. Do not clone a repo directory unless the user clicks Pull repo.
 - Keep partial zip files and Hugging Face staging directories after an interrupted download. Recover resumes those files instead of starting over.
+- Queue downloads so they wait until Start queue is pressed. Then only one zip, pack, clone, or recovery job runs at a time. Hugging Face file downloads also use one worker.
 - Keep existing classified catalog items in `data/catalog.json`; add newly mentioned GitHub or Hugging Face projects from descriptions.
 - Validate GitHub links with the headless browser before they are written to `data/catalog.json` or `site/data.json`. Strip any GitHub URL that fails the check.
 - Write `site/data.json` from the rolling six-month news window, and keep downloadable models for up to two years.

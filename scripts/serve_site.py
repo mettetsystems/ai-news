@@ -14,8 +14,9 @@ ROOT = SCRIPTS.parent
 SITE = ROOT / "site"
 sys.path.insert(0, str(SCRIPTS))
 
-from clone_repo import pull_repo, pull_target  # noqa: E402
-from download_recovery import recover_all, recover_one, scan_downloads  # noqa: E402
+from clone_repo import pull_target  # noqa: E402
+from download_queue import QUEUE  # noqa: E402
+from download_recovery import scan_downloads  # noqa: E402
 from settings import clone_dir, load_settings, save_settings  # noqa: E402
 from tokens import save_tokens, token_status  # noqa: E402
 
@@ -65,6 +66,16 @@ class Handler(SimpleHTTPRequestHandler):
             return
         if path == "/api/recovery":
             self._json(200, scan_downloads(clone_dir(), load_items()))
+            return
+        if path == "/api/queue":
+            self._json(200, QUEUE.snapshot())
+            return
+        if path.startswith("/api/queue/"):
+            job = QUEUE.job(path.rsplit("/", 1)[-1])
+            if not job:
+                self._json(404, {"ok": False, "error": "job not found"})
+                return
+            self._json(200, {"ok": True, **job})
             return
         if path == "/api/downloads":
             items = []
@@ -119,19 +130,62 @@ class Handler(SimpleHTTPRequestHandler):
         if path == "/api/recover":
             try:
                 if payload.get("all"):
-                    result = recover_all(clone_dir(), load_items())
-                    self._json(200 if result.get("ok") else 500, result)
+                    result = QUEUE.enqueue_recover_all(load_items())
+                    self._json(200, result)
                     return
                 kind = str(payload.get("kind") or "").strip()
                 repo = str(payload.get("repo") or "").strip()
                 if not kind or not repo:
                     self._json(400, {"ok": False, "error": "kind and repo are required"})
                     return
-                result = recover_one(kind, repo, clone_dir(), load_items())
+                item = next(
+                    (
+                        row
+                        for row in load_items()
+                        if (pull_target(row) or {}).get("kind") == kind
+                        and (pull_target(row) or {}).get("repo") == repo
+                    ),
+                    None,
+                )
+                job = QUEUE.enqueue_recover(
+                    kind=kind,
+                    repo=repo,
+                    title=(item or {}).get("name") or repo,
+                    item_i=(item or {}).get("i"),
+                )
             except Exception as exc:  # noqa: BLE001
                 self._json(500, {"ok": False, "error": str(exc)})
                 return
-            self._json(200, result)
+            self._json(200, {"ok": True, "queued": True, "job": job, "queue": QUEUE.snapshot()})
+            return
+
+        if path == "/api/queue/start":
+            try:
+                queue = QUEUE.start()
+            except RuntimeError as exc:
+                self._json(409, {"ok": False, "error": str(exc)})
+                return
+            self._json(200, queue)
+            return
+
+        if path == "/api/queue/pause":
+            self._json(200, QUEUE.pause())
+            return
+
+        if path == "/api/queue/cancel":
+            job_id = str(payload.get("id") or "").strip()
+            if not job_id:
+                self._json(400, {"ok": False, "error": "id is required"})
+                return
+            try:
+                job = QUEUE.cancel(job_id)
+            except KeyError:
+                self._json(404, {"ok": False, "error": "job not found"})
+                return
+            except RuntimeError as exc:
+                self._json(409, {"ok": False, "error": str(exc)})
+                return
+            self._json(200, {"ok": True, "job": job, "queue": QUEUE.snapshot()})
             return
 
         if path == "/api/clone":
@@ -159,19 +213,18 @@ class Handler(SimpleHTTPRequestHandler):
                 action = str(payload.get("action") or "").strip().lower()
                 if action not in {"zip", "clone"}:
                     action = "zip" if item and item.get("download_url") else "clone"
-                result = pull_repo(
-                    target["kind"],
-                    target["repo"],
-                    clone_dir(),
-                    prefer_zip=action == "zip",
-                    zip_only=action == "zip",
+                job = QUEUE.enqueue_pull(
+                    kind=target["kind"],
+                    repo=target["repo"],
+                    action=action,
                     title=(item or {}).get("name"),
                     summary=(item or {}).get("description"),
+                    item_i=(item or {}).get("i"),
                 )
             except Exception as exc:  # noqa: BLE001
                 self._json(500, {"ok": False, "error": str(exc)})
                 return
-            self._json(200, result)
+            self._json(200, {"ok": True, "queued": True, "job": job, "queue": QUEUE.snapshot()})
             return
 
         self._json(404, {"ok": False, "error": "not found"})
