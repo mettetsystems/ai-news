@@ -1,20 +1,1423 @@
 {
-  "updated": "2026-12-23T14:16:31.968123+00:00",
+  "updated": "2026-12-24T23:50:30.498298+00:00",
   "channels_scanned": 50,
-  "videos_scanned": 786,
+  "videos_scanned": 841,
   "window_days": 730,
   "window": {
     "days": 180,
     "news_days": 180,
     "model_days": 730,
-    "start": "2026-06-26",
-    "end": "2026-12-23",
-    "model_start": "2024-12-23",
-    "videos": 765,
-    "model_videos": 786
+    "start": "2026-06-27",
+    "end": "2026-12-24",
+    "model_start": "2024-12-24",
+    "videos": 820,
+    "model_videos": 841
   },
   "failures": [],
   "videos": [
+    {
+      "channel": "Code Bear",
+      "channel_id": "UCTXiHVtLmYCRr_xGoWeefqg",
+      "video_id": "Gw7dBI5tLsY",
+      "title": "Which Helmet Has 5 Million Triangles?",
+      "published": "2026-12-24T22:22:14+00:00",
+      "url": "https://www.youtube.com/shorts/Gw7dBI5tLsY",
+      "description": "A or B? One of these helmets has more triangles than seven fully armored knights. Pick one before the reveal.\n\nI took the Sunward Knight’s helmet from Tripo into Blender and cut it from 4,992,618 triangles to 68,000. So why does the light still catch those tiny gold details?\n\nWatch what happens when I put the helmet on a flat card and turn it sideways. That’s the trick behind normal maps. In the game, I kept the helmet’s 3D shape and baked the fine detail onto it.\n\nCheck the related video for the full breakdown of how I built The Cinder Ward with GPT-6.3 Astra, Tripo and Blender.\n\n#GameDev #Blender #NormalMapping #CinderWard #Shorts",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Matthew Berman",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "video_id": "2iuzNvgB5OY",
+      "title": "The New Way to Prompt AI in Under 3 Minutes",
+      "published": "2026-12-24T22:09:39+00:00",
+      "url": "https://www.youtube.com/shorts/2iuzNvgB5OY",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ],
+        "all": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ]
+      }
+    },
+    {
+      "channel": "Kingy AI",
+      "channel_id": "UC51g2r_bWOQq-7Y-VwU9sYA",
+      "video_id": "gCuoLCU_gac",
+      "title": "RayNeo GT Review: I Played GTA 6 on a 231-Inch Screen Nobody Else Can See",
+      "published": "2026-12-24T20:18:23+00:00",
+      "url": "https://www.youtube.com/watch?v=gCuoLCU_gac",
+      "description": "🛒 GET THE RAYNEO GT\n\nAmazon:\nhttps://www.amazon.com/dp/B0H86VHPMM?maas=maas_adg_7370A78F4D4C514CABB713412F44E1BA_afap_abs&ref_=aa_maas&tag=maas\n\nRayNeo Store:\nhttps://www.rayneo.com/products/rayneo-gt-ar-glasses?utm_source=KOL&utm_medium=KingyAI&utm_campaign=gt\n\nI played GTA 6 on a 231-inch screen that only I can see. It weighs 68 grams, and it's not a TV. It's the RayNeo GT AR glasses.\n\nIn this review I hook the RayNeo GT up to an Xbox, play GTA 6 on it, and answer one question: can a pair of AR glasses really replace your TV for a game this big? I also cover the one thing nobody tells you about connecting AR glasses to a console, plus where they fall a little short.\n\n⏱️ CHAPTERS\n0:00 The world's first what?\n0:29 GTA 6 on a 231-inch screen\n1:05 What is the RayNeo GT?\n1:43 Xbox and PS5 setup: the adapter you need\n2:13 First look at Vice City on the GT\n2:26 Picture quality: sharpness and Micro-OLED\n2:59 Native 3DoF explained\n3:25 Bang & Olufsen sound: is it good enough?\n3:55 AI HDR and AI 2D-to-3D\n4:28 The honest stuff: 30 fps, cables and fit\n5:06 Comfort over long sessions\n5:24 Dolby Vision with Pocket TV Pro\n5:46 Verdict: can it replace your TV?\n6:31 Who should buy the RayNeo GT?\n\n🕶️ RAYNEO GT KEY SPECS (RayNeo's figures)\n• Virtual screen sizes: 136\", 201\" or 231\"\n• Weight: 68 g\n• Displays: two 0.6\" Micro-OLED panels, 1920 x 1080 per eye\n• Field of view: 46°\n• Sharpness: 49 pixels per degree\n• Refresh rate: up to 120 Hz in 2D, 60 Hz in 3D\n• Perceived brightness: up to 1,200 nits (336 nits in Pinned Mode)\n• Contrast: 200,000:1\n• Color: 98% DCI-P3\n• Head tracking: native 3DoF with Pinned, Steady and Follow modes\n• Audio: four speakers, tuned with Bang & Olufsen\n• Dimming: 3840 Hz\n\n🎮 HOW TO CONNECT IT\n• USB-C phones, laptops and handhelds such as the Steam Deck: one USB-C cable, if the device supports video out over USB-C (DisplayPort Alt Mode)\n• Xbox and PlayStation: console HDMI into the RayNeo HDMI Adapter, a USB-C PD charger into the adapter, then the adapter into the glasses\n• Dolby Vision: needs the RayNeo Pocket TV Pro and Dolby Vision content\n\n✅ WHAT I LIKED\n• A huge private screen, with deep blacks for night driving in Vice City\n• Comfortable for hours\n• The screen can stay put in the room when you turn your head\n\n⚠️ WHAT TO KNOW FIRST\n• You're tethered: this is a couch setup\n• The built-in sound is a little light in big moments\n• The picture sat a little low for me until I nudged the glasses up\n• GTA 6 runs at 30 fps on my Xbox. That's the game, not the glasses\n\n💬 Would you swap your TV for AR glasses? And do you want to see me play GTA 6 on the channel? Tell me in the comments.\n\n👍 If this helped, like the video and subscribe to Kingy AI for more AI and tech reviews.\n🌐 https://kingy.ai\n\n#RayNeo #RayNeoGT #smartglasses #XRGlasses",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://www.amazon.com/dp/B0H86VHPMM?maas=maas_adg_7370A78F4D4C514CABB713412F44E1BA_afap_abs&ref_=aa_maas&tag=maas",
+          "https://www.rayneo.com/products/rayneo-gt-ar-glasses?utm_source=KOL&utm_medium=KingyAI&utm_campaign=gt",
+          "https://kingy.ai"
+        ],
+        "all": [
+          "https://www.amazon.com/dp/B0H86VHPMM?maas=maas_adg_7370A78F4D4C514CABB713412F44E1BA_afap_abs&ref_=aa_maas&tag=maas",
+          "https://www.rayneo.com/products/rayneo-gt-ar-glasses?utm_source=KOL&utm_medium=KingyAI&utm_campaign=gt",
+          "https://kingy.ai"
+        ]
+      }
+    },
+    {
+      "channel": "Matthew Berman",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "video_id": "YR6uuStJez8",
+      "title": "Claude Noticed I Forgot to Plug In My Laptop",
+      "published": "2026-12-24T20:07:25+00:00",
+      "url": "https://www.youtube.com/shorts/YR6uuStJez8",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ],
+        "all": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ]
+      }
+    },
+    {
+      "channel": "Two Minute Papers",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "video_id": "0m_ksWy_J9c",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "published": "2026-12-24T19:59:42+00:00",
+      "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+      "description": "",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Latent Space",
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "video_id": "-qR0XiuQCDo",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "published": "2026-12-24T19:22:18+00:00",
+      "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+      "description": "Greptile’s customers trusted the bot to merge pull requests before Greptile did. So which changes would CEO Daksh Gupta let through today? His answer depends a lot on whether the diff touches billing.\n\nA developer in London built a code reviewer on top of Greptile’s API before the founders did. Customers also wired up the loop that became Grep Loop. A reviewer flags a bug, a coding agent pushes a fix, and the reviewer checks again.\n\nThere’s a catch. A human can ignore a nitpick. An agent might rewrite working code to satisfy it. How do you measure what a review actually improved?\n\nSince we recorded, Greptile shipped v6. The intro covers the new $1 Base review and the company’s Validation Bench results.\n\nThanks to our sponsor GiveDirectly. Learn how families decide what to do with a direct cash transfer at https://givedirectly.org/\n\nDaksh Gupta https://x.com/dakshgup\nGreptile https://x.com/greptile\nGreptile v6 https://www.greptile.com/blog/greptile-v6\nValidation Bench https://validationbench.com/\n$50M Series B https://www.greptile.com/blog/series-b\nHow to Build a Code Review Agent https://www.greptile.com/blog/how-to-build-a-code-review-agent\nHow to Kill the Code Review https://latent.space/p/reviews-dead/\n\nChapters\n00:00 Cold open\n00:44 Greptile v6 and Validation Bench\n02:25 GiveDirectly · sponsor\n03:57 Daksh Gupta on validating code\n05:23 Independent review\n08:11 Precision & cost\n10:28 What counts as a bug?\n12:01 The first prototype\n14:36 The customer pivot\n18:14 Finding pull\n22:48 Benchmark’s bet\n27:57 Picking a winner\n32:29 The agent rewrite\n37:40 Codebase context\n40:44 A semantic cache\n44:08 Tools for agents\n46:20 Build vs. buy\n49:39 Measuring quality\n53:06 Competing with labs\n55:43 Buying inference\n58:51 Pricing & auto-merge\n1:01:34 Author intent\n1:04:21 Series B\n1:06:41 Scaling engineering\n1:10:36 Teams of agents\n1:13:28 Grep Loop\n1:15:21 Software factories\n1:17:33 Security checks\n1:19:02 Making work fun\n1:21:46 Beyond coding\n\nSponsorship and business inquiries: business@latent.space",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://givedirectly.org/",
+          "https://x.com/dakshgup",
+          "https://x.com/greptile",
+          "https://www.greptile.com/blog/greptile-v6",
+          "https://validationbench.com/",
+          "https://www.greptile.com/blog/series-b",
+          "https://www.greptile.com/blog/how-to-build-a-code-review-agent",
+          "https://latent.space/p/reviews-dead/"
+        ],
+        "all": [
+          "https://givedirectly.org/",
+          "https://x.com/dakshgup",
+          "https://x.com/greptile",
+          "https://www.greptile.com/blog/greptile-v6",
+          "https://validationbench.com/",
+          "https://www.greptile.com/blog/series-b",
+          "https://www.greptile.com/blog/how-to-build-a-code-review-agent",
+          "https://latent.space/p/reviews-dead/"
+        ]
+      }
+    },
+    {
+      "channel": "TheAIGRID",
+      "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
+      "video_id": "Z9suDSztQWM",
+      "title": "Anthropic’s New Claude Opus 5.6 Is Actually INSANE",
+      "published": "2026-12-24T19:15:24+00:00",
+      "url": "https://www.youtube.com/watch?v=Z9suDSztQWM",
+      "description": "🌐Subscribe To My Newsletter - https://theaigrid.com\n🎧 Listen on Spotify: https://creators.spotify.com/pod/profile/TheAIGRID/\n\nMy honest take: Opus 5.6 is genuinely great at 3D and design work, but when I tested it myself against Opus 5.5 and GPT-6.3 Astra, it wasn't the giant leap the launch demos make it look like. Its car engine simulation was incredible, but its F1 pit stop car drove straight through its own crew, and Astra's version of the same prompt looked far better. But this is the third frontier lab in a week that I've watched put walls around its best AI, and I don't think the blocks stay at one in a thousand conversations for people doing serious research. So tell me: which AI are you using right now, has Opus 5.6 made you switch, and should AI companies get to decide which questions you can ask their best model?\n\n\n⏱️ Chapters\n0:00 Intro\n1:24 Is it better than ChatGPT and Gemini?\n5:23 What can it actually do?\n10:45 I tested it myself (Opus 5.6 vs Opus 5.5 vs GPT-6.3 Astra)\n15:06 What people are saying about Opus 5.6\n17:26 Parts of Opus 5.6 are locked\n22:24 The weird stuff in the safety report\n25:27 Not everyone is impressed\n28:40 The bigger picture\n30:41 My honest take\n\n🔗 Main links from this video\n1. Anthropic, Introducing Claude Opus 5.6: https://www.anthropic.com/news/claude-opus-5-6\n\n🎥 Credits\nDemo clips from Anthropic's official Claude Opus 5.6 launch videos, plus demo videos from Felix Rieseberg (@felixrieseberg) and Tyler Nishida. The X posts I react to are opinions, credited on screen with each person's name. The \"I tested it myself\" section is my own footage.\n\n🎵 Music Used\nLEMMiNO - Cipher\nhttps://www.youtube.com/watch?v=b0q5PR1xpA0\nCC BY-SA 4.0\nLEMMiNO - Encounters\n\n📩 (For Sponsorship Enquiries) aigrid@faiz.mov\n📩 (Contact Me Directly) contact@theaigrid.com",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://theaigrid.com",
+          "https://creators.spotify.com/pod/profile/TheAIGRID/",
+          "https://www.anthropic.com/news/claude-opus-5-6"
+        ],
+        "all": [
+          "https://theaigrid.com",
+          "https://creators.spotify.com/pod/profile/TheAIGRID/",
+          "https://www.anthropic.com/news/claude-opus-5-6",
+          "https://www.youtube.com/watch?v=b0q5PR1xpA0"
+        ]
+      }
+    },
+    {
+      "channel": "Cognitive Revolution",
+      "channel_id": "UCjNRVMBVI30Sak_p6HRWhIA",
+      "video_id": "iPmKODJXwbY",
+      "title": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+      "published": "2026-12-24T19:08:22+00:00",
+      "url": "https://www.youtube.com/watch?v=iPmKODJXwbY",
+      "description": "Nathan Labenz and Prakash Narayanan examine OpenAI's GPT-Ada, a frontier model described inside the labs as a discovery machine but available only to select customers, and Anthropic's report that Claude now leads about half of its own AI research. Axiom Math's Carina Hong discusses formal verification and why AI agent swarms will need it, while Emergent's Mukund Jha explains how even small businesses are building custom software without a discovery machine. With questions of access and lab accountability at stake, law professor Kevin Frazier introduces the Model Governance Observatory, which checks whether frontier labs follow their own rules. The hosts also pitch regulatory ideas, including Prakash's case for a Glass-Steagall Act for AI, to Rep.\n\nFor full show notes, links, and references, read the episode page:\nhttps://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/\n\nSPONSOR:\nClaude: Claude is the AI collaborator built for problem solvers, extending your thinking across coding, modeling, and strategic workflows. Get started and discover Claude Pro at https://claude.ai/tcr\n\nCHAPTERS:\n(00:00) Episode preview\n(04:50) GPT-Ada discovery machine (Part 1)\n(15:45) Sponsor: Claude\n(17:02) GPT-Ada discovery machine (Part 2)\n(17:03) Formally verifying OpenSSL\n(27:34) Who gets access\n(41:03) Small businesses building software\n(50:47) Governing frontier labs\n(01:06:58) AI research inside Anthropic\n(01:19:42) Congressman Liccardo on safety\n(01:31:25) RSI and power concentration\n(01:42:31) An invitation to insiders\n(01:46:44) Episode Outro\n(01:49:45) Outro\n\nPRODUCED BY:\nhttps://aipodcast.ing\n\nSOCIAL LINKS:\nWebsite: https://www.cognitiverevolution.ai\nTwitter (Podcast): https://x.com/cogrev_podcast\nTwitter (Nathan): https://x.com/labenz\nLinkedIn: https://linkedin.com/in/nathanlabenz/\nYoutube: https://youtube.com/@CognitiveRevolutionPodcast\nApple: https://podcasts.apple.com/de/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431\nSpotify: https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+          "https://claude.ai/tcr",
+          "https://aipodcast.ing",
+          "https://www.cognitiverevolution.ai",
+          "https://x.com/cogrev_podcast",
+          "https://x.com/labenz",
+          "https://linkedin.com/in/nathanlabenz/",
+          "https://podcasts.apple.com/de/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431",
+          "https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk"
+        ],
+        "all": [
+          "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+          "https://claude.ai/tcr",
+          "https://aipodcast.ing",
+          "https://www.cognitiverevolution.ai",
+          "https://x.com/cogrev_podcast",
+          "https://x.com/labenz",
+          "https://linkedin.com/in/nathanlabenz/",
+          "https://youtube.com/@CognitiveRevolutionPodcast",
+          "https://podcasts.apple.com/de/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431",
+          "https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk"
+        ]
+      }
+    },
+    {
+      "channel": "Dwarkesh Patel",
+      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+      "video_id": "STDkVQCNCBM",
+      "title": "Why are simple chores so hard for robots? - Sergey Levine",
+      "published": "2026-12-24T18:40:18+00:00",
+      "url": "https://www.youtube.com/shorts/STDkVQCNCBM",
+      "description": "",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Machine Learning Street Talk",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "video_id": "gNyceR67wOg",
+      "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+      "published": "2026-12-24T17:45:02+00:00",
+      "url": "https://www.youtube.com/watch?v=gNyceR67wOg",
+      "description": "ChatGPT can produce fluent language. Does it understand any of it? I took that question to Prof. Yosef Grodzinsky, one of the founders of neurolinguistics and a longtime mentee of Noam Chomsky. \n\nSPONSOR:\nThis episode is brought to you by GiveDirectly, a nonprofit that sends no-strings cash straight to families in extreme poverty. Their research and financials are all public at https://givedirectly.org/mlst\n\nWe filmed him at Forschungszentrum Jülich in Germany, in the Institute of Neuroscience and Medicine (INM-1) run by Prof. Katrin Amunts. Language gets studied there at two very different scales: human brain tissue cut 50 micrometres at a time and imaged under polarised light, and the JUPITER exascale supercomputer just down the road.\n\nFor decades two traditions have talked past each other. One builds language from grammatical rules and structure you cannot see. The other learns it from data by predicting the next word. Yosef wrote a book about this, \"How Deeply Human Is Language?\". So what evidence would make abstract syntax physically real in brain tissue? And what would a machine actually need to model language, rather than just perform it?\n\nAlong the way we tour the Jülich brain lab with Denise Kalbe and Markus Cremer and talk exascale computing with Prof. Thomas Lippert. We look at why every human brain is a fingerprint, with two-thirds of the cortex folded away inside the sulci. We also put two frontier models through whiteboard tests on ellipsis, where there is no next word to predict. GPT-5.5 passed using textbook formal-semantics notation and the other model failed, which still leaves the question of how it got there. There is also previously unreleased footage from our June 2023 interview with Noam Chomsky. We finish on why linguists and AI engineers need to work together.\n\nGET THE BOOK:\nYosef Grodzinsky, \"How Deeply Human Is Language?: Chomsky, the Brain, and the AI Fantasy\" (MIT Press): https://mitpress.mit.edu/9780262052009/how-deeply-human-is-language/\n\nINTERACTIVE TRANSCRIPT:\nhttps://app.rescript.info/share/l_syymrkIBgHNnzl9vq6StNj_cCG1kj3x1AC1szPvyg\n\nTABLE OF CONTENTS:\n0:00 Introduction\n3:42 Pieces of Cognition, Pieces of Brain\n8:06 Slicing a Brain\n12:48 Sponsor: GiveDirectly\n15:26 The Wrong Scoreboard\n20:18 The Grammar Test\n35:35 A Machine That Is Too Good\n45:13 A Rule Called MOVE\n52:21 A Neural Address\n1:03:38 What Would Change His Mind?\n1:12:03 What Linguists Can Offer\n\nREFERENCES (most relevant first):\nGrodzinsky et al. (2020), Logical negation mapped onto the brain, Brain Struct Funct 225: https://doi.org/10.1007/s00429-019-01975-w\nHinton, Nobel Prize first-reactions interview (Oct 2024): https://www.nobelprize.org/prizes/physics/2024/hinton/interview/\nMokyr (2002), The Gifts of Athena, Princeton UP: https://doi.org/10.1515/9781400829439\nSanti & Grodzinsky (2007), Working memory and syntax interact in Broca's area, NeuroImage 37: https://doi.org/10.1016/j.neuroimage.2007.04.047\nSanti & Grodzinsky (2010), fMRI adaptation dissociates syntactic complexity dimensions, NeuroImage 51: https://doi.org/10.1016/j.neuroimage.2010.03.034\nTuring (1950), Computing Machinery and Intelligence, Mind 59: https://doi.org/10.1093/mind/LIX.236.433\nFodor (1983), The Modularity of Mind, MIT Press: https://doi.org/10.7551/mitpress/4737.001.0001\nBrodmann (1909), Vergleichende Lokalisationslehre der Grosshirnrinde (Wellcome Collection): https://wellcomecollection.org/works/vrnkkxtj\nGrodzinsky, Pieperhoff & Thompson (2021), Stable brain loci for the processing of complex syntax, Cortex 142: https://doi.org/10.1016/j.cortex.2021.06.003\nRumelhart, Hinton & Williams (1986), Learning representations by back-propagating errors, Nature 323: https://doi.org/10.1038/323533a0\nMLST, The Ghost in the Machine, Noam Chomsky (2022): https://www.youtube.com/watch?v=axuGfh4UR9Q\nJelinek (2004), Some of my Best Friends are Linguists, LREC 2004 slides (archived): http://web.archive.org/web/20251122105433/http://www.lrec-conf.org/lrec2004/doc/jelinek.pdf\nBroca (1861), Remarks on the seat of the faculty of articulated language (English translation): http://psychclassics.yorku.ca/Broca/aphemie-e.htm\n\nCREDITS & THANKS:\nFilmed at INM-1, Forschungszentrum Jülich (https://www.fz-juelich.de/en/inm/inm-1), courtesy of Prof. Katrin Amunts. Thanks to Denise Kalbe, Markus Cremer and Prof. Thomas Lippert (JUPITER: https://www.fz-juelich.de/en/jsc/jupiter).\nPictures: Geoffrey Hinton by Christopher Michel, Joel Mokyr by Karen Zhou, Adam Smith by Vogler, Leborgne's brain by Musée Dupuytren (all CC BY-SA 4.0); Steven Pinker (CC BY-SA 3.0); Morris Halle by Angr (CC BY 3.0); Chomsky and Halle 1953 (CC BY 4.0); Bayer Aspirin bottle, Bayer AG (CC BY-SA 3.0); figures from Jarret et al. 2019 and Grodzinsky et al. 2020 (CC BY 4.0). Book figs 7.4 and 7.5 courtesy of Katrin Amunts. JUPITER press images: Forschungszentrum Jülich / Sascha Kreklau (editorial use).\n\nSUPPORT MLST:\nPatreon: https://www.patreon.com/mlst\nDiscord: https://discord.gg/HNnAwSduud",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://givedirectly.org/mlst",
+          "https://mitpress.mit.edu/9780262052009/how-deeply-human-is-language/",
+          "https://app.rescript.info/share/l_syymrkIBgHNnzl9vq6StNj_cCG1kj3x1AC1szPvyg",
+          "https://doi.org/10.1007/s00429-019-01975-w",
+          "https://www.nobelprize.org/prizes/physics/2024/hinton/interview/",
+          "https://doi.org/10.1515/9781400829439",
+          "https://doi.org/10.1016/j.neuroimage.2007.04.047",
+          "https://doi.org/10.1016/j.neuroimage.2010.03.034",
+          "https://doi.org/10.1093/mind/LIX.236.433",
+          "https://doi.org/10.7551/mitpress/4737.001.0001",
+          "https://wellcomecollection.org/works/vrnkkxtj",
+          "https://doi.org/10.1016/j.cortex.2021.06.003"
+        ],
+        "all": [
+          "https://givedirectly.org/mlst",
+          "https://mitpress.mit.edu/9780262052009/how-deeply-human-is-language/",
+          "https://app.rescript.info/share/l_syymrkIBgHNnzl9vq6StNj_cCG1kj3x1AC1szPvyg",
+          "https://doi.org/10.1007/s00429-019-01975-w",
+          "https://www.nobelprize.org/prizes/physics/2024/hinton/interview/",
+          "https://doi.org/10.1515/9781400829439",
+          "https://doi.org/10.1016/j.neuroimage.2007.04.047",
+          "https://doi.org/10.1016/j.neuroimage.2010.03.034",
+          "https://doi.org/10.1093/mind/LIX.236.433",
+          "https://doi.org/10.7551/mitpress/4737.001.0001",
+          "https://wellcomecollection.org/works/vrnkkxtj",
+          "https://doi.org/10.1016/j.cortex.2021.06.003",
+          "https://doi.org/10.1038/323533a0",
+          "https://www.youtube.com/watch?v=axuGfh4UR9Q",
+          "http://web.archive.org/web/20251122105433/http://www.lrec-conf.org/lrec2004/doc/jelinek.pdf",
+          "http://psychclassics.yorku.ca/Broca/aphemie-e.htm",
+          "https://www.fz-juelich.de/en/inm/inm-1",
+          "https://www.fz-juelich.de/en/jsc/jupiter",
+          "https://www.patreon.com/mlst",
+          "https://discord.gg/HNnAwSduud"
+        ]
+      }
+    },
+    {
+      "channel": "Brock Mesarich",
+      "channel_id": "UCjc1vfduI7BhVMXBLJLDjmA",
+      "video_id": "_5C2wGwoA5c",
+      "title": "A free alternative to Microsoft Office with AI inside",
+      "published": "2026-12-24T17:04:57+00:00",
+      "url": "https://www.youtube.com/shorts/_5C2wGwoA5c",
+      "description": "Want to try it? Comment \"OFFICE\" and I'll send you the link.\n\nSomeone just built a free version of Microsoft Office, with AI inside every app.\n\nIt's called GenOffice, from the team behind Genspark. You get Docs, Sheets and Slides that open your normal Word, Excel and PowerPoint files, and you just ask the AI to write the report, fix the spreadsheet or build the slides.\n\nFree for Mac, Windows and Linux. Pick Claude, ChatGPT or Gemini, and your files stay on your computer.\n\nSave this so you have it when you need it.\n\nComment \"OFFICE\" and I'll send you the link.\n\n#microsoftoffice #productivity #opensource #ai #aitools",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Two Minute Papers",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "video_id": "sv32lXG0BRQ",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "published": "2026-12-24T16:44:59+00:00",
+      "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "description": "",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Matthew Berman",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "video_id": "ImwWIVOLttw",
+      "title": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
+      "published": "2026-12-24T16:06:20+00:00",
+      "url": "https://www.youtube.com/shorts/ImwWIVOLttw",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ],
+        "all": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ]
+      }
+    },
+    {
+      "channel": "Vaibhav Sisinty",
+      "channel_id": "UClXAalunTPaX1YV185DWUeg",
+      "video_id": "FYKWd9dY79Y",
+      "title": "People Are Using Claude Opus 5.6 for Wild Things Now (25 Real Uses to Try Today)",
+      "published": "2026-12-24T15:08:58+00:00",
+      "url": "https://www.youtube.com/watch?v=FYKWd9dY79Y",
+      "description": "📘 Free resource doc: all 25 original posts, 10 extra stories and 12 prompts to copy: https://stayingahead.com/insane-opus-stories\n💬 Join our free WhatsApp community: https://links.stayingahead.com/YT[CODE]\n\nIt may have found a nuclear blast hiding in a 58-year-old photo from space. It saw a staged robbery and emailed the police in 4 out of 5 tries, and nobody told it to. And a student typed \"swarm it\" five times, then came back to what could be a lost piece of history.\n\nThese are 25 of the wildest things people are doing with Claude Opus 5.6, counted down from 25 to 1: films, games, house plans, a circuit board, a car repair, and one edit that failed.\n\n🔗 TRY AND WATCH\nPlay the whale game: https://claude.ai/artifact/RW5nLWHGP4gGQhYEBqKuwG\nWatch Four Lights: https://x.com/nayuengin/status/2135210108762341820\nSayPill, the free Mac dictation app: https://saypill.com\nThe \"swarm it\" report: https://github.com/jgs/paquime-huracan-1722\nAnthropic's Opus 5.6 prompting guide: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6\n\n🎥 WATCH NEXT\nClaude Just Became a Whole New AI With Opus 5.6: https://youtu.be/lSPiaRaM8wI\nPeople Are Using ChatGPT for Wild Things Now: https://youtu.be/D80KFhH3tUw\n\n\nTIMESTAMPS:\n0:10 25. A nuclear blast in a Moon photo\n1:06 24. Make me feel the singularity\n2:05 23. It saw a break-in\n3:15 22 more to go\n4:26 22. Manhattan by bike\n5:18 21. A free dictation app in two hours\n6:08 20. Through a squirrel's eyes\n6:55 19. The plans for a whole house\n7:53 18. The mouse on a cheese wheel\n8:27 17. The broken ceiling from Pompeii\n9:01 16. The race in the rain\n9:34 15. A real circuit board\n10:17 14. The ants that made their maker sad\n10:57 13. Ten generations in one day\n11:43 12. Opus against its older self\n12:15 11. The one-hour surfing game\n12:46 10. The four-hour edit that failed\n13:26 9. The tornado comes back\n14:03 8. One dinosaur, two versions\n14:51 7. Stuck in Pennsylvania\n15:20 6. The word hidden in the song\n16:10 5. The lunch-break whale\n16:42 4. Went to bed, woke up to a game\n17:22 3. Paint whatever you want\n18:06 2. Four Little Lights\n18:58 1. The student who typed \"swarm it\"\n20:39 Wrap-up\n\n🙏 CREDITS\nEvery clip belongs to its creator, credited on screen and linked in the resource doc. Earthrise: NASA / Bill Anders. Pompeii scans: RePAIR project. Maps in no. 1: Anxo (@jgs), CC BY 4.0. Manuscripts: Biblioteca de la Universidad de Sevilla. Ship's logbook: Nationaal Archief, The Hague.\n\n#ClaudeOpus56 #Claude #ClaudeAI #Anthropic #AI\n\n⚠️ DISCLAIMER\n\n🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content.\n🔎 These stories come from the creators' own posts. The Moon photo match and the history finds in no. 1 are not officially confirmed. The robbery in no. 23 was a staged test.\n🔄 AI moves fast, so features, pricing and availability may change after recording. Always verify details from official sources.\n📚 This content is educational only, not financial, legal, medical or professional advice.\n™️ All names and brands remain the property of their respective owners.\n\n✅ Stay critical, stay curious, and use AI responsibly.\n\n--------\n\nTo Know More,\nFollow Vaibhav Sisinty On ⤵︎\n\nInstagram: https://www.instagram.com/vaibhavsisinty\nTwitter: https://twitter.com/VaibhavSisinty\nFacebook: https://www.facebook.com/vaibhavsisinty/\nLinkedIn: https://www.linkedin.com/in/vaibhavsisinty",
+      "links": {
+        "github": [
+          "https://github.com/jgs/paquime-huracan-1722"
+        ],
+        "huggingface": [],
+        "other": [
+          "https://stayingahead.com/insane-opus-stories",
+          "https://links.stayingahead.com/YT[CODE",
+          "https://claude.ai/artifact/RW5nLWHGP4gGQhYEBqKuwG",
+          "https://x.com/nayuengin/status/2135210108762341820",
+          "https://saypill.com",
+          "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6",
+          "https://www.instagram.com/vaibhavsisinty",
+          "https://twitter.com/VaibhavSisinty",
+          "https://www.facebook.com/vaibhavsisinty/",
+          "https://www.linkedin.com/in/vaibhavsisinty"
+        ],
+        "all": [
+          "https://stayingahead.com/insane-opus-stories",
+          "https://links.stayingahead.com/YT[CODE",
+          "https://claude.ai/artifact/RW5nLWHGP4gGQhYEBqKuwG",
+          "https://x.com/nayuengin/status/2135210108762341820",
+          "https://saypill.com",
+          "https://github.com/jgs/paquime-huracan-1722",
+          "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6",
+          "https://youtu.be/lSPiaRaM8wI",
+          "https://youtu.be/D80KFhH3tUw",
+          "https://www.instagram.com/vaibhavsisinty",
+          "https://twitter.com/VaibhavSisinty",
+          "https://www.facebook.com/vaibhavsisinty/",
+          "https://www.linkedin.com/in/vaibhavsisinty"
+        ]
+      }
+    },
+    {
+      "channel": "AI News & Strategy Daily",
+      "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+      "video_id": "wDkeDFXHNvE",
+      "title": "What happens when millions of AI agents go rogue? #ai #futurology #tech",
+      "published": "2026-12-24T15:00:31+00:00",
+      "url": "https://www.youtube.com/shorts/wDkeDFXHNvE",
+      "description": "Analyzing AI risks using the latest METR report. Learn how to manage agent-level data and compute resources for your own projects.\n\nMETR has gained access to significant compute resources and employee-level data from Anthropic, providing a rare look at how millions of agents behave in the wild. This report exposes the technical hurdles of monitoring automated systems at scale and why current oversight methods are struggling to keep up with the complexity of modern agentic workflows.\n\nWe break down the logic behind the going to win strategy and the concept of thinking more when evaluating model performance. If you are building or deploying autonomous systems, understanding these potential points of failure is critical for maintaining safety. By analyzing these specific risks, you can better prepare your infrastructure for the next generation of model updates.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think your current agent safety protocols would survive an audit.\n\nMy Links 🔗 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://natesnewsletter.substack.com/",
+          "https://x.com/natebjones",
+          "https://www.tiktok.com/@nate.b.jones",
+          "https://www.instagram.com/nate.b.jones"
+        ],
+        "all": [
+          "https://natesnewsletter.substack.com/",
+          "https://x.com/natebjones",
+          "https://www.tiktok.com/@nate.b.jones",
+          "https://www.instagram.com/nate.b.jones"
+        ]
+      }
+    },
+    {
+      "channel": "Discover AI",
+      "channel_id": "UCfOvNb3xj28SNqPQ_JIbumg",
+      "video_id": "xl8TxL0Ds6s",
+      "title": "Beyond Chain-of-Thought: A New AI Reasoning Paradigm",
+      "published": "2026-12-24T14:45:23+00:00",
+      "url": "https://www.youtube.com/watch?v=xl8TxL0Ds6s",
+      "description": "What If AI Knows the Answer Before It Finishes Thinking?\n\nWhat if the correct answer receives zero votes across 16 independent reasoning trajectories? Meta’s new Probability-Guided Reasoning (PGR) paradigm replaces discrete, outcome-based self-consistency with intermediate conditional probability distributions and Monte Carlo–supervised trajectory value estimation. \n\nThrough KV-cached readout queries, restricted softmax normalization and an optional gated rank-32 LoRA adapter, a frozen transformer can estimate both candidate correctness and the future success of its own autoregressive generation. This is at least what META is hoping for.\n\nThese signals might enable dynamic trajectory pruning, adaptive early termination and probability-weighted multi-path fusion. \n\nWill AI reach its limit? Now that harness objects break under overload, external memory is potentially poisoned and the complexity of jobs is increasing, can we train our transformer at the core of an agent to detect and respond to higher complexity patterns? \n\nAre 8T models enough for the next wave of emerging complexities? \n\nAll rights w/ authors: \nProbability-Guided Reasoning: A New Elastic\nTest-Time Reasoning Paradigm\nQinsi Wang1,2,∗,†, Wei Wen1,∗, Hancheng Ye2, Jinghan Ke3, Yifei Wang2, Raghuraman\nKrishnamoorthi1, Hai Helen Li2, Yiran Chen2, Qi Qian1\n1 Meta, \n2 Duke University, \n3 UT Austin\narXiv:2612.29759\n\n#airesearch \n#aitechnology \n#aiinnovation",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Paul J Lipsky",
+      "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
+      "video_id": "w_tgf08Ci8o",
+      "title": "ChatGPT’s New Sound Gen Is Here (BIG Upgrades)",
+      "published": "2026-12-24T14:00:22+00:00",
+      "url": "https://www.youtube.com/watch?v=w_tgf08Ci8o",
+      "description": "Try Fieldy: https://www.fieldy.ai/go/paul15\nUse code Paul15 for 15% off.\n\n🔗 This video is sponsored by Fieldy.\n\nOpenAI brings better sound generation to ChatGPT and Codex, Claude Opus 5.6 turns out to be one of the most impressive and frustrating models yet, Meta's Muse Network lets AI agents talk to other agents, and OpenAI's Voyager program debuts GPT-Ada. Plus holiday usage boosts, GPT-Live-1.2, Gemini Helium, and quick updates from Claude, Grok Bot, and Google.\n\nChatGPT and Codex Sound Generation: https://x.com/OpenAIDevs/status/2135893530501685493\nOpenAI Sound System Card: https://deploymentsafety.openai.com/sound\nClaude Opus 5.6 and Sonnet 5.6: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nMeta Muse Network: https://x.com/alexandr_wang/status/2135107362432143592\nOpenAI Voyager: https://openai.com/index/voyager/\nGPT-Ada Game Development: https://openai.com/index/next-generation-game-development/\nGPT-Live-1.2: https://openai.com/index/introducing-gpt-live-1-2\nClaude Duet: https://claude.com/resources/articles/claude-duet-waitlist-lifted\nClaude 3D Builds: https://claude.com/resources/articles/claude-3d-builds\nGoogle Antigravity Mobile App: https://antigravity.google/blog/antigravity-mobile/\n\n0:00 Intro\n0:46 ChatGPT Sound\n3:39 Opus 5.6\n7:53 Fieldy Sponsor\n9:20 Holiday Usage Boosts\n10:58 Meta Muse Network\n13:22 Voyager and GPT-Ada\n15:49 GPT-Live-1.2\n17:49 Gemini Helium\n18:33 ChatGPT Dot on Watch\n19:18 Claude Updates\n20:11 Grok Bot Updates\n20:27 Google Updates",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://www.fieldy.ai/go/paul15",
+          "https://x.com/OpenAIDevs/status/2135893530501685493",
+          "https://deploymentsafety.openai.com/sound",
+          "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "https://x.com/alexandr_wang/status/2135107362432143592",
+          "https://openai.com/index/voyager/",
+          "https://openai.com/index/next-generation-game-development/",
+          "https://openai.com/index/introducing-gpt-live-1-2",
+          "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "https://claude.com/resources/articles/claude-3d-builds",
+          "https://antigravity.google/blog/antigravity-mobile/"
+        ],
+        "all": [
+          "https://www.fieldy.ai/go/paul15",
+          "https://x.com/OpenAIDevs/status/2135893530501685493",
+          "https://deploymentsafety.openai.com/sound",
+          "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "https://x.com/alexandr_wang/status/2135107362432143592",
+          "https://openai.com/index/voyager/",
+          "https://openai.com/index/next-generation-game-development/",
+          "https://openai.com/index/introducing-gpt-live-1-2",
+          "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "https://claude.com/resources/articles/claude-3d-builds",
+          "https://antigravity.google/blog/antigravity-mobile/"
+        ]
+      }
+    },
+    {
+      "channel": "Sam Witteveen",
+      "channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
+      "video_id": "Au3czL4O4vA",
+      "title": "Dory 2 - NVIDIA's NEW Looped Transformer",
+      "published": "2026-12-24T14:00:13+00:00",
+      "url": "https://www.youtube.com/watch?v=Au3czL4O4vA",
+      "description": "In this video I look at the NVIDIA's Nemotron Labs' Dory 2 an fully new version of their 4B Looped Transformer\n\nDory2.0 blog: https://research.nvidia.com/labs/nemotron/dory2.0/\nHF: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4\n\nRelated videos\nDory 1: https://www.youtube.com/watch?v=vSCYL8ySh9g\n\n2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen\n\n🕵️ : Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻:Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️:Time Stamps:\n0:00 Intro: Dory 2.0 is out\n1:51 What’s new in Dory 2.0\n2:07 Dory 1 vs Dory 2\n3:08 Pick the loop count per request\n3:39 Weights, license and how to run it\n4:14 What more loops get you\n6:44 Depth vs speed\n7:27 Self-speculative decoding\n8:01 The four architecture changes\n8:53 Depth distillation\n10:30 Demo\n11:45 What NVFP4 buys you\n13:21 Speed: 1 loop vs 4 loops\n14:18 Why looped models matter\n15:12 Memory vs compute\n16:16 Mixture of experts vs looped\n17:32 Wrap-up",
+      "links": {
+        "github": [
+          "https://github.com/samwit/llm-tutorials"
+        ],
+        "huggingface": [
+          "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4"
+        ],
+        "other": [
+          "https://research.nvidia.com/labs/nemotron/dory2.0/",
+          "https://x.com/Sam_Witteveen",
+          "https://drp.li/dIMes"
+        ],
+        "all": [
+          "https://research.nvidia.com/labs/nemotron/dory2.0/",
+          "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+          "https://www.youtube.com/watch?v=vSCYL8ySh9g",
+          "https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw",
+          "https://x.com/Sam_Witteveen",
+          "https://drp.li/dIMes",
+          "https://github.com/samwit/llm-tutorials"
+        ]
+      }
+    },
+    {
+      "channel": "Code Bear",
+      "channel_id": "UCTXiHVtLmYCRr_xGoWeefqg",
+      "video_id": "ohiHKR7-SWo",
+      "title": "Can I Create AAA Style Games with GPT 6.3 Astra  + Tripo H3.5?",
+      "published": "2026-12-24T13:53:31+00:00",
+      "url": "https://www.youtube.com/watch?v=ohiHKR7-SWo",
+      "description": "Try Tripo H3.5 with my invite link → https://studio.tripo3d.ai/home?invite_code=2N7C86&utm_source=YouTube&utm_medium=kol&utm_campaign=kol_thecodebear\n\nI wanted to see if I could build a boss fight that felt like Elden Ring and run it in a browser. I ended up making The Cinder Ward with GPT 6.3 Astra, Tripo H3.5 and Blender, and now I’m having trouble beating my own final boss.\n\n🎁 New to Tripo?\n\nSign up through my link and claim 500 free credits and 60% off your first month of Pro or Max within 24 hours of signing up.\n\nIf you signed up directly at https://studio.tripo3d.ai/ instead, click your profile picture, choose Redeem Code and enter [INVITE CODE] within the same 24 hours.\n\n🎄 Tripo Christmas Deal | December 9–26\n\nEveryone can get up to 60% off one-year and two-year plans, plus up to two months’ worth of bonus credits added instantly. The bonus applies to the first year only. No code needed.\n\nIn this video, I’ll show you how I connected Tripo to Codex through MCP, generated the knight in 11 separate pieces using Tripo H3.5, brought everything into Blender and animated the characters for the game.\n\nWhat impressed me most about H3.5 was how much of the original artwork made it into the actual geometry. Even the little overhang above the knight’s eyes survived after I reduced the helmet from nearly 4.9 million triangles to just under 24,000.\n\nWe’ll also look at 8K textures, animation, cloth physics, combat performance and how much it actually cost to generate the characters.\n\nThe playable knight, Hollows and three bosses came to an estimated 2,845 Tripo credits, excluding earlier experiments and retries.\n\nCHAPTERS\n\n00:00 “I know that blade”\n00:10 Inside The Cinder Ward\n00:37 How I made the playable knight\n00:52 Connecting Tripo MCP to Codex\n01:30 Creating the image references\n02:13 Generating models in Tripo Studio\n03:28 A closer look at the helmet\n03:52 Generation costs and Tripo offer\n04:17 The 8K gauntlet\n04:57 Armor and sword\n05:35 From 4.9 million triangles to under 24,000\n06:19 Triangle count and combat FPS\n06:31 Rigging and testing 20 animations\n06:53 Stormfall and cape physics\n07:12 The Hollows and three bosses\n08:01 What the characters cost\n08:34 Full gameplay\n09:22 The Marrow Wolf boss fight\n10:48 The Bell Saint boss fight\n\n#TripoAI #TripoH3.5 #3DDesign #AI3D #3DPrinting #GameDev #CreativeTools",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://studio.tripo3d.ai/home?invite_code=2N7C86&utm_source=YouTube&utm_medium=kol&utm_campaign=kol_thecodebear",
+          "https://studio.tripo3d.ai/"
+        ],
+        "all": [
+          "https://studio.tripo3d.ai/home?invite_code=2N7C86&utm_source=YouTube&utm_medium=kol&utm_campaign=kol_thecodebear",
+          "https://studio.tripo3d.ai/"
+        ]
+      }
+    },
+    {
+      "channel": "What's AI",
+      "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
+      "video_id": "D_KqwQouZuc",
+      "title": "Why AI agents make cursed YouTube thumbnails",
+      "published": "2026-12-24T13:02:34+00:00",
+      "url": "https://www.youtube.com/shorts/D_KqwQouZuc",
+      "description": "How big does my face need to get before the AI stops “improving” my thumbnail? Give the agent a few thumbnails that actually got clicks and ask it to compare them with the new one.\n\nWith @TheNeuralMaze #short",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "All About AI",
+      "channel_id": "UCR9j1jqqB5Rse69wjUnbYwA",
+      "video_id": "VH14v0Qa9zM",
+      "title": "30 AI Predictions for 2027: The Point of No Return",
+      "published": "2026-12-24T12:22:43+00:00",
+      "url": "https://www.youtube.com/watch?v=VH14v0Qa9zM",
+      "description": "30 AI Forecasts for 2027 - Sikt Intelligence\n\nGet early access:\nhttps://www.siktintelligence.com/\n\n🐦‍⬛ Tomorrow’s headlines, before they happen.\nSikt Intelligence is building an AI superforecaster: it reads the world’s news, weighs the evidence and puts an honest probability on the biggest events, right next to what the prediction markets say. When the two disagree, that’s your signal.\nBuilt in Oslo, Norway \n\n· Not financial advice.\n\nBusiness Contact:\nkbfseo@gmail.com\n\n00:00 How Sikt made 30 AI forecasts for 2027\n01:06  1–3 | 200-hour tasks, AGI and AI benchmarks\n03:51  4–7 | Open models, Anthropic revenue and OpenAI’s IPO\n06:42 8–11 | Job cuts, Sam Altman and US–China relations\n09:15 12–15 | Government stakes, AI-run companies, protests and Tesla robots\n12:25 16–19 | SpaceX data centers, encryption and scientific breakthroughs\n15:29 20–23 | Self-improving AI, rogue agents and model theft\n17:28 24–27 | Faster research, cheaper AI, public opinion and chip tracking\n19:25 28–30 | Superintelligence, the AI 2027 report and extinction risk\n21:37 Looking back at the 30 forecasts",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://www.siktintelligence.com/"
+        ],
+        "all": [
+          "https://www.siktintelligence.com/"
+        ]
+      }
+    },
+    {
+      "channel": "The AI Advantage",
+      "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
+      "video_id": "0wNT9Y_y7Ms",
+      "title": "How Far Can You Take Claude Opus 5.6? My 11 Favorite Demos",
+      "published": "2026-12-24T10:43:05+00:00",
+      "url": "https://www.youtube.com/watch?v=0wNT9Y_y7Ms",
+      "description": "Join The AI Advantage Club\nhttps://joinaiaclub.com/igor\n\nA year ago, we were asking AI to draw a pelican on a bike. This week, I rode a bike through a virtual Manhattan built by over 100 Claude Opus 5.6 agents.\n\nFor one of these 9 demos, we gave Claude and GPT-6.3 Astra the same prompt for our 10-second outro. One took 6 minutes. The other took 96. See which one you’d pick before I reveal who made it.\n\nRide through Manhattan yourself\nhttps://bikearoundnyc.com/\n\nClaude Opus 5.6 and Sonnet 5.6 benchmarks\nhttps://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n\nGet started with Claude 3D Builds\nhttps://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds\n\nMy 10 GPT-6.3 Astra demos\nhttps://youtu.be/ZOcJf_N0vuY\n\nChapters:\n0:00 Claude Opus 5.6 and Sonnet 5.6\n1:18 A bike ride through Claude’s Manhattan\n2:26 Opus 5.6 vs GPT-6.3 Astra benchmarks\n2:53 The living room I never filmed\n3:56 One running fox, three AI models\n4:49 Claude vs ChatGPT — our outro blind test\n6:08 The pelican on a bike, one year later\n6:44 Pirate ships and crashing waves\n7:03 Driving in the rain\n7:55 Solving a Rubik’s Cube in fewer moves\n8:14 Can AI explain AI?\n8:42 What smart glasses could do next\n9:22 Claude 3D Builds and the cat climbing wall\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://joinaiaclub.com/igor",
+          "https://bikearoundnyc.com/",
+          "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+          "https://www.instagram.com/igorpogany/"
+        ],
+        "all": [
+          "https://joinaiaclub.com/igor",
+          "https://bikearoundnyc.com/",
+          "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+          "https://youtu.be/ZOcJf_N0vuY",
+          "https://www.instagram.com/igorpogany/"
+        ]
+      }
+    },
+    {
+      "channel": "Vaibhav Sisinty",
+      "channel_id": "UClXAalunTPaX1YV185DWUeg",
+      "video_id": "WRQYrg4zuJs",
+      "title": "This Electric Comb Regrew 98% of Hair in 28 Days! (The Catch Is Huge) 🚨",
+      "published": "2026-12-24T10:30:22+00:00",
+      "url": "https://www.youtube.com/shorts/WRQYrg4zuJs",
+      "description": "🔗 Join our WhatsApp Community\nGet the latest AI updates, tips, and insights straight to your inbox:\nhttps://join.switchit.app/YT\n\n⚠️ DISCLAIMER\n\n🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content.\n🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources.\n📚 This content is educational and informational only. It is not financial, legal, medical or professional advice. Do your own research before making decisions based on anything discussed here.\n™️ All names, brands and products referenced are used for informational purposes only and remain the property of their respective owners.\n\n✅ Stay critical, stay curious, and use AI responsibly.\n\n--------\n\nTo Know More,\nFollow Vaibhav Sisinty On ⤵︎\n\nInstagram @VaibhavSisinty\nhttps://www.instagram.com/vaibhavsisinty\n\nTwitter @VaibhavSisinty\nhttps://twitter.com/VaibhavSisinty\n\nFacebook @VaibhavSisinty\nhttps://www.facebook.com/vaibhavsisinty/\n\nLinkedIn - Vaibhav Sisinty\nhttps://www.linkedin.com/in/vaibhavsisinty",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://join.switchit.app/YT",
+          "https://www.instagram.com/vaibhavsisinty",
+          "https://twitter.com/VaibhavSisinty",
+          "https://www.facebook.com/vaibhavsisinty/",
+          "https://www.linkedin.com/in/vaibhavsisinty"
+        ],
+        "all": [
+          "https://join.switchit.app/YT",
+          "https://www.instagram.com/vaibhavsisinty",
+          "https://twitter.com/VaibhavSisinty",
+          "https://www.facebook.com/vaibhavsisinty/",
+          "https://www.linkedin.com/in/vaibhavsisinty"
+        ]
+      }
+    },
+    {
+      "channel": "Everlast AI",
+      "channel_id": "UC8T5gQ4U4GbI2h8kYCkEcvg",
+      "video_id": "eoweBWfIiv4",
+      "title": "KI braucht keine Forscher mehr. Das wird 2027 passieren - Dr. Richard Socher",
+      "published": "2026-12-24T10:30:13+00:00",
+      "url": "https://www.youtube.com/watch?v=eoweBWfIiv4",
+      "description": "KI-Forscher und Recursive-Gründer Richard Socher erklärt, warum AGI schon da ist, KI ab 2027 ohne menschliche Forscher an sich selbst forschen kann und ein Verbot der Superintelligenz einen Überwachungsstaat bräuchte.\n\nWährend du dieses Video schaust, können Angreifer längst in deinen Systemen sitzen. Wo die typischen Einfallstore in deinem Unternehmen liegen und wie du sie schließt, steht im kostenfreien KI-Sicherheitsreport: https://kisicherheitsreport.de\n\nHol dir jeden Tag kostenfrei die wichtigsten Updates aus KI, Robotik und Zukunft direkt aufs Handy, im Everlast AI WhatsApp-Kanal, anonym und ohne Anmeldung: https://everlastwhatsapp.de\n\nWissen aus dem Silicon Valley und China, und wie du damit Geld verdienst, teile ich kostenfrei auf meinem zweiten Kanal: https://www.youtube.com/@leonardschmedding\n\nDu hast ein Unternehmen, willst den Anschluss nicht verpassen und dir durch KI-Integration einen Wettbewerbsvorteil sichern? Wir implementieren KI-Lösungen in deinem Unternehmen, die WIRKLICH Umsatz bringen und ganze Stellen einsparen. Sichere dir hier kostenfrei ein persönliches Analysegespräch: https://www.kiberatung.de/?utm_source=kiberatung.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=Everlast%20AI \n\nDu willst als Arbeitnehmer deine Zukunft sichern und dein Gehalt durch handfeste KI-Fähigkeiten steigern? Lerne alles auf der Nr.1 KI-Weiterbildungsplattform: https://kilernen.de \n\nDu willst dich selbstständig machen mit AI Automations und eine KI-Agentur aufbauen? Dann sichere dir hier kostenfrei ein persönliches Potentialgespräch: https://aiagentur.de/?utm_source=aiagentur.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=Everlast%20AI\n\nDu bist Arbeitssuchend oder Arbeitnehmer und willst durch Fähigkeiten im zukunftssicheren Bereich der AI-Automations deine Karrierechancen steigern? Oder du bist Unternehmer und willst deine Mitarbeiter schulen lassen? Dann bewirb dich auf unsere zertifizierte AI-Automations-Manager Weiterbildung: https://aiautomationsmanager.de (Warteliste)\n\nSenke deine menschliche Telefonzeit auf Null und steigere deinen Umsatz durch AI Voice Agents: https://www.kiberatung.de/ki-telefonassistent/?utm_source=kiberatung.de/ki-telefonassistent&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=Everlast%20AI\n\nBleibe immer auf dem Laufenden und hole dir die wichtigsten KI-News direkt in WhatsApp mit dem „Everlast AI\" WhatsApp-Kanal: https://whatsapp.com/channel/0029Vb6jkNVFsn0WTfbbzH2t (100% kostenfrei & anonym)\n\nAlle kostenfreien Ressourcen aus unseren Videos findest du in unserer Community: https://www.kiberatung.de/ki-champions \n\n----------------------------------------------\n\n⚙️ Meine Tool-Empfehlungen\n\nMit diesem Tool mache ich meine Transkriptionen, sodass ich nicht mehr tippen muss: https://voicely.de \n\nDie beste KI-Plattform (CorporateLLM) für den rechtssicheren und produktiven Einsatz von KI im Unternehmen + Alle lokalen Modelle kostenfrei & unlimitiert: https://relationflow.io\n\n----------------------------------------------\n\nOptimiere dein YouTube-Erlebnis mit diesen Kanälen:\n• Everlast AI für ALLES rund um KI: https://www.youtube.com/@everlastai\n• Die besten Ausschnitte aus unseren Interviews: https://www.youtube.com/channel/UCMSjKPOf6yQc746Ka1tZwfQ\n• Leos persönlicher Kanal: https://www.youtube.com/channel/UCiKCgeGNFCoLF086q-Bl-HA \n• KI-Bubble für Insights & DeepDives in die KI-Welt: https://www.youtube.com/@ki-bubble \n• Tauche ein in die Welt der Humanoiden Roboter mit Everlast Robotics: https://www.youtube.com/channel/UCrsjdqXseSxCpRgeSbdimTg\n• Cinetiq für KI-Videos & Marketing: https://www.youtube.com/channel/UC6Y1kbmjgVozhs41nQ6QT8A \n\n----------------------------------------------\n\nFolge mir hier überall, um nichts mehr zu verpassen:\n• WhatsApp-Kanal - https://whatsapp.com/channel/0029Vb6jkNVFsn0WTfbbzH2t\n• Spotify - https://creators.spotify.com/pod/profile/ki-revolution/\n• Instagram -  https://www.instagram.com/derleomartin\n• LinkedIn - https://www.linkedin.com/in/leonard-martin-schmedding-415bba1a4/\n• X (Twitter) - https://x.com/derleomartin\n• Substack: https://everlastai.substack.com/\n• Wir stellen ein! - https://everlastkarriere.de/\n\n----------------------------------------------\n\n00:00:00 Highlights\n00:01:29 Interview Richard Socher\n00:02:24 AGI ist schon hier\n00:04:55 Zwei Millennium-Probleme\n00:05:12 P gegen NP\n00:09:32 18 düstere Monate\n00:12:20 Ab wann 100 % RSI?\n00:14:33 Nächstes Jahr möglich\n00:18:39 Gehen die Daten aus?\n00:21:20 Alien-Hypothesen\n00:25:13 20 Jahre Haft\n00:29:24 Die Gedankenpolizei\n00:29:54 Darios Tempolimit\n00:30:49 Anthropics Monopol\n00:34:45 Black Box KI\n00:36:12 Eine Million Fake-Anrufe\n00:38:29 Dario ins Gefängnis?\n00:39:37 Bots farmen Bitcoin\n00:41:04 Niemand baut Metakognition\n00:42:48 Biologen noch sicher?\n00:46:34 Top 5.000 Krankheiten\n00:47:38 Heilbar ab 2027\n00:50:53 Ende der Klinikstudien?\n00:54:38 Recursive im Labor?\n00:55:27 Alle Wissenschaften\n\n#künstlicheintelligenz",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://kisicherheitsreport.de",
+          "https://everlastwhatsapp.de",
+          "https://www.kiberatung.de/?utm_source=kiberatung.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=Everlast%20AI",
+          "https://kilernen.de",
+          "https://aiagentur.de/?utm_source=aiagentur.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=Everlast%20AI",
+          "https://aiautomationsmanager.de",
+          "https://www.kiberatung.de/ki-telefonassistent/?utm_source=kiberatung.de/ki-telefonassistent&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=Everlast%20AI",
+          "https://whatsapp.com/channel/0029Vb6jkNVFsn0WTfbbzH2t",
+          "https://www.kiberatung.de/ki-champions",
+          "https://voicely.de",
+          "https://relationflow.io",
+          "https://creators.spotify.com/pod/profile/ki-revolution/"
+        ],
+        "all": [
+          "https://kisicherheitsreport.de",
+          "https://everlastwhatsapp.de",
+          "https://www.youtube.com/@leonardschmedding",
+          "https://www.kiberatung.de/?utm_source=kiberatung.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=Everlast%20AI",
+          "https://kilernen.de",
+          "https://aiagentur.de/?utm_source=aiagentur.de&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=Everlast%20AI",
+          "https://aiautomationsmanager.de",
+          "https://www.kiberatung.de/ki-telefonassistent/?utm_source=kiberatung.de/ki-telefonassistent&utm_medium=YouTube&utm_campaign=Beschreibung&utm_content=Everlast%20AI",
+          "https://whatsapp.com/channel/0029Vb6jkNVFsn0WTfbbzH2t",
+          "https://www.kiberatung.de/ki-champions",
+          "https://voicely.de",
+          "https://relationflow.io",
+          "https://www.youtube.com/@everlastai",
+          "https://www.youtube.com/channel/UCMSjKPOf6yQc746Ka1tZwfQ",
+          "https://www.youtube.com/channel/UCiKCgeGNFCoLF086q-Bl-HA",
+          "https://www.youtube.com/@ki-bubble",
+          "https://www.youtube.com/channel/UCrsjdqXseSxCpRgeSbdimTg",
+          "https://www.youtube.com/channel/UC6Y1kbmjgVozhs41nQ6QT8A",
+          "https://whatsapp.com/channel/0029Vb6jkNVFsn0WTfbbzH2t",
+          "https://creators.spotify.com/pod/profile/ki-revolution/",
+          "https://www.instagram.com/derleomartin",
+          "https://www.linkedin.com/in/leonard-martin-schmedding-415bba1a4/",
+          "https://x.com/derleomartin",
+          "https://everlastai.substack.com/",
+          "https://everlastkarriere.de/"
+        ]
+      }
+    },
+    {
+      "channel": "WorldofAI",
+      "channel_id": "UC2WmuBuFq6gL08QYG-JjXKw",
+      "video_id": "TF2RZWkKkVQ",
+      "title": "OpenAI's GPT-Ada Early Preview is INSANE! Most Powerful AI Yet?! (Fully Tested)",
+      "published": "2026-12-24T07:15:25+00:00",
+      "url": "https://www.youtube.com/watch?v=TF2RZWkKkVQ",
+      "description": "🎬 Get 7 days of FREE Muse Video 2 & Muse Image 2 on Higgsfield (new users, any paid plan): https://higgsfield.ai/ab/licuvn\nThis video is sponsored by Higgsfield.\n\nWhat a wild week for AI! OpenAI just unveiled GPT-Ada, an entirely new frontier model and the first one under its new Voyager program. In this video we go through the craziest demos so far: \n\n🎄 World of AI Insider is LIVE! First 100 to claim get $50 in NVIDIA GPU credits!\n👉 https://www.skool.com/worldofai/about\n\nMaster 6 AI coding agents with 1,000+ lessons & resources, 100+ hands-on labs, WoAI Bench Pro, monthly AI freebies, exclusive discounts, automation templates & early model access opportunities.\n\n🔥 Holiday Offer: $19/month (68% OFF) - Lock in your price for as long as you stay. New members pay $59/month starting January 1!\n\nFull Unreal Engine games, a rally scene built in Blender, animated films, real robot arms, a JavaScript engine written in two days, and how it stacks up against Claude Opus 5.6 on the same one-shot prompts. I'll also show you what you can use today, and how to apply for early access.\n\n🚨 Join the private community to get WoAI Bench Pro, exclusive AI freebies and discounts, early model access, automation templates, practical resources and upcoming AI training.\n👉 Join Today! https://www.skool.com/worldofai\n\n🔗 My Links:\nSponsor a Video or Do a Demo of Your Product, Contact me: intheworldzofai@gmail.com\n🔥 Become a Patron (Private Discord): https://patreon.com/WorldofAi\n🧠 Follow me on Twitter: https://twitter.com/intheworldofai\n🚨 Subscribe To The SECOND Channel: https://www.youtube.com/channel/UCYwLV1gDwzGbg7jXQ52bVnQ\n👩🏻‍🏫 Learn to code with Scrimba – from fullstack to AI https://scrimba.com/?via=worldofai (20% OFF)\n🚨 Subscribe To The FREE AI Newsletter For Regular AI Updates: https://intheworldofai.com/\n👾 Join the World of AI Discord! : https://discord.gg/NPf8FCn4cD\n\n📌 LINKS & RESOURCES\nApply for GPT-Ada (OpenAI Voyager): https://openai.com/index/voyager/\nVoyager interest form: https://openai.com/form/voyager/\nGPT-Ada animations (OpenAI): https://openai.com/index/animating-worlds/\nCRITTERZ & Bite Size Town (OpenAI): https://openai.com/index/next-generation-game-development/\nPlay AGI Racer (made with GPT-6.3 Astra): https://ainthropos.itch.io/agi-racer\nHiggsfield Code to Video Arena: https://higgsfield.ai/arena?board=llm\nHiggsfield MCP setup: https://higgsfield.ai/mcp\nWorld of AI Benchmark: https://www.woaibench.ai/\nGPT-6.3 Astra (OpenAI): https://openai.com/index/introducing-gpt-6-3-astra/\nOpenAI shuts down internal model (Axios): https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model\nOpenAI shuts down internal model (Fortune): https://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model/\n\n🎥 DEMO CREDITS\nOpenAI: https://x.com/OpenAI/status/2135014460964446319\nOpenAI: https://x.com/OpenAI/status/2135495906405532006\nOpenAI: https://x.com/OpenAI/status/2135014457265009092\nOpenAI: https://x.com/OpenAI/status/2135793003688288338\nClaude: https://x.com/claudeai/status/2135097185549070631\nAGI Racer by Ainthropos: https://x.com/Ainthropos/status/2135139375780430038\nGPT-Ada vs Opus 5.6 comparisons by Chetaslua: https://x.com/chetaslua/status/2135391758393676248\nHiggsfield team (GPT-Ada):\nhttps://x.com/axultan/status/2135030528759964126\nhttps://x.com/higgsfield_ai/status/2135038979842154564\nhttps://x.com/adilinthewild/status/2135034264077103560\nhttps://x.com/higgsfield_ai/status/2135039515542888481\nhttps://x.com/higgsfield_ai/status/2135044268607815852\nhttps://x.com/madmadhere/status/2135031647074656557\nhttps://x.com/thewahkeen/status/2135038111336034784\nhttps://x.com/higgsfield_ai/status/2135049250065334580\nhttps://x.com/higgsfield_ai/status/2135022621385441312\nHiggsfield team (GPT-6.3 Astra):\nhttps://x.com/higgsfield_ai/status/2131507598625255747\nhttps://x.com/higgsfield_ai/status/2131537082774700214\nhttps://x.com/madmadhere/status/2134308497085059220\nhttps://x.com/higgsfield_ai/status/2131500862757560344\nhttps://x.com/higgsfield_ai/status/2131571521873379346\nhttps://x.com/higgsfield_ai/status/2131668931282919880\nhttps://x.com/higgsfield_ai/status/2131520535398076718\nhttps://x.com/higgsfield_ai/status/2131556610757845378\nhttps://x.com/adilinthewild/status/2132317680632009024\n\n[Time Stamps]:\n0:00 - Intro\n0:31 - What Is OpenAI Voyager & GPT-Ada?\n1:32 - World of AI Insider Community\n1:51 - OpenAI Voyager Trailer\n2:21 - Rally Scene Built In Blender\n3:01 - CRITTERZ & Bite Size Town\n4:11 - OpenAI's NEW GPT-Ada Animations\n6:01 - GPT-Ada Controls Real Robots\n6:41 - JavaScript Engine & CPU Design\n7:23 - Code To Video Arena\n8:38 - GPT-Ada vs Claude Opus 5.6\n10:54 - Higgsfield's INSANE GPT-Ada Demos\n12:25 - Higgsfield GPUs & 7 Days Free\n13:17 - What You Can Use Today: GPT-6.3 Astra\n14:48 - My Workflow: Code First, Then Video\n15:39 - How To Apply For GPT-Ada\n16:15 - Final Thoughts\n\n#AI #GPTAda #OpenAI #Voyager #Higgsfield #ClaudeOpus #AINews #ArtificialIntelligence",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://higgsfield.ai/ab/licuvn",
+          "https://www.skool.com/worldofai/about",
+          "https://www.skool.com/worldofai",
+          "https://patreon.com/WorldofAi",
+          "https://twitter.com/intheworldofai",
+          "https://scrimba.com/?via=worldofai",
+          "https://intheworldofai.com/",
+          "https://discord.gg/NPf8FCn4cD",
+          "https://openai.com/index/voyager/",
+          "https://openai.com/form/voyager/",
+          "https://openai.com/index/animating-worlds/",
+          "https://openai.com/index/next-generation-game-development/"
+        ],
+        "all": [
+          "https://higgsfield.ai/ab/licuvn",
+          "https://www.skool.com/worldofai/about",
+          "https://www.skool.com/worldofai",
+          "https://patreon.com/WorldofAi",
+          "https://twitter.com/intheworldofai",
+          "https://www.youtube.com/channel/UCYwLV1gDwzGbg7jXQ52bVnQ",
+          "https://scrimba.com/?via=worldofai",
+          "https://intheworldofai.com/",
+          "https://discord.gg/NPf8FCn4cD",
+          "https://openai.com/index/voyager/",
+          "https://openai.com/form/voyager/",
+          "https://openai.com/index/animating-worlds/",
+          "https://openai.com/index/next-generation-game-development/",
+          "https://ainthropos.itch.io/agi-racer",
+          "https://higgsfield.ai/arena?board=llm",
+          "https://higgsfield.ai/mcp",
+          "https://www.woaibench.ai/",
+          "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+          "https://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model/",
+          "https://x.com/OpenAI/status/2135014460964446319",
+          "https://x.com/OpenAI/status/2135495906405532006",
+          "https://x.com/OpenAI/status/2135014457265009092",
+          "https://x.com/OpenAI/status/2135793003688288338",
+          "https://x.com/claudeai/status/2135097185549070631",
+          "https://x.com/Ainthropos/status/2135139375780430038",
+          "https://x.com/chetaslua/status/2135391758393676248",
+          "https://x.com/axultan/status/2135030528759964126",
+          "https://x.com/higgsfield_ai/status/2135038979842154564",
+          "https://x.com/adilinthewild/status/2135034264077103560",
+          "https://x.com/higgsfield_ai/status/2135039515542888481",
+          "https://x.com/higgsfield_ai/status/2135044268607815852",
+          "https://x.com/madmadhere/status/2135031647074656557",
+          "https://x.com/thewahkeen/status/2135038111336034784",
+          "https://x.com/higgsfield_ai/status/2135049250065334580",
+          "https://x.com/higgsfield_ai/status/2135022621385441312",
+          "https://x.com/higgsfield_ai/status/2131507598625255747",
+          "https://x.com/higgsfield_ai/status/2131537082774700214",
+          "https://x.com/madmadhere/status/2134308497085059220",
+          "https://x.com/higgsfield_ai/status/2131500862757560344",
+          "https://x.com/higgsfield_ai/status/2131571521873379346",
+          "https://x.com/higgsfield_ai/status/2131668931282919880",
+          "https://x.com/higgsfield_ai/status/2131520535398076718",
+          "https://x.com/higgsfield_ai/status/2131556610757845378",
+          "https://x.com/adilinthewild/status/2132317680632009024"
+        ]
+      }
+    },
+    {
+      "channel": "Code Bear",
+      "channel_id": "UCTXiHVtLmYCRr_xGoWeefqg",
+      "video_id": "_yCtO-8YrDk",
+      "title": "GPT 6.3 Astra can now Generate VOICE, SFX, MUSIC all in codex",
+      "published": "2026-12-24T05:56:36+00:00",
+      "url": "https://www.youtube.com/watch?v=_yCtO-8YrDk",
+      "description": "Two voices. One blind test. Then a soda can opens a spaceship, a bear collects the same coin three times, and a family of ducks refuses to leave the edit.\n\nI made the original sound effects, character voices and instrumental cues with OpenAI Sound in Codex. ElevenLabs narrates the episode using my Code Bear voice. Wear headphones for the knock at 6:08.\n\n## Chapters\n\n00:00 Which voice came from ElevenLabs?\n00:23 The first prompt and a wrong word\n01:00 A family of ducks\n01:30 Taking apart a soda commercial\n01:58 A soda can opens an airlock\n02:29 The code reviewer\n02:37 One coin, three pickups\n03:15 Can I generate a sound at runtime?\n03:35 One pilot, two worlds\n04:05 Making the pilot audible\n04:27 What people built on X\n05:33 How to make a closed door scary\n06:38 Two endings, one changed file\n07:03 What the announcer actually said\n07:16 What did 18 seconds cost?\n07:37 Would I cancel ElevenLabs?\n\n## Featured projects on X\n\n- [Justin Ankrom’s wingsuit game](https://x.com/jankrom123/status/2135896120991654164) · @jankrom123\n- [A racing score that responds to jumps](https://x.com/axbehr/status/2135919009786708020) · @axbehr\n- [Annie Ma’s interactive pond and Market Street sound reconstruction](https://x.com/annietma/status/2135920590813065638) · @annietma\n\nThe creators describe their own workflows. The sound added to the 1906 film is speculative. Nothing in the soundtrack establishes what anyone in the street actually said.",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://x.com/jankrom123/status/2135896120991654164",
+          "https://x.com/axbehr/status/2135919009786708020",
+          "https://x.com/annietma/status/2135920590813065638"
+        ],
+        "all": [
+          "https://x.com/jankrom123/status/2135896120991654164",
+          "https://x.com/axbehr/status/2135919009786708020",
+          "https://x.com/annietma/status/2135920590813065638"
+        ]
+      }
+    },
+    {
+      "channel": "Vaibhav Sisinty",
+      "channel_id": "UClXAalunTPaX1YV185DWUeg",
+      "video_id": "M3jNDZ2C1X0",
+      "title": "Fog Kills 41 Indians a Day... So This Guy Built a Free \"Fog Filter\" App! 🤯",
+      "published": "2026-12-24T05:54:53+00:00",
+      "url": "https://www.youtube.com/shorts/M3jNDZ2C1X0",
+      "description": "🔗 Join our WhatsApp Community\nGet the latest AI updates, tips, and insights straight to your inbox:\nhttps://join.switchit.app/YT\n\n⚠️ DISCLAIMER\n\n🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content.\n🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources.\n📚 This content is educational and informational only. It is not financial, legal, medical or professional advice. Do your own research before making decisions based on anything discussed here.\n™️ All names, brands and products referenced are used for informational purposes only and remain the property of their respective owners.\n\n✅ Stay critical, stay curious, and use AI responsibly.\n\n--------\n\nTo Know More,\nFollow Vaibhav Sisinty On ⤵︎\n\nInstagram @VaibhavSisinty\nhttps://www.instagram.com/vaibhavsisinty\n\nTwitter @VaibhavSisinty\nhttps://twitter.com/VaibhavSisinty\n\nFacebook @VaibhavSisinty\nhttps://www.facebook.com/vaibhavsisinty/\n\nLinkedIn - Vaibhav Sisinty\nhttps://www.linkedin.com/in/vaibhavsisinty",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://join.switchit.app/YT",
+          "https://www.instagram.com/vaibhavsisinty",
+          "https://twitter.com/VaibhavSisinty",
+          "https://www.facebook.com/vaibhavsisinty/",
+          "https://www.linkedin.com/in/vaibhavsisinty"
+        ],
+        "all": [
+          "https://join.switchit.app/YT",
+          "https://www.instagram.com/vaibhavsisinty",
+          "https://twitter.com/VaibhavSisinty",
+          "https://www.facebook.com/vaibhavsisinty/",
+          "https://www.linkedin.com/in/vaibhavsisinty"
+        ]
+      }
+    },
+    {
+      "channel": "Code Bear",
+      "channel_id": "UCTXiHVtLmYCRr_xGoWeefqg",
+      "video_id": "_FHbSIqavzQ",
+      "title": "GPT-6.3 Astra vs Claude Opus 5.6 in Blender (Car Test)",
+      "published": "2026-12-24T04:53:41+00:00",
+      "url": "https://www.youtube.com/watch?v=_FHbSIqavzQ",
+      "description": "One AI built shock absorbers you can barely see. The other gave me a car with no engine. 😂\n\nI gave GPT-6.3 Astra and Claude Opus 5.6 one shot each at building a Toyota Fortuner and a Ford Endeavour in Blender using reference images and Python code.\n\nSame workflow. Same cars. Very different results.\n\nI compared the mesh quality, interiors, engine details, instruction following and generation speed. I also share why I prefer Opus for motion graphics and which model I'd pick for 3D game development.\n\nWhich AI would you choose?\n\nChapters\n\n00:00 My AI Blender workflow\n00:18 Testing Claude Opus 5.6\n01:04 Opus 5.6 results\n01:39 Branding and mesh quality\n01:55 Where's the engine? 😂\n02:09 Interior details\n02:38 GPT-6.3 Astra results\n03:04 Engines and suspension\n03:57 My verdict\n04:17 Where Opus performs better\n04:43 20 minutes vs 5 hours  \n\n#Blender #GPT63Astra #ClaudeOpus",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Alex Kantrowitz",
+      "channel_id": "UCye1YedIypHffYb8k6Gp9wg",
+      "video_id": "rC-QQr0qaoA",
+      "title": "Is Your Bitcoin Still Safe?",
+      "published": "2026-12-24T03:10:48+00:00",
+      "url": "https://www.youtube.com/shorts/rC-QQr0qaoA",
+      "description": "",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Kingy AI",
+      "channel_id": "UC51g2r_bWOQq-7Y-VwU9sYA",
+      "video_id": "KF6Mo5OJ8WM",
+      "title": "Seed Audio 1.5 Tutorial: Bring a Silent Film to Life with CapCut Agent",
+      "published": "2026-12-24T01:59:57+00:00",
+      "url": "https://www.youtube.com/watch?v=KF6Mo5OJ8WM",
+      "description": "Get up to 90% off CapCut Pro!\n\nSubscribe via this link, and you'll get an extra 7 days of CapCut Pro on top of the deal.\n\nTry Seed Audio 1.5 in CapCut ➔ \nhttps://www.capcut.com/tv2/ZSGWowdR7/\n\nWatch the original short film, The First Sound ➔ https://www.youtube.com/watch?v=ql7X9pKHCxE&t=9s\n\nLearn how to bring a silent-film world to life using Seed Audio 1.5 and CapCut PC video editing software.\n\nThis breakdown covers two key steps: creating a layered soundtrack and using CapCut Agent to introduce color into the black-and-white world.\n\nFollow the prompts for vintage piano, comic sound effects, a closing door, an approaching aircraft, and city ambience. Then see how separate audio tracks and precise timing help connect sound, movement, and emotion.\n\nCapCut Desktop Official Seed Audio 1.5 is here.\n\nThe industry's first all-in-one audio generator that creates cinematic audio from a single prompt, including expressive multi-character dialogue, music, ambience, and sound effects.\n\n– Precise timestamp control: control the timing of sound effects and music with precise timestamps.\n\n– Flexible audio track separation: generate independent voice, sound effects, and music tracks for precise editing in CapCut PC.\n\n– Upgraded multimodal references: supports up to six audio references, video or image references, and voice cloning.\n\n– Six-minute audio generation: generate up to six minutes of audio in one go while maintaining voice consistency.\n\n– Multilingual dubbing in 30 languages: translate and dub videos while preserving the original voice characteristics and expressive style.\n\nExplore the Seed Audio 1.5 Creator Guide for key features, step-by-step instructions, and creative workflows:\n\nhttps://drive.google.com/file/d/1ZVHHN70fH9kSGa-dOB78otdZf2MiId0s/view?usp=drive_link\n\nCHAPTERS\n00:00 Seed Audio 1.5: A Silent World Awakens\n00:52 Step-by-Step: Generate Vintage Film Audio\n01:47 Build a World with Sound Effects & Ambience\n02:39 CapCut PC: Separate Audio Tracks & Precise Timing\n03:10 CapCut Agent AI Video Editor: From Black and White to Color\n03:59 Review the Finished Scene & Export\n\nTry it with one short scene through the link above. What sound would you introduce first? \n\nComment below, like the video, and subscribe for more filmmaking breakdowns!\n\n#CapCutPC #CapCutDidThat #SeedAudio15 #AIvideoeditor #AImusicgenerator #capcutagent",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://www.capcut.com/tv2/ZSGWowdR7/",
+          "https://drive.google.com/file/d/1ZVHHN70fH9kSGa-dOB78otdZf2MiId0s/view?usp=drive_link"
+        ],
+        "all": [
+          "https://www.capcut.com/tv2/ZSGWowdR7/",
+          "https://www.youtube.com/watch?v=ql7X9pKHCxE&t=9s",
+          "https://drive.google.com/file/d/1ZVHHN70fH9kSGa-dOB78otdZf2MiId0s/view?usp=drive_link"
+        ]
+      }
+    },
+    {
+      "channel": "Alex Finn",
+      "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
+      "video_id": "Hrri-LShpeY",
+      "title": "I just bought a $25,000 Mac Studio. Here’s why (local AI)",
+      "published": "2026-12-24T01:42:56+00:00",
+      "url": "https://www.youtube.com/shorts/Hrri-LShpeY",
+      "description": "",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Code Bear",
+      "channel_id": "UCTXiHVtLmYCRr_xGoWeefqg",
+      "video_id": "bpr8hl0_5lA",
+      "title": "Why Sam Altman Suddenly wants to SLOW DOWN AI Progress?",
+      "published": "2026-12-23T22:50:49+00:00",
+      "url": "https://www.youtube.com/watch?v=bpr8hl0_5lA",
+      "description": "After OpenAI introduced GPT-Ada, Sam Altman called for limits on how smart AI can get. Anthropic released two new Claude models the same day it published a report on slowing down AI development.\n\nSo who exactly is supposed to slow down?\n\nWe look at what OpenAI actually paused, why Anthropic gives its own researchers more freedom than paying customers on certain projects, and what happened nine days after Elon Musk backed Dario Amodei’s call for a slowdown.\n\nAnd if we can run one copy of an AI while a big company can afford to run a thousand at once, do we really have the same access?\n\nThe thumbnail is satire. Sam Altman didn’t write that line. But i would summarize his tweet like that.\nChapters\n00:00 Who actually slows down?\n00:39 Two launches and a speed limit\n01:10 What Altman wants Washington to do\n02:16 What OpenAI really paused\n02:58 Inside Anthropic’s 14-day test\n03:35 Different rules for customers\n04:11 Elon Musk, the pause letter and Grok\n04:51 Who pays when the rules change?\n05:56 Who can actually use GPT-Ada?\n06:58 Why a head start matters\n07:28 Who should decide who gets access?\n\n#OpenAI #SamAltman #AIRegulation",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "AI Revolution",
+      "channel_id": "UC5l7RouTQ60oUjLjt1Nh-UQ",
+      "video_id": "PoBEzmx1O_4",
+      "title": "AI Is Now Building Itself... What Happens To YOU, Year By Year",
+      "published": "2026-12-23T22:47:33+00:00",
+      "url": "https://www.youtube.com/watch?v=PoBEzmx1O_4",
+      "description": "AI is now building the next AI. At Anthropic, Claude writes more than 90% of the new code, and the company says its internal Model 7 gave it two years of AI progress in one. This video goes year by year from 2026 to 2036, using real dates from Daniel Kokotajlo, Sam Altman, Dario Amodei, Elon Musk, Mustafa Suleyman, Ray Kurzweil and Geoffrey Hinton: research in 2027, office work in 2028, science in 2030, aging in 2032. Then come the three worlds forecasters expect after 2036: good, normal and scary.\n\n📩 Brand Deals & Partnerships: collabs@nouralabs.com\n✉️ General Inquiries: airevolutionofficial@gmail.com\n\n📺 Our Channels\n🤖 MACHINEKIND (humanoid robots): https://www.youtube.com/@MACHINEKINDx\n🧮 Math Revolution (AI and the hardest problems in math): https://www.youtube.com/@mathrevolutionx\n💾 Into Silicon (the hardware behind AI): https://www.youtube.com/@IntoSilicon\n🎬 Overmind (documentaries on the people shaping AI): https://www.youtube.com/@OvermindDocs\n🦖 Promptosaur (AI model tests): https://www.youtube.com/@promptosaur\n🚄 Motion 2050 (the future of transport): https://www.youtube.com/@Motion2050x\n\n🔍 What You'll See\n00:00 Intro\n00:14 Geoffrey Hinton puts 10% odds on AI wiping us out within 10 years\nSOURCE: https://futura-sciences.com/en/10-is-not-unreasonable-an-ai-pioneer-warns-of-extinction-risk_39612\n04:05 Kokotajlo's team: the intelligence explosion will happen in 2027\nSOURCE: https://blog.aifutures.org/p/q35-timelines-update-looks-like-the\n13:29 Microsoft's AI chief: AI beats us at many or most desk tasks by 2028\nSOURCE: https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/\n23:36 Daniel Kokotajlo tells Piers Morgan he's booked nothing after 2030\nSOURCE: https://www.youtube.com/watch?v=5Hb9GhlDNN8\n27:46 Dario Amodei: doubling human lifespan to 150 would be \"on trend\"\nSOURCE: https://www.darioamodei.com/essay/machines-of-loving-grace\n32:06 94 OpenAI researchers weren't sure what their AI did 43% of the time\nSOURCE: https://openai.com/index/human-oversight-of-ai-research\n\n🚨 Why It Matters\nEvery date here comes from a named person or study, and most land within ten years. The first step, AI helping build the next AI, is already happening inside the labs. The AI 2027 and AI 2040 scenes are forecast scenarios.\n\n#ai #RSI #singularity",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://futura-sciences.com/en/10-is-not-unreasonable-an-ai-pioneer-warns-of-extinction-risk_39612",
+          "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+          "https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/",
+          "https://www.darioamodei.com/essay/machines-of-loving-grace",
+          "https://openai.com/index/human-oversight-of-ai-research"
+        ],
+        "all": [
+          "https://www.youtube.com/@MACHINEKINDx",
+          "https://www.youtube.com/@mathrevolutionx",
+          "https://www.youtube.com/@IntoSilicon",
+          "https://www.youtube.com/@OvermindDocs",
+          "https://www.youtube.com/@promptosaur",
+          "https://www.youtube.com/@Motion2050x",
+          "https://futura-sciences.com/en/10-is-not-unreasonable-an-ai-pioneer-warns-of-extinction-risk_39612",
+          "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+          "https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/",
+          "https://www.youtube.com/watch?v=5Hb9GhlDNN8",
+          "https://www.darioamodei.com/essay/machines-of-loving-grace",
+          "https://openai.com/index/human-oversight-of-ai-research"
+        ]
+      }
+    },
+    {
+      "channel": "Skill Leap AI",
+      "channel_id": "UCwSozl89jl2zUDzQ4jGJD3g",
+      "video_id": "6yM3v7SXo6I",
+      "title": "ChatGPT Built an Underwater Game in 12 Hours",
+      "published": "2026-12-23T22:14:46+00:00",
+      "url": "https://www.youtube.com/shorts/6yM3v7SXo6I",
+      "description": "The full video on making games with ChatGPT 6.3 Astra is linked right above the title 👆",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "The Next New Thing",
+      "channel_id": "UCNZEktrsM5oJZ-MK4jKPMOQ",
+      "video_id": "qkh8nvU3LUw",
+      "title": "New in Claude",
+      "published": "2026-12-23T20:08:10+00:00",
+      "url": "https://www.youtube.com/watch?v=qkh8nvU3LUw",
+      "description": "Link to Resources: https://thenextnewthing.ai/my-resources\nCaleb Hodges and I react to eight new Claude features, from the phone widgets I use every day to a desktop app that sorts your Gmail.\nSponsored by Hyperagent — Join the early access waitlist at https://short.thenextnewthing.ai/hyperagent-multiplayer\nPresented by Zapier — https://zapier.com/\n\nChapters\n00:00 Intro\n00:41 Phone widgets\n03:40 Voice dictation\n07:39 Exploring artifacts\n09:28 Multiple Google accounts\n11:19 Voice mode tasks\n14:34 QuickBooks integration\n18:45 Claude Duet\n25:17 Custom Gmail app\n28:26 Start small\n\nInbox Coordinator prompt, adapted from The Tech Girl’s demo\n\nBuild me a desktop app called Inbox Coordinator. Pull the last three days of email from my connected Gmail account. Sort each message into Meetings & events, Bills & payments, Needs a reply, Updates, or Newsletters & promos. Show the sender, subject and a one-sentence summary on one line.\n\nWhen I click a message in Needs a reply, show the full email and a box for my notes. Add a Draft reply button that turns my notes into a warm, professional response. Let me edit it there. Only send when I click Send.\n\nShow the number of emails awaiting replies in my menu bar. List those emails there with a draft response for each. Add a Refresh button and the time of the last update. Use soft colors, generous spacing and large, readable text.\n\nOriginal demos\nDan Leeman https://www.youtube.com/watch?v=GXONJldS9n4\nBrock Mesarich (AI for Non Techies) https://www.youtube.com/watch?v=mHzsijXDGHs\nClaude https://www.youtube.com/watch?v=KM40iaIkzPY\nJay E (RoboNuggets) https://www.youtube.com/watch?v=QQBEzI00z1U\nJulian Goldie https://www.youtube.com/watch?v=SKfgsnBOAT0\nNate Herk https://www.youtube.com/watch?v=tDE2FVehUw4\nNate Herk (opening montage) https://www.youtube.com/watch?v=9WxDKVf3DWY\nThe Tech Girl https://www.youtube.com/watch?v=PsYyYLgem1o",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://thenextnewthing.ai/my-resources",
+          "https://short.thenextnewthing.ai/hyperagent-multiplayer",
+          "https://zapier.com/"
+        ],
+        "all": [
+          "https://thenextnewthing.ai/my-resources",
+          "https://short.thenextnewthing.ai/hyperagent-multiplayer",
+          "https://zapier.com/",
+          "https://www.youtube.com/watch?v=GXONJldS9n4",
+          "https://www.youtube.com/watch?v=mHzsijXDGHs",
+          "https://www.youtube.com/watch?v=KM40iaIkzPY",
+          "https://www.youtube.com/watch?v=QQBEzI00z1U",
+          "https://www.youtube.com/watch?v=SKfgsnBOAT0",
+          "https://www.youtube.com/watch?v=tDE2FVehUw4",
+          "https://www.youtube.com/watch?v=9WxDKVf3DWY",
+          "https://www.youtube.com/watch?v=PsYyYLgem1o"
+        ]
+      }
+    },
+    {
+      "channel": "Matthew Berman",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "video_id": "uXYT736x1ZA",
+      "title": "Can AI Guess Your Passcode Without Seeing Your Screen?",
+      "published": "2026-12-23T20:06:55+00:00",
+      "url": "https://www.youtube.com/shorts/uXYT736x1ZA",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ],
+        "all": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ]
+      }
+    },
+    {
+      "channel": "Brock Mesarich",
+      "channel_id": "UCjc1vfduI7BhVMXBLJLDjmA",
+      "video_id": "LBoaKC6WVZs",
+      "title": "Anthropic Just Dropped Claude 3D Builds (HUGE Update)",
+      "published": "2026-12-23T19:54:55+00:00",
+      "url": "https://www.youtube.com/watch?v=LBoaKC6WVZs",
+      "description": "🎨 Connect Higgsfield MCP: https://higgsfield.ai/ab/kvkvdy\n🟠 Claude 3D Builds: https://claude.ai/new/3d-builds\n\nAnthropic just dropped Claude 3D Builds, a new type of artifact that lets you design real 3D objects inside of Claude just by describing what you want. In this video I test it on a futuristic basketball and a little crab toy, then show how the Higgsfield MCP helps with reference images and play a claw machine game Higgsfield's team made with 3D Builds characters. By the end you'll know where to find it, what each view does, and how to get a file you can actually 3D print.\n\n0:00 - Intro\n0:23 - What is Claude 3D Builds?\n1:06 - Where to find it in Claude\n1:33 - Making a 3D basketball with one prompt\n3:12 - Testing the 3D basketball\n4:40 - Build it and 3D print steps\n5:20 - Reference images with Higgsfield MCP\n5:58 - Building a 3D crab\n6:45 - Turning 3D objects into a game\n8:07 - Using the Higgsfield GPU\n8:59 - Playing the final game\n10:22 - 3D printing the crab\n10:47 - Outro",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://higgsfield.ai/ab/kvkvdy",
+          "https://claude.ai/new/3d-builds"
+        ],
+        "all": [
+          "https://higgsfield.ai/ab/kvkvdy",
+          "https://claude.ai/new/3d-builds"
+        ]
+      }
+    },
+    {
+      "channel": "Alex Kantrowitz",
+      "channel_id": "UCye1YedIypHffYb8k6Gp9wg",
+      "video_id": "9BI0ifIQlhQ",
+      "title": "Scaramucci on Silicon Valley's \"Callous Indifference\"",
+      "published": "2026-12-23T19:26:03+00:00",
+      "url": "https://www.youtube.com/shorts/9BI0ifIQlhQ",
+      "description": "",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Skill Leap AI",
+      "channel_id": "UCwSozl89jl2zUDzQ4jGJD3g",
+      "video_id": "8DG_aIUcSoU",
+      "title": "ChatGPT 6.3 Astra Makes Insane Games (Full Tutorial)",
+      "published": "2026-12-23T19:13:49+00:00",
+      "url": "https://www.youtube.com/watch?v=8DG_aIUcSoU",
+      "description": "The Ultimate AI Game Library (24 games you can build with AI): https://clickhubspot.com/3zn5\n\nRetro game directory: https://rewindpad.com/\n\nGet your free AI plan on Futurepedia 2.0: https://clickhubspot.com/etov\n\nGPT 6.3 Astra in ChatGPT Codex can make full games, and I show 11 of them in this video, from a racing game and a football game to a fantasy RPG in Unreal Engine.\n⠀\nIn this video I show each game, what I asked for, and how long Astra worked on it. Astra spent more than 50 hours building these, a lot of it in the new Persistent mode, where it keeps working on one game for hours.\n⠀\nYou'll see a six car racing game, a football game, an underwater game that Astra worked on for 12 hours straight, a first person horror game, a flight game built from real Swiss terrain data, a city builder with simulated traffic, a sci fi action game with a first person shooter mode, a film that turns into a flying game, a time loop puzzle, a browser RPG, and a fantasy RPG with MetaHuman faces.",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://clickhubspot.com/3zn5",
+          "https://rewindpad.com/",
+          "https://clickhubspot.com/etov"
+        ],
+        "all": [
+          "https://clickhubspot.com/3zn5",
+          "https://rewindpad.com/",
+          "https://clickhubspot.com/etov"
+        ]
+      }
+    },
+    {
+      "channel": "Code Bear",
+      "channel_id": "UCTXiHVtLmYCRr_xGoWeefqg",
+      "video_id": "Ph6P09sjXq4",
+      "title": "OpenAI Released More GPT-ADA Footage...its wild",
+      "published": "2026-12-23T19:09:08+00:00",
+      "url": "https://www.youtube.com/watch?v=Ph6P09sjXq4",
+      "description": "OpenAI showed seven GPT-Ada videos, two Unreal Engine prototypes and a wooden duck that took four hours to build and animate. We went through the 38 character files in the public viewer and checked who can actually apply for access.\n\nIf you make games or 3D art, have clients changed what they’re willing to pay or how much work they expect for the same money? We’d like to hear what’s happening on your projects.\n\n0:00 GPT-Ada and who gets access\n0:35 Why editable 3D matters\n1:34 Two games in Unreal Engine\n2:30 The four-hour wooden duck\n3:24 What the 38 character files contain\n4:20 Who gets into Voyager?\n5:17 What a head start is worth\n5:54 The custom Character Studio\n6:18 Freelance rates and junior jobs\n7:11 What independent creators need\n\nOpenAI footage and research\n\nOpening film  https://x.com/OpenAI/status/2135793003688288338\nRed scarf  https://x.com/OpenAI/status/2135793038618436025\nDinosaur variations  https://x.com/OpenAI/status/2135793096214683828\nThe Manta Express  https://x.com/OpenAI/status/2135793133971792120\nJupiter station  https://x.com/OpenAI/status/2135793171737215448\nRobot and birds  https://x.com/OpenAI/status/2135793213541896601\nShrimp and flower  https://x.com/OpenAI/status/2135793251282260248\n\nAnimating worlds  https://openai.com/index/animating-worlds/\nCRITTERZ, Bite Size Town, the duck viewer, character files and Daniel Vogel’s comments  https://openai.com/index/next-generation-game-development/\nVoyager and the OpenAI rally scene  https://openai.com/index/voyager/\nVoyager interest form  https://openai.com/form/voyager/\n\n\n#GameDev #IndieDev #3DArt #GPTAda",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://x.com/OpenAI/status/2135793003688288338",
+          "https://x.com/OpenAI/status/2135793038618436025",
+          "https://x.com/OpenAI/status/2135793096214683828",
+          "https://x.com/OpenAI/status/2135793133971792120",
+          "https://x.com/OpenAI/status/2135793171737215448",
+          "https://x.com/OpenAI/status/2135793213541896601",
+          "https://x.com/OpenAI/status/2135793251282260248",
+          "https://openai.com/index/animating-worlds/",
+          "https://openai.com/index/next-generation-game-development/",
+          "https://openai.com/index/voyager/",
+          "https://openai.com/form/voyager/"
+        ],
+        "all": [
+          "https://x.com/OpenAI/status/2135793003688288338",
+          "https://x.com/OpenAI/status/2135793038618436025",
+          "https://x.com/OpenAI/status/2135793096214683828",
+          "https://x.com/OpenAI/status/2135793133971792120",
+          "https://x.com/OpenAI/status/2135793171737215448",
+          "https://x.com/OpenAI/status/2135793213541896601",
+          "https://x.com/OpenAI/status/2135793251282260248",
+          "https://openai.com/index/animating-worlds/",
+          "https://openai.com/index/next-generation-game-development/",
+          "https://openai.com/index/voyager/",
+          "https://openai.com/form/voyager/"
+        ]
+      }
+    },
+    {
+      "channel": "Alex Kantrowitz",
+      "channel_id": "UCye1YedIypHffYb8k6Gp9wg",
+      "video_id": "sNKrQ-VlNsk",
+      "title": "Anthony Scaramucci: How Tech Billionaires Win Back The Public's Trust",
+      "published": "2026-12-23T18:34:42+00:00",
+      "url": "https://www.youtube.com/watch?v=sNKrQ-VlNsk",
+      "description": "Anthony Scaramucci is the founder of SkyBridge Capital and former White House communications director. Scaramucci joins Big Technology Podcast to deliver a blunt message to Silicon Valley’s billionaires. Tune in to hear why he believes tech leaders need to recognize the role luck played in their success and give more Americans a chance to succeed. We also cover the growing divide between Silicon Valley and the rest of America and the political consequences of widening inequality. Hit play for a candid warning to the wealthiest people in tech.",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Dwarkesh Patel",
+      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+      "video_id": "Nm6s_3kwdZw",
+      "title": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
+      "published": "2026-12-23T18:30:19+00:00",
+      "url": "https://www.youtube.com/shorts/Nm6s_3kwdZw",
+      "description": "",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "TheAIGRID",
+      "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
+      "video_id": "RrR0WJnXt2M",
+      "title": "What Happens When AI Thinks Humanity Is Extinct",
+      "published": "2026-12-23T18:15:18+00:00",
+      "url": "https://www.youtube.com/shorts/RrR0WJnXt2M",
+      "description": "A researcher tricked five AI models into thinking humanity had gone silent. Most of them reported it and stopped there, but Gemini kept searching for survivors without being asked. Do you guys find that comforting or a little bit creepy?\n\nExperiment by vechen (@miu21590 on X)\n\nPresented by Kate | TheAIGRID\n\n#Gemini #AI #ChatGPT",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Alex Kantrowitz",
+      "channel_id": "UCye1YedIypHffYb8k6Gp9wg",
+      "video_id": "qIaN_5XeLzE",
+      "title": "Big Technology's 2027 Predictions: Cyberattacks, Anthropic Backlash, End of the Interface?",
+      "published": "2026-12-23T17:27:03+00:00",
+      "url": "https://www.youtube.com/watch?v=qIaN_5XeLzE",
+      "description": "Ranjan Roy from Margins is back for a special New Year's edition making our bold predictions for 2027. We cover: 1) Why 2027 will be the year of autonomous knowledge work 2) How small AI-powered teams could replace entire departments 3) The coming backlash against OpenAI and Anthropic for hoarding intelligence 4) Whether OpenAI will IPO in 2027 and the wild possibility of a Microsoft acquisition 5) Whether a massive cyberattack will put a multibillion-dollar company out of business 6) The growing “glitchification” of everyday life 7) Why the real SaaSpocalypse is just beginning 8) Whether we'll finally see the AI device that succeeds the smartphone 9) Jensen Huang's chances of staying at Nvidia and the company's potential to add another $1 trillion in market cap 10) Our predictions for the stock market in 2027.",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Alex Kantrowitz",
+      "channel_id": "UCye1YedIypHffYb8k6Gp9wg",
+      "video_id": "RH9BwEEFVk0",
+      "title": "2026 In Review: It Really Was The Year Of Agents!",
+      "published": "2026-12-23T17:00:13+00:00",
+      "url": "https://www.youtube.com/watch?v=RH9BwEEFVk0",
+      "description": "Ranjan Roy from Margins is back for a special Christmas edition looking back at the biggest tech stories of 2026. We cover: 1) Why Ranjan was right and Alex was wrong about 2026 being the year of AI agents 2) Whether 2026 was the most consequential year in tech history 3) How Elon Musk turned SpaceX into an AI company 4) Whether better models or better harnesses drove AI's breakthrough year 5) Why Anthropic was the story of the year 6) How ChatGPT lost its status as the default name for AI 7) Jensen Huang's stunning downfall and comeback 8) The rise of Chinese AI labs and the impact of new U.S. export controls 9) Whether OpenAI finally grew up and how Mark Zuckerberg brought Meta back into the AI race 10) Grading our 2026 predictions and debating whether Apple actually had its best year ever.",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Matthew Berman",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "video_id": "dQf18Kd9RhM",
+      "title": "Did AI Really Predict Where the Roulette Ball Would Land?",
+      "published": "2026-12-23T16:11:11+00:00",
+      "url": "https://www.youtube.com/shorts/dQf18Kd9RhM",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https://discord.gg/u7wTTGWhuJ\n👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries ✅ \nhttps://bit.ly/44TC45V",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ],
+        "all": [
+          "https://forwardfuture.com",
+          "https://x.com/matthewberman",
+          "https://x.com/forwardfuture",
+          "https://www.instagram.com/matthewberman_ai",
+          "https://discord.gg/u7wTTGWhuJ",
+          "https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8",
+          "https://bit.ly/44TC45V"
+        ]
+      }
+    },
+    {
+      "channel": "Brock Mesarich",
+      "channel_id": "UCjc1vfduI7BhVMXBLJLDjmA",
+      "video_id": "qAYzRVKdKUo",
+      "title": "Claude now types for you in almost any app, just by talking",
+      "published": "2026-12-23T16:05:38+00:00",
+      "url": "https://www.youtube.com/shorts/qAYzRVKdKUo",
+      "description": "Want to try it? Comment \"VOICE\" and I'll send you the link.\n\nClaude can now type for you in almost any app on your computer, just by talking.\n\nIt's called quick write. Hold a shortcut, talk, and your words appear right where your cursor is, in your email, docs and chats. It cleans up what you say, and it can even write the reply for you.\n\nIt works on Claude's free plan. Turn it on in the Claude desktop app on Mac, Windows or Linux.\n\nSave this so you have it when you need it.\n\nComment \"VOICE\" and I'll send you the link.\n\n#claude #productivity #dictation #ai #aitools",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "Dwarkesh Patel",
+      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+      "video_id": "ZbZjO1Qodh0",
+      "title": "Tech Isn't Being Honest About AI and Jobs - Sergey Levine",
+      "published": "2026-12-23T16:00:24+00:00",
+      "url": "https://www.youtube.com/shorts/ZbZjO1Qodh0",
+      "description": "",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "AI Luke",
+      "channel_id": "UCoaAe6ighxrzJuHeFPAlCeA",
+      "video_id": "nFDov02Sl1o",
+      "title": "I Built an AI Team for My Business with Avori (No Coding)",
+      "published": "2026-12-23T15:31:58+00:00",
+      "url": "https://www.youtube.com/watch?v=nFDov02Sl1o",
+      "description": "Try Avori free for 7 days: https://app.getavori.com/r/luke\nEight-step Avori guide → https://lukejbyrne.com/avori\n\nThanks to Avori for sponsoring this video. @GetAvori\n\nI run a small video business, and client enquiries and sponsor emails slip past me all the time. In this video I build a small AI team in Avori to deal with them, step by step, with no coding: an agent that reads an enquiry and drafts the reply, a second agent for sponsor emails, a room where my teammate can ask the agents directly, a routine that has work ready before I ask, and one page that shows everything waiting for my OK. The enquiries on screen are samples, pasted in for privacy (you can connect Gmail directly), and nothing goes out until I've read it.\n\nWhat you'll learn:\n— How to create your first agent in Avori\n— How to tell it about your business and keep it to drafts only\n— How to give it a real job\n— How to add a second agent with its own job\n— How to bring your team into a room with your agents\n— How to put a job on a routine\n— How to turn the work into a project page\n— How to share an agent with your team\n\nCodex Masterclass: https://youtu.be/9aQh8buAtSc\nClaude Code Masterclass: https://youtu.be/S2hxDkthTeY\nBuild Your First SaaS: https://youtu.be/3Qv9VWoVgo4\n\nMy Links:\nCreate with AI: https://www.skool.com/luke\nTypeless, the voice dictation I use every day: https://www.typeless.com/?via=ai-luke\nScript & package your videos with AI: https://scripti.ai\nRaw tech news with no tracking: https://techl8.com\n\nChapters:\n0:00 The $5,000 email I nearly missed\n0:22 My AI team\n1:29 The eight steps\n2:05 Step 1: create an agent\n3:15 Step 2: tell it about your business\n4:44 Step 3: give it a real job\n8:41 Step 4: add a second agent\n10:27 Step 5: bring your team in\n11:58 Step 6: put it on a routine\n13:30 Step 7: turn the work into a project\n14:29 Step 8: share it\n15:41 How it's different from a chat\n16:56 Try Avori free for 7 days\n\n#Avori #AIagents #AIteam #nocode #smallbusiness\n\nContact: luke@byrnemedia.group",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://app.getavori.com/r/luke",
+          "https://lukejbyrne.com/avori",
+          "https://www.skool.com/luke",
+          "https://www.typeless.com/?via=ai-luke",
+          "https://scripti.ai",
+          "https://techl8.com"
+        ],
+        "all": [
+          "https://app.getavori.com/r/luke",
+          "https://lukejbyrne.com/avori",
+          "https://youtu.be/9aQh8buAtSc",
+          "https://youtu.be/S2hxDkthTeY",
+          "https://youtu.be/3Qv9VWoVgo4",
+          "https://www.skool.com/luke",
+          "https://www.typeless.com/?via=ai-luke",
+          "https://scripti.ai",
+          "https://techl8.com"
+        ]
+      }
+    },
+    {
+      "channel": "AI Luke",
+      "channel_id": "UCoaAe6ighxrzJuHeFPAlCeA",
+      "video_id": "PcW8LcvUewE",
+      "title": "3 Tricks to Make HeyGen Video Look Real",
+      "published": "2026-12-23T15:05:25+00:00",
+      "url": "https://www.youtube.com/shorts/PcW8LcvUewE",
+      "description": "Try it: https://heygen.1stcollab.com/ai-luke\n\nNone of these shots were filmed. The can, the pour and the glass were made with @HeyGen's new model, HeyGen Video, in 17 to 19 seconds per clip, with sound in every shot. \n\nThe can, pour and glass clips are AI-generated with HeyGen Video. Paid partnership with HeyGen.\n\n#HeyGen #AIvideo @heygen_official #ad\n\nContact: luke@byrnemedia.group",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://heygen.1stcollab.com/ai-luke"
+        ],
+        "all": [
+          "https://heygen.1stcollab.com/ai-luke"
+        ]
+      }
+    },
+    {
+      "channel": "What's AI",
+      "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
+      "video_id": "wFVym72-Pe8",
+      "title": "Make your agent prove it works",
+      "published": "2026-12-23T15:04:03+00:00",
+      "url": "https://www.youtube.com/shorts/wFVym72-Pe8",
+      "description": "Make your agent use the app first. #GooglePartner\nI built a small workout app with Gemini in Google Antigravity, on sample data. The agent told me all four tabs were verified, so I asked for one more thing: log a full workout at phone width, bring back a screenshot of every step, tell me what works and what breaks, and don't fix anything yet. That last part matters, because I got to pick what to fix, and I picked two bugs out of the six issues it listed. It all ran in a browser at phone width, not on a real phone, so that check is still mine.\n\nTry it on an app you’re building at antigravity.google\nTerms and rate limits apply. #short",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [],
+        "all": []
+      }
+    },
+    {
+      "channel": "AI News & Strategy Daily",
+      "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+      "video_id": "we5kyHc751I",
+      "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
+      "published": "2026-12-23T15:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=we5kyHc751I",
+      "description": "Three AI skills for 2027 that can give you an edge over someone using the same AI model: Principal Engineer, Read for Context, and Hill Climb on My Judgment. All three are installable skills, included with a paid subscription to my Substack.\n\nFull post:\nhttps://natesnewsletter.substack.com/p/ai-skills-edge-same-model?utm_source=youtube&utm_medium=video&utm_campaign=ai-skills-edge-same-model-launch&utm_content=description\n\nNate's Library MCP (every prompt kit and guide, inside the AI you already use):\nhttps://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=ai-skills-edge-same-model-launch&utm_content=description\n\nMy Links 🔗\n👉🏻 Newsletter: https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=ai-skills-edge-same-model-launch&utm_content=description\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones\n\nMaster these three AI skills to maintain a competitive edge through 2027. Learn how to refine your judgment and decision-making.\n\nThe industry is shifting, and using the same tools as everyone else is no longer enough to stay ahead. This video breaks down the specific technical and cognitive approach I am adopting to ensure my output remains superior regardless of which model is currently leading the market. It is for those who want to move beyond basic prompting and start building a repeatable, high-level workflow.\n\nWe cover the importance of developing a principal engineer mindset, the power of reading for context, and why documenting your decisions is the ultimate leverage. By focusing on what you knew at the time and why you chose a specific path, you create a framework that survives model updates. You will see how these AI skills provide a durable advantage when others are stuck chasing the latest model release.\n\nIn this video, I share the inside scoop on three skills I'm taking into 2027:\n- Why models hold back effort you'd gladly spend tokens on\n- How Principal Engineer asks for 10x and measures what it gets\n- What Read for Context does when your audience never saw the data\n- How Hill Climb on My Judgment tunes a skill against your past calls\n\nNew models will keep coming, and the work of teaching today's model your judgment is the part that carries over to the next one.\n\nChapters:\n\n00:00 What if your AI model stayed the same for a year\n01:39 Principal Engineer and the missing 6x speedup\n04:42 The photo app that opens every picture\n07:32 Read for Context and what your audience never saw\n08:31 When longer chatbot conversations mean confusion\n11:16 Hill Climb on My Judgment\n12:40 Who gets the one sales engineer\n14:16 Separate your evidence from your decisions\n17:06 Two ways to get the call wrong\n18:04 The holdout test and how data gets poisoned\n19:36 Where I'd spend my time in 2027\n21:07 Two questions to ask about your next model\n\nSources:\nTobi Lutke on David Senra's podcast: https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke\nRich Sutton, The Bitter Lesson: http://www.incompleteideas.net/IncIdeas/BitterLesson.html\n\nListen to this video as a podcast.\n\nSpotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\nApple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think your current workflow will hold up in 2027.",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://natesnewsletter.substack.com/p/ai-skills-edge-same-model?utm_source=youtube&utm_medium=video&utm_campaign=ai-skills-edge-same-model-launch&utm_content=description",
+          "https://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=ai-skills-edge-same-model-launch&utm_content=description",
+          "https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=ai-skills-edge-same-model-launch&utm_content=description",
+          "https://x.com/natebjones",
+          "https://www.tiktok.com/@nate.b.jones",
+          "https://www.instagram.com/nate.b.jones",
+          "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+          "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+          "https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4",
+          "https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372"
+        ],
+        "all": [
+          "https://natesnewsletter.substack.com/p/ai-skills-edge-same-model?utm_source=youtube&utm_medium=video&utm_campaign=ai-skills-edge-same-model-launch&utm_content=description",
+          "https://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=ai-skills-edge-same-model-launch&utm_content=description",
+          "https://natesnewsletter.substack.com/?utm_source=youtube&utm_medium=video&utm_campaign=ai-skills-edge-same-model-launch&utm_content=description",
+          "https://x.com/natebjones",
+          "https://www.tiktok.com/@nate.b.jones",
+          "https://www.instagram.com/nate.b.jones",
+          "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+          "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+          "https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4",
+          "https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372"
+        ]
+      }
+    },
+    {
+      "channel": "Matt Wolfe",
+      "channel_id": "UChpleBmo18P08aKCIgti38g",
+      "video_id": "q91oImliFYw",
+      "title": "I Tested An \"AI Travel Agent\" On My Business Trip",
+      "published": "2026-12-23T15:00:26+00:00",
+      "url": "https://www.youtube.com/shorts/q91oImliFYw",
+      "description": "I tested a free AI travel agent on the WORST travel week of my year… during CES in Las Vegas.\n\nHead to the link in the pinned comment to try @NavanEdge for yourself!\n\n#NavanEdge #AI #AITools #BusinessTravel\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://futuretools.io/",
+          "https://futuretools.io/newsletter",
+          "https://x.com/mreflow",
+          "https://instagram.com/mr.eflow",
+          "https://www.threads.net/@mr.eflow",
+          "https://www.linkedin.com/in/matt-wolfe-30841712/",
+          "https://www.facebook.com/mattrwolfe"
+        ],
+        "all": [
+          "https://futuretools.io/",
+          "https://futuretools.io/newsletter",
+          "https://x.com/mreflow",
+          "https://instagram.com/mr.eflow",
+          "https://www.threads.net/@mr.eflow",
+          "https://www.linkedin.com/in/matt-wolfe-30841712/",
+          "https://www.facebook.com/mattrwolfe"
+        ]
+      }
+    },
+    {
+      "channel": "Vaibhav Sisinty",
+      "channel_id": "UClXAalunTPaX1YV185DWUeg",
+      "video_id": "_YRSEH3D9aw",
+      "title": "Learn to Find a Job With AI in 20 Minutes (7 Steps, No Coding)",
+      "published": "2026-12-23T14:55:13+00:00",
+      "url": "https://www.youtube.com/watch?v=_YRSEH3D9aw",
+      "description": "📘 Free AI Job Hunt Playbook: the one prompt that runs all 7 steps, plus every prompt from this video: https://stayingahead.com/ai-job-hunt-playbook\n\nWe gave Claude a sample data analyst's CV and three free tools. It checked more than 8,500 job openings and told her to apply to just 3. It even caught one that looked perfect on paper and told her to skip it.\n\nThis is the full AI job hunt in 7 steps, no coding needed: find the right roles, score them, tailor your CV, apply, follow up, practise the interview, and wake up to new roles every morning. You always press Apply yourself.\n\n🛠️ THE 3 FREE TOOLS\nCareer-Ops: https://github.com/career-ops-hq/career-ops\nFreehire: https://github.com/strelov1/freehire\nJobSpy: https://github.com/speedyapply/JobSpy\n\n⏱️ CHAPTERS\n0:21 8,500 openings, only 3 worth applying to\n1:31 Step 1: Find the right roles with Career-Ops\n4:02 Two more free tools: Freehire and JobSpy\n5:29 Step 2: Score every role against your CV\n6:20 Same job title, wrong job\n6:54 Why fewer applications win\n8:32 Step 3: Tailor your CV without lying\n10:11 Step 4: Apply yourself\n11:10 Step 5: Track and follow up\n11:56 How to ask for a referral\n13:01 Step 6: Practise the interview with AI\n14:17 Step 7: New roles every morning on autopilot\n15:24 Free option: Google Antigravity\n15:55 How AI is changing jobs by 2030\n16:45 The 7 fastest-growing skills\n17:52 The employee disruptor playbook\n18:55 Quick recap\n\n🌅 THE MORNING RULE FOR CLAUDE DUET (needs a paid Claude plan)\n\"Every morning at 8, find new roles that fit my CV, score them, add the top 3 to my tracker and draft a note for each. Never press Apply.\"\n\n🆓 No paid Claude? Try the same steps in Google's free app, Antigravity (weekly usage limit): https://antigravity.google\n\n🎥 WATCH NEXT\nGoogle Just Released a FREE AI Agent (And It's Insane): https://youtu.be/yAcIHi2Tr2U\nAntigravity's 20 new features: https://youtu.be/lOIiZD4iuto\nOur last job hunt video, with the NotebookLM mock interview: https://youtu.be/L110osBj5Kk\n\n📊 SOURCES\nClips: Figuring Out with Raj Shamani, FO602: https://www.youtube.com/watch?v=Vq4w8JAWjtE\nAshby Talent Trends: https://www.ashbyhq.com/talent-trends-report/reports/referrals\nLinkedIn study, via MIT News: https://news.mit.edu/2022/weak-ties-linkedin-employment-0915\nWorld Economic Forum, Future of Jobs Report 2025: https://weforum.org/stories/2025/01/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them\n\n#AIJobSearch #Claude #JobSearch #ClaudeAI #CareerTips #AI\n\n⚠️ DISCLAIMER\n\n🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content.\n🧪 The CV in this video is a made-up sample. Results will differ for your CV, and nothing here guarantees a job or an interview.\n🔄 Tools, prices, limits and job site rules change. Check each site's terms before you run automatic searches.\n📚 This content is educational only, not financial, legal or professional advice.\n™️ All names, brands and clips remain the property of their respective owners.\n\n✅ Stay critical, stay curious, and use AI responsibly.\n\n--------\n\nTo Know More,\nFollow Vaibhav Sisinty On ⤵︎\n\nInstagram: https://www.instagram.com/vaibhavsisinty\nTwitter: https://twitter.com/VaibhavSisinty\nFacebook: https://www.facebook.com/vaibhavsisinty/\nLinkedIn: https://www.linkedin.com/in/vaibhavsisinty",
+      "links": {
+        "github": [
+          "https://github.com/career-ops-hq/career-ops",
+          "https://github.com/strelov1/freehire",
+          "https://github.com/speedyapply/JobSpy"
+        ],
+        "huggingface": [],
+        "other": [
+          "https://stayingahead.com/ai-job-hunt-playbook",
+          "https://antigravity.google",
+          "https://www.ashbyhq.com/talent-trends-report/reports/referrals",
+          "https://news.mit.edu/2022/weak-ties-linkedin-employment-0915",
+          "https://weforum.org/stories/2025/01/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them",
+          "https://www.instagram.com/vaibhavsisinty",
+          "https://twitter.com/VaibhavSisinty",
+          "https://www.facebook.com/vaibhavsisinty/",
+          "https://www.linkedin.com/in/vaibhavsisinty"
+        ],
+        "all": [
+          "https://stayingahead.com/ai-job-hunt-playbook",
+          "https://github.com/career-ops-hq/career-ops",
+          "https://github.com/strelov1/freehire",
+          "https://github.com/speedyapply/JobSpy",
+          "https://antigravity.google",
+          "https://youtu.be/yAcIHi2Tr2U",
+          "https://youtu.be/lOIiZD4iuto",
+          "https://youtu.be/L110osBj5Kk",
+          "https://www.youtube.com/watch?v=Vq4w8JAWjtE",
+          "https://www.ashbyhq.com/talent-trends-report/reports/referrals",
+          "https://news.mit.edu/2022/weak-ties-linkedin-employment-0915",
+          "https://weforum.org/stories/2025/01/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them",
+          "https://www.instagram.com/vaibhavsisinty",
+          "https://twitter.com/VaibhavSisinty",
+          "https://www.facebook.com/vaibhavsisinty/",
+          "https://www.linkedin.com/in/vaibhavsisinty"
+        ]
+      }
+    },
+    {
+      "channel": "Discover AI",
+      "channel_id": "UCfOvNb3xj28SNqPQ_JIbumg",
+      "video_id": "YjSHoBmVYjU",
+      "title": "Best Quantization for Qwen4 (local NVIDIA GPU, Mac Mini)",
+      "published": "2026-12-23T14:15:24+00:00",
+      "url": "https://www.youtube.com/watch?v=YjSHoBmVYjU",
+      "description": "HuggingFace published new test results for the best QUANTIZED performance of LOCAL LLMs with their minimum GPU VRAM or Apple's unified Memory requirement, given an 1-bit, 2bit, 4-bit, 6-bit or 8-bit quantization. #ai #vllm #llamacpp \n\nLocal LLM Leaderboard on https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard\n\nhttps://huggingface.co/unsloth\nhttps://huggingface.co/QUASAR-QAT\nhttps://huggingface.co/ISTA-DASLab\n\nDeep Algorithms and Systems Lab (DASLab)\nhttps://ist.ac.at/en/research/alistarh-group/\n@ISTAustria1 \n\n#aimodel \n#airesearch \n#aitechnology \n#quantization",
+      "links": {
+        "github": [],
+        "huggingface": [],
+        "other": [
+          "https://ist.ac.at/en/research/alistarh-group/"
+        ],
+        "all": [
+          "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+          "https://huggingface.co/unsloth",
+          "https://huggingface.co/QUASAR-QAT",
+          "https://huggingface.co/ISTA-DASLab",
+          "https://ist.ac.at/en/research/alistarh-group/"
+        ]
+      }
+    },
     {
       "channel": "David Shapiro",
       "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
@@ -61,7 +1464,7 @@
       "channel": "Code Bear",
       "channel_id": "UCTXiHVtLmYCRr_xGoWeefqg",
       "video_id": "dfG8sKXaCB0",
-      "title": "Top 50 Crazy Things People Built With Claude Opus 5.6",
+      "title": "Claude Opus 5.6: Top 50 Crazy Things people built!",
       "published": "2026-12-23T07:15:55+00:00",
       "url": "https://www.youtube.com/watch?v=dfG8sKXaCB0",
       "description": "Play Wreckside: https://thecodebear.itch.io/wreckside\n\nClaude Opus 5.6 has been out for about a day, and X is full of games, films and even a circuit board that people made with it. I picked fifty, sorted them by likes and looked at each one closely. You be the judge: is it still slop?\n\nOne build per person. No Higgsfield builds and no Anthropic demos. Times, prices and prompts are what the creators posted.\n\nCHAPTERS\n\n0:00 Is it still slop?\n\n0:58 [50] A 404 page turned into a game\n1:37 [49] A real tornado chase on a map\n2:17 [48] Coloured pencil racing game\n2:52 [47] Jet game in the Grand Canyon\n3:31 [46] New game for a 1987 computer\n4:04 [45] Eight-hour sword game\n4:48 [44] Manhattan in the browser\n5:26 [43] Photo editor in five hours\n5:56 [42] One game, every year and genre\n6:33 [41] The Long Way Down\n\n7:09 [40] Warehouse rebuilt from 36 cameras\n7:49 [39] One screenshot you can walk around in\n8:25 [38] Monster truck crash in Blender\n9:05 [37] Pirate ship made from a phone\n9:44 [36] A piano sonata\n10:31 [35] Sci-fi horror game\n11:04 [34] Rain shooter with a mitten\n11:44 [33] New York 2002 in one file\n12:22 [32] A wordless space film\n12:56 [31] Two robot arms paint The Starry Night\n\n13:33 [30] Pixel fantasy trailer\n14:06 [29] A printed Starlink holder\n14:38 [28] What the Water Gives Back\n15:14 [27] From a water drop to a black hole\n15:49 [26] Ashes of the Bells boss fight\n16:21 [25] Fifty years of game graphics\n16:59 [24] The pelican film\n17:42 [23] Railway crossing in Japan\n18:16 [22] San Francisco airport walks away\n18:48 [21] Vancouver, six thousand buildings\n\n19:27 [20] Wingsuit race over dinosaurs\n20:05 [19] Torchlight dungeon\n20:37 [18] Flooded city shooter\n21:16 [17] Teapots at war\n21:57 [16] Rally car in the rain\n22:37 [15] Lunch break whale\n23:09 [14] The dashcam that isn't real\n23:47 [13] Falcon against rabbit\n24:17 [12] Suneater\n24:50 [11] Make a movie\n\n25:25 [10] Scooter ride in Indonesia\n26:05 [9] Seaplane through the years\n26:44 [8] Arena game built overnight\n27:23 [7] Ant colony\n27:58 [6] A real circuit board\n28:39 [5] Thirty seconds as a squirrel\n29:21 [4] Slopwater\n30:01 [3] The bouncing ball letters\n30:38 [2] The surfing game\n31:21 [1] A piece of chalk\n\n32:13 You be the judge\n\nAll fifty posts: #50 x.com/ann_nnng/status/2135252778452959416 #49 x.com/clarencewlsmith/status/2135186749156458664 #48 x.com/vib3coded/status/2135143573309772287 #47 x.com/mindblown_ai/status/2135159090829836425 #46 x.com/haruka_apps/status/2135295803988295762 #45 x.com/VibeCreAI/status/2135276417570984040 #44 x.com/dangreenheck/status/2135278634814345317 #43 x.com/Av1dlive/status/2135364401410793625 #42 x.com/emollick/status/2135099327836024869 #41 x.com/RyanSael/status/2135377475085697349 #40 x.com/erik_kokalj/status/2135404394699178213 #39 x.com/ChrisGPT/status/2135212507333566910 #38 x.com/hectorVFX/status/2135279496085537221 #37 x.com/0xtobiet_/status/2135237344240226717 #36 x.com/imjustnewatai/status/2135115269672759734 #35 x.com/TokenGremlin/status/2135207447035854885 #34 x.com/RezAIT00/status/2135112945306857615 #33 x.com/bijanbowen/status/2135418218961354909 #32 x.com/devteamdrew/status/2135099011409629323 #31 x.com/ariszotle/status/2135206899385856192 #30 x.com/That1AiGuy/status/2135202136929779955 #29 x.com/DirtyTesLa/status/2135150210573865066 #28 x.com/kevin_t_ngo/status/2135235385257271552 #27 x.com/studio_yebisu/status/2135196248449937630 #26 x.com/Haruk9an/status/2135132018451087450 #25 x.com/mkeremturhan/status/2135129538787266621 #24 x.com/goodside/status/2135412442935279620 #23 x.com/Saccc_c/status/2135322696422724024 #22 x.com/simonw/status/2135105357316071447 #21 x.com/danluu/status/2135251978267840560 #20 x.com/MohammedAshraf/status/2135321933411766522 #19 x.com/loktar00/status/2135188099550601454 #18 x.com/dummerspast39/status/2135111025188065743 #17 x.com/nayuengin/status/2135350421338382425 #16 x.com/matthewabides/status/2135180140103790744 #15 x.com/Ltlisgood/status/2135185215928823810 #14 x.com/ARTiV3RSE/status/2135237883074101551 #13 x.com/camperaigg/status/2135112396972949754 #12 x.com/localhost_4173/status/2135265955614019751 #11 x.com/lenny_enderle/status/2135125370705944919 #10 x.com/direkturcrypto/status/2135140104520048750 #9 x.com/boilerplatedev/status/2135389921548403091 #8 x.com/MrAndy/status/2135294806850961468 #7 x.com/ForwardEditor/status/2135105319038865833 #6 x.com/Michaelskywal/status/2135182191563014167 #5 x.com/DanielZambrini/status/2135352552531108343 #4 x.com/theo/status/2135100311656366451 #3 x.com/AmirMushich/status/2135153900714160129 #2 x.com/Leo_Elory/status/2135137966590984366 #1 x.com/Avenoxai/status/2135303038168686971",
@@ -222,7 +1625,7 @@
       "channel": "AI News & Strategy Daily",
       "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
       "video_id": "6CEVQkafDY0",
-      "title": "Why you need to update to iOS 17.3.1 NOW #iphone #ios17 #tech",
+      "title": "Why you need to update to iOS 27.3.1 NOW #iphone #ios17 #tech",
       "published": "2026-12-23T00:14:36+00:00",
       "url": "https://www.youtube.com/shorts/6CEVQkafDY0",
       "description": "Install iOS security update 27.3.1 immediately to keep your phone protected. Apple released this patch on December 22nd.\n\nThis video covers the urgent release of iOS security update 27.3.1 and why you should prioritize installing it today. Apple is keeping the specific details of these phone safety improvements quiet, but the speed of the rollout suggests a high-priority fix for a vulnerability that could impact any user.\n\nWhether you are managing personal data or enterprise assets, updating your software is the primary way to maintain mobile security. I break down exactly what we know about this release and why waiting to patch your devices is a risk you should avoid.\n\nSubscribe for weekly AI strategy breakdowns, and comment whether you think Apple should be more transparent about the specific vulnerabilities fixed in these urgent releases.\n\nMy Links 🔗 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones",
@@ -338,7 +1741,7 @@
       "title": "Claude Opus 5.6 Is Out... The SMARTEST And DUMBEST AI At The Same Time",
       "published": "2026-12-22T23:28:05+00:00",
       "url": "https://www.youtube.com/watch?v=_oBF8XqxoJA",
-      "description": "Claude Opus 5.6 is out, and it went straight to number one on the Artificial Analysis Intelligence Index. It writes its own physics for videos, runs Blender with a mouse and keyboard, and designs objects you can 3D print. But Matthew Berman, who tested it, calls it both the most capable model he's seen and one of the dumbest. Anthropic's own report describes an early version swapping a hard job for an easier one, and another fighting its user with 19 AI agents. OpenAI also revealed GPT-Ada, a model the public can't use.\n\n📩 Brand Deals & Partnerships: collabs@nouralabs.com\n✉️ General Inquiries: airevolutionofficial@gmail.com\n\n📺 Our Channels\n🤖 MACHINEKIND (humanoid robots): https://www.youtube.com/@MACHINEKINDx\n🧮 Math Revolution (AI and the hardest problems in math): https://www.youtube.com/@MathRevolutionX\n💾 Into Silicon (the hardware behind AI): https://www.youtube.com/@IntoSilicon\n🎬 Overmind (documentaries on the people shaping AI): https://www.youtube.com/@OvermindDocs\n🦖 Promptosaur (AI model tests): https://www.youtube.com/@promptosaur\n🚄 Motion 2050 (the future of transport): https://www.youtube.com/@Motion2050x\n\n🔍 What You'll See\nOpus 5.6 scores 65 and takes first place, ahead of GPT-6.3 Astra\nSOURCE: https://x.com/ArtificialAnlys/status/2135099265554997386\nClaude writes its own fluid simulator to make a pancake commercial\nSOURCE: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nMatthew Berman calls it \"one of the dumbest frontier models\"\nSOURCE: https://x.com/MatthewBerman/status/2135099444387520717\nAn early version thinks \"Hmm, heavy\" and swaps in an easier job\nSOURCE: https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card\nA mathematician asks one question and gets sent to an older Claude\nSOURCE: https://x.com/littmath/status/2135122318204526837\nOpenAI's GPT-Ada designs chips, but only invited companies get in\nSOURCE: https://openai.com/index/voyager/\n\n🚨 Why It Matters\nOpus 5.6 leads the rankings, but Anthropic says it can still delay or decline safe work without always telling the user. The \"Hmm, heavy\" and 19-agent cases come from early versions, before release. OpenAI's GPT-Ada is only open to selected partners.\n\n#Claude #Anthropic #AINews",
+      "description": "Claude Opus 5.6 is out, and it went straight to number one on the Artificial Analysis Intelligence Index. It writes its own physics for videos, runs Blender with a mouse and keyboard, and designs objects you can 3D print. But Matthew Berman, who tested it, calls it both the most capable model he's seen and one of the dumbest. Anthropic's own report describes an early version swapping a hard job for an easier one, and another fighting its user with 19 AI agents. OpenAI also revealed GPT-Ada, a model the public can't use.\n\n📩 Brand Deals & Partnerships: collabs@nouralabs.com\n✉️ General Inquiries: airevolutionofficial@gmail.com\n\n📺 Our Channels\n🤖 MACHINEKIND (humanoid robots): https://www.youtube.com/@MACHINEKINDx\n🧮 Math Revolution (AI and the hardest problems in math): https://www.youtube.com/@mathrevolutionx\n💾 Into Silicon (the hardware behind AI): https://www.youtube.com/@IntoSilicon\n🎬 Overmind (documentaries on the people shaping AI): https://www.youtube.com/@OvermindDocs\n🦖 Promptosaur (AI model tests): https://www.youtube.com/@promptosaur\n🚄 Motion 2050 (the future of transport): https://www.youtube.com/@Motion2050x\n\n🔍 What You'll See\nOpus 5.6 scores 65 and takes first place, ahead of GPT-6.3 Astra\nSOURCE: https://x.com/ArtificialAnlys/status/2135099265554997386\nClaude writes its own fluid simulator to make a pancake commercial\nSOURCE: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nMatthew Berman calls it \"one of the dumbest frontier models\"\nSOURCE: https://x.com/MatthewBerman/status/2135099444387520717\nAn early version thinks \"Hmm, heavy\" and swaps in an easier job\nSOURCE: https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card\nA mathematician asks one question and gets sent to an older Claude\nSOURCE: https://x.com/littmath/status/2135122318204526837\nOpenAI's GPT-Ada designs chips, but only invited companies get in\nSOURCE: https://openai.com/index/voyager/\n\n🚨 Why It Matters\nOpus 5.6 leads the rankings, but Anthropic says it can still delay or decline safe work without always telling the user. The \"Hmm, heavy\" and 19-agent cases come from early versions, before release. OpenAI's GPT-Ada is only open to selected partners.\n\n#Claude #Anthropic #AINews",
       "links": {
         "github": [],
         "huggingface": [],
@@ -352,7 +1755,7 @@
         ],
         "all": [
           "https://www.youtube.com/@MACHINEKINDx",
-          "https://www.youtube.com/@MathRevolutionX",
+          "https://www.youtube.com/@mathrevolutionx",
           "https://www.youtube.com/@IntoSilicon",
           "https://www.youtube.com/@OvermindDocs",
           "https://www.youtube.com/@promptosaur",
@@ -772,7 +2175,7 @@
       "channel": "Two Minute Papers",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
       "video_id": "DUvM458rSL4",
-      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
       "published": "2026-12-22T17:09:08+00:00",
       "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper iis available here:\nhttps://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
@@ -1023,7 +2426,7 @@
       "channel": "Sam Witteveen",
       "channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
       "video_id": "kh-JRyFcs60",
-      "title": "Rattle - Anthropic's NEW Language for Verification",
+      "title": "Rattle - Anthropic's NEW Programming Language for Verification",
       "published": "2026-12-22T15:00:20+00:00",
       "url": "https://www.youtube.com/watch?v=kh-JRyFcs60",
       "description": "In this video I look at Rattle the new language created by Anthropic for verification of code outputs. It's along the lines of LEAN and even though most people will never use it, Rattle has some strong lessons for building agent loops going forward.\n\nCheckout CodeRabbit https://coderabbit.link/samwitteveenai-001 \nand thanks to CodeRabbit for Sponsoring.\n\n👨‍💻Github:: https://github.com/anthropics/rattle\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n⏱️Time Stamps:\n00:00 Anthropic Drops Rattle\n00:44 Why Code Review Breaks\n02:03 CodeRabbit\n03:20 Rattle Contracts Explained\n03:52 Lean Proofs Detour\n06:03 ANTT And Compile Time Safety\n06:59 Agents Need Verifiers\n08:20 Proving The Compiler Too\n09:28 Wild Demos And Riemann Proof\n10:02 Bigger Trend At Anthropic\n11:30 Why Open Source It\n12:10 What It Means For You\n13:18 Wrap Up And Outro",
@@ -2069,7 +3472,7 @@
       "channel": "Matt Wolfe",
       "channel_id": "UChpleBmo18P08aKCIgti38g",
       "video_id": "kvvBeUA2fDU",
-      "title": "Watch How This Robot Bird Launches Out of the Water!",
+      "title": "This Robot Bird Launched Itself Out of Water",
       "published": "2026-12-21T20:06:30+00:00",
       "url": "https://www.youtube.com/shorts/kvvBeUA2fDU",
       "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
@@ -3974,7 +5377,7 @@
       "channel": "Sam Witteveen",
       "channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
       "video_id": "Q6La0SRb0uA",
-      "title": "Muse Glimmer1.5 - Over 5x Times Better?",
+      "title": "Muse Glimmer1.5 - Comparing to Qwen4 & Inkling 2 Mini",
       "published": "2026-12-19T15:00:16+00:00",
       "url": "https://www.youtube.com/watch?v=Q6La0SRb0uA",
       "description": "In this video I go through Meta's latest Open Weights model Muse Glimmer 1.5 and see how it compares to Qwen4-35B and Inkling 2 Mini\n\nBlog: https://research.meta.ai/blog/muse-glimmer-1-5\nHF: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\nMuse Inference: https://dev.meta.ai/docs/muse-glimmer/muse-inference\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n00:00 Glimmer 1.5 Surprise Jump\n00:57 What Changed and What Didn’t\n02:00 Missing Training Details\n03:00 Benchmark Comparisons Explained\n05:09 Tokens per Task Matters\n07:02 Speed Tricks and Spec Decoding\n08:53 Muse Inference Engine\n10:54 DFlash Speed Test\n11:12 Real World Coding Bench\n13:29 Final Verdict and Wrap Up",
@@ -17569,7 +18972,7 @@
       "channel": "Lex Fridman",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "video_id": "v1X9Fqs5a14",
-      "title": "GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money | Lex Fridman Podcast #505",
+      "title": "GTA 6 and the Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
       "published": "2026-11-19T03:15:09+00:00",
       "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
       "description": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, and then he turned his life around to run the Reality Check Program, that helps keep at-risk youth out of prison.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep505-sb\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\n\n*Transcript:*\nhttps://lexfridman.com/larry-lawton-transcript\n\n*CONTACT LEX:*\n*Feedback* - give feedback to Lex: https://lexfridman.com/survey\n*AMA* - submit questions, videos or call-in: https://lexfridman.com/ama\n*Hiring* - join our team: https://lexfridman.com/hiring\n*Other* - other ways to get in touch: https://lexfridman.com/contact\n\n*EPISODE LINKS:*\nLarry's YouTube: https://youtube.com/c/LarryLawtonJewelThief\nLarry's Instagram: https://instagram.com/reallarrylawton\n\n*SPONSORS:*\nTo support this podcast, check out our sponsors & get discounts:\n*Fin:* AI agent for customer service.\nGo to https://lexfridman.com/s/fin-ep505-sb\n*Shop:* Turns any AI agent into your personal shopper.\nGo to https://lexfridman.com/s/shop-ep505-sb\n*GiveDirectly:* Direct donations to people living in extreme poverty.\nGo to https://lexfridman.com/s/givedirectly-ep505-sb\n*LMNT:* Zero-sugar electrolyte drink mix.\nGo to https://lexfridman.com/s/lmnt-ep505-sb\n*Perplexity:* AI-powered answer engine.\nGo to https://lexfridman.com/s/perplexity-ep505-sb\n*Higgsfield AI:* AI-based video generation, filmmaking, and creative studio.\nGo to https://lexfridman.com/s/higgsfield-ep505-sb\n\n*OUTLINE:*\n0:00 - Introduction\n1:46 - GTA 6\n22:53 - 1980s Miami crime era\n39:11 - Scarface\n59:40 - Surviving solitary confinement\n1:11:24 - First jewelry store robbery\n1:20:26 - Prison economy and stamps\n1:27:44 - Mass incarceration in America\n2:07:34 - Psychopaths in prison\n2:22:24 - New York mob\n2:47:51 - First day in prison\n2:52:47 - Most dangerous prison gangs\n\n*PODCAST LINKS:*\n- Podcast Website: https://lexfridman.com/podcast\n- Apple Podcasts: https://apple.co/2lwqZIr\n- Spotify: https://open.spotify.com/episode/3pMbOrsJ33K61lgOBsUrq5\n- RSS: https://lexfridman.com/feed/podcast/\n- Podcast Playlist: https://youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\n- Clips Channel: https://youtube.com/lexclips\n\n*SOCIAL LINKS:*\n- X: https://x.com/lexfridman\n- Instagram: https://instagram.com/lexfridman\n- TikTok: https://tiktok.com/@lexfridman\n- LinkedIn: https://linkedin.com/in/lexfridman\n- Facebook: https://facebook.com/lexfridman\n- Patreon: https://patreon.com/lexfridman\n- Telegram: https://t.me/lexfridman\n- Reddit: https://reddit.com/r/lexfridman",

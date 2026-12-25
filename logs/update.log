@@ -152,3 +152,550 @@ huggingface 75
 downloadable 133
 open missing links ['Fish Audio Realtime1-Mini', 'Mistral 5 Nano and Flash', 'Amazon Ergo', 'MAGI-2', 'ERNIE 5.5 Flash Preview', 'Inkling 2 Mini', 'HY4 Flash', 'LFM3', 'Bark3', 'Kimi K3.1 Pro', 'MiniMax M3.1 Flash', 'FastH3 Omni', 'Muse Spark Open', 'LFM2.5-24B-A2B', 'Embedding Gemma 2', 'Whistle', 'Phonon 2', 'AstaBrief', 'Mimo V2.6', 'Ovis Embedding', 'Needle 3', 'Isaac 0.5', 'AuK', 'GLM 5.3 Flash', 'Qwen 3.8 Flash Next']
 site updated
+==> harvest_descriptions.py
+OK  AI Search                    15 videos
+OK  Wes Roth                     15 videos
+OK  Paul J Lipsky                15 videos
+OK  Matthew Berman               15 videos
+OK  Matt Wolfe                   15 videos
+OK  Brendan Dell                 15 videos
+OK  Vaibhav Sisinty              15 videos
+OK  WorldofAI                    15 videos
+OK  Alex Finn                    15 videos
+OK  Bijan Bowen                  15 videos
+OK  AI Revolution                15 videos
+OK  Brock Mesarich               15 videos
+OK  Kaito Ai                     15 videos
+OK  Alex Kantrowitz              15 videos
+OK  Code Bear                    15 videos
+OK  AI Explained                 15 videos
+OK  TheAIGRID                    15 videos
+OK  Two Minute Papers            15 videos
+OK  The AI Daily Brief           15 videos
+OK  Fireship                     15 videos
+OK  bycloud                      15 videos
+OK  Discover AI                  15 videos
+OK  AI News & Strategy Daily     15 videos
+OK  Species | Documenting AGI    15 videos
+OK  Dwarkesh Patel               15 videos
+OK  Lex Fridman                  15 videos
+OK  Latent Space                 15 videos
+OK  Machine Learning Street Talk 15 videos
+OK  Cognitive Revolution         15 videos
+OK  Eye on AI                    15 videos
+OK  No Priors                    15 videos
+OK  MattVidPro AI                15 videos
+OK  AI Uncovered                 15 videos
+OK  Everlast AI                  15 videos
+OK  David Shapiro                15 videos
+OK  Cole Medin                   15 videos
+OK  Sam Witteveen                15 videos
+OK  What's AI                    15 videos
+OK  AI Luke                      15 videos
+OK  The AI Advantage             15 videos
+OK  Futurepedia                  15 videos
+OK  Kingy AI                     15 videos
+OK  Theoretically Media          15 videos
+OK  Liam Ottley                  15 videos
+OK  Ai Flux                      15 videos
+OK  The Next New Thing           15 videos
+OK  All About AI                 15 videos
+OK  Skill Leap AI                15 videos
+OK  InsideAI                     12 videos
+OK  Riley Brown                  15 videos
+harvested 841 videos from 50 channels in the last 730 days
+==> harvest_arxiv.py
+SEO source: google-trends-no-ai-matches
+fetched 200 latest AI papers from arXiv
+01/50 2612.39768 seo=31 MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via Worl
+02/50 2612.39766 seo=50 WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration
+03/50 2612.39741 seo=31 DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Expert
+04/50 2612.39739 seo=31 The Harness: One Agent Harness for Anything that Acts
+05/50 2612.39734 seo=69 Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation
+06/50 2612.39727 seo=58 A harness for evaluating coding agents that build surrogate models
+07/50 2612.39723 seo=51 Marlin: Recurrent KV Memory for Looped Language Models
+08/50 2612.39708 seo=31 Auditing language models trained to deny their behaviors: What statement
+09/50 2612.39703 seo=39 EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis 
+10/50 2612.39702 seo=33 ResearchTree: Measuring the Research Horizon of Language Models
+11/50 2612.39690 seo=44 Session Master Kit: Running a Long-Lived Autonomous Loop
+12/50 2612.39676 seo=49 Learning Efficient Linguistic Protocols for Agent Communication
+13/50 2612.39664 seo=32 Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM A
+14/50 2612.39630 seo=31 Finding the Zeitgeist in Time Series Foundation Models
+15/50 2612.39625 seo=44 Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agent
+16/50 2612.39608 seo=36 Polyphase Looped Language Models
+17/50 2612.39602 seo=50 Less Precision, Less Forgetting: How Weight Precision Shapes Skill Reten
+18/50 2612.39601 seo=71 SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Model
+19/50 2612.39591 seo=55 Positional Inference for Stronger Attacks on Language Models
+20/50 2612.39531 seo=33 ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse 
+21/50 2612.39523 seo=56 Assessing the capabilities of modern LLMs for Guarani: From tokenization
+22/50 2612.39507 seo=36 The Goodhart mirage: how frontier benchmarks distort rankings and inflat
+23/50 2612.39464 seo=36 SegScale: Exploring Scaling Laws for Generalizable Medical Image Segment
+24/50 2612.39449 seo=47 BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Querie
+25/50 2612.39417 seo=71 Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evo
+26/50 2612.39410 seo=45 E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context 
+27/50 2612.39379 seo=36 Coordinating Domain-Specialized LLM Agents for Multi-City Travel Plannin
+28/50 2612.39366 seo=36 Benchmarking Tool-Grounded Intent Classification of Multimodal Agents wi
+29/50 2612.39351 seo=50 myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models 
+30/50 2612.39325 seo=45 Making Heterogeneity Count: Agentic Design-Space Exploration for AI and 
+31/50 2612.39298 seo=35 Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Belo
+32/50 2612.39268 seo=35 Evolvable Out-Of-Distribution Detection
+33/50 2612.39254 seo=38 MV-JEPA: A World Model for Planning across Observation Conditions
+34/50 2612.39241 seo=43 Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering L
+35/50 2612.39240 seo=31 Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignmen
+36/50 2612.39236 seo=36 CAMSPER: a governed agentic AI platform for data-intensive science
+37/50 2612.39218 seo=47 Does Reasoning Really Make LLMs Safer? A Capability-Dependent Study unde
+38/50 2612.39217 seo=46 BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for
+39/50 2612.39196 seo=45 ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Bi
+40/50 2612.39187 seo=41 How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-
+41/50 2612.39186 seo=36 Taming the Wild Evolution: Aligning Multi-Modal Temporal Knowledge Graph
+42/50 2612.39173 seo=33 DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned
+43/50 2612.39169 seo=84 MARPLE: Large Language Models Are Scalable Robot Policy Learners
+44/50 2612.39166 seo=72 Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolutio
+45/50 2612.39165 seo=38 The wearable as part of the N-of-1 trial: measurement error, feedback an
+46/50 2612.39160 seo=39 Mathformer: Controlled Agentic Reasoning for Real-world Autoformalizatio
+47/50 2612.39117 seo=31 CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible
+48/50 2612.39079 seo=66 Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agent
+49/50 2612.39062 seo=41 Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agen
+50/50 2612.39037 seo=37 Selection, Not Compression: Adaptive Context Management for Embodied Age
+kept 50 latest papers after SEO filter (177 passed, fallback=False)
+==> validate_github_links.py
+validating 494 GitHub URLs with headless Firefox (0 cached)
+LIVE 1/494 https://github.com/jgs/paquime-huracan-1722 · GitHub - jgs/paquime-huracan-1722: Dos hallazgos en archivos digitalizados: un testigo en Paquimé (hacia 1568) y el huracán de octubre de 1722. Vídeos, informes, transcripciones y datos. · GitHub
+LIVE 2/494 https://github.com/samwit/llm-tutorials · GitHub - samwit/llm-tutorials: A set of LLM Tutorials from my youtube channel · GitHub
+LIVE 3/494 https://github.com/career-ops-hq/career-ops · GitHub - career-ops-hq/career-ops: Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. · GitHub
+LIVE 4/494 https://github.com/strelov1/freehire · GitHub - strelov1/freehire: Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension. · GitHub
+LIVE 5/494 https://github.com/speedyapply/JobSpy · GitHub - speedyapply/JobSpy: Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt & BDJobs · GitHub
+LIVE 6/494 https://github.com/mattvideoproductions/Underglass · GitHub - mattvideoproductions/Underglass: UNDERGLASS: one small jelly, one enormous cannonball. Unreal Engine 5.9 demo, MIT source. · GitHub
+LIVE 7/494 https://github.com/mattvideoproductions/MVP-Prompts · GitHub - mattvideoproductions/MVP-Prompts: Free AI prompts and agent skills from the MattVidPro YouTube channel: the prompts used in the videos for AI image, video and music generators, plus ready-to-install skills for Claude Code and Codex. · GitHub
+LIVE 8/494 https://github.com/openai/math · GitHub - openai/math · GitHub
+LIVE 9/494 https://github.com/OminousIndustries/peri · GitHub - OminousIndustries/peri: Build Peri: STL print files, assembly guides, and Raspberry Pi/Arduino software for a DIY voice chatbot. Personal and noncommercial use. · GitHub
+LIVE 10/494 https://github.com/anthropics/rattle · GitHub - anthropics/rattle · GitHub
+LIVE 11/494 https://github.com/NousResearch/hermes-agent · GitHub - NousResearch/hermes-agent: The agent that grows with you · GitHub
+LIVE 12/494 https://github.com/p-e-w/heretic · GitHub - p-e-w/heretic: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more · GitHub
+LIVE 13/494 https://github.com/coleam00/skills · GitHub - coleam00/skills: The agent skills I actually use to build software with coding agents. The PIV loop, planning, worktrees, and the meta-skills for building your own AI Layer. · GitHub
+LIVE 14/494 https://github.com/victorvikram/ConceptARC · GitHub - victorvikram/ConceptARC: Materials for ConceptARC paper · GitHub
+LIVE 15/494 https://github.com/Sandflow-ai/sand3d · GitHub - Sandflow-ai/sand3d: 3D modeling in Python, built for LLMs. · GitHub
+LIVE 16/494 https://github.com/ggml-org/llama.cpp · GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub
+LIVE 17/494 https://github.com/Neywa-Labs/mlx-audio · GitHub - Neywa-Labs/mlx-audio: A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon. · GitHub
+LIVE 18/494 https://github.com/WhisperNotesHQ/cohere-transcribe-2-nano-coreml · GitHub - WhisperNotesHQ/cohere-transcribe-2-nano-coreml: Core ML conversion of Cohere Transcribe 2 Nano for iPhone and Mac, with word timestamps. Conversion source, example and benchmark data. · GitHub
+LIVE 19/494 https://github.com/Correr-Zhou/code2image-master · GitHub - Correr-Zhou/code2image-master: A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-quality, editable artwork. · GitHub
+LIVE 20/494 https://github.com/neural-maze/production-ocr-course · GitHub - neural-maze/production-ocr-course: Build, deploy, and scale a production-grade OCR pipeline using Rust, vLLM, Redis, KEDA, and Kubernetes. · GitHub
+LIVE 21/494 https://github.com/m-bain/whisperX · GitHub - m-bain/whisperX: WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization) · GitHub
+LIVE 22/494 https://github.com/realcodebear/qwen4-35b-rtx-4070-ti-super · GitHub - realcodebear/qwen4-35b-rtx-4070-ti-super: How we ran Qwen 4 35B on one 16 GB gaming card (RTX 4070 Ti Super): settings, scripts, speed tests, every prompt and three 3D scenes it wrote. · GitHub
+LIVE 23/494 https://github.com/jesdga95/basalt · GitHub - jesdga95/basalt: Local inference engine optimized for NVIDIA Blackwell · GitHub
+LIVE 24/494 https://github.com/Samraaj/Pocketdive · GitHub - Samraaj/Pocketdive: See your Mac’s screens, show your phone camera and talk to Skydive from your phone’s browser. Free and open source. · GitHub
+LIVE 25/494 https://github.com/iamsupersocks/strix-halo-llm-bench · GitHub - iamsupersocks/strix-halo-llm-bench: Head-to-head local LLM benchmarks on AMD Strix Halo (96 GiB, Vulkan RADV): Meta Muse Glimmer 1.5 30B, Mistral 5 Nano (NemoChonk 95B A7B), and Qwen4-35B-A3B — DFlash-2 & MTP sweeps, 8-task French bench, 189K needle, and Pi coding-agent bench. · GitHub
+LIVE 26/494 https://github.com/tonyd2wild/Muse-Glimmer-1.5-30B-2x-RTX3090 · GitHub - tonyd2wild/Muse-Glimmer-1.5-30B-2x-RTX3090: Muse Glimmer 1.5 30B (Meta INT4 QAT, Q4_K) on 2x RTX 3090 with llama.cpp: 8 slots sharing a 1M-token KV pool, vision, tool calling, DFlash-2. Measured prompting guide. Unofficial community recipe. · GitHub
+LIVE 27/494 https://github.com/mxfp0/Muse-Glimmer-1.5-30B-NVFP4-RTX-5090 · GitHub - ZeroHopsAI/Muse-Glimmer-1.5-30B-NVFP4-RTX-5090: Serve Muse Glimmer 1.5 30B NVFP4 on a single RTX 5090 with vLLM, DFlash-2, hybrid NVFP4 global + BF16 SWA KV cache, vision, tool calling, and full 1M context. · GitHub
+LIVE 28/494 https://github.com/BitterSecurity/Decepticon · GitHub - BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team · GitHub
+LIVE 29/494 https://github.com/twobirdsfly/Hentai-Park · GitHub - twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls · GitHub
+LIVE 30/494 https://github.com/mksglu/context-mode · GitHub - mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. · GitHub
+LIVE 31/494 https://github.com/openai/plugins · GitHub - openai/plugins: OpenAI Plugins · GitHub
+LIVE 32/494 https://github.com/langbot-app/LangBot · GitHub - langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica · GitHub
+LIVE 33/494 https://github.com/Ray-lea/Argus · GitHub - Ray-lea/Argus: 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. · GitHub
+LIVE 34/494 https://github.com/zed-industries/gpui · GitHub - zed-industries/gpui: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 · GitHub
+LIVE 35/494 https://github.com/shanraisshan/claude-code-best-practice · GitHub - shanraisshan/claude-code-best-practice: from vibe coding to agentic engineering - practice makes claude perfect · GitHub
+LIVE 36/494 https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2 · GitHub - PathOfBuildingCommunity/PathOfBuilding-PoE2 · GitHub
+LIVE 37/494 https://github.com/magnitudedev/magnitude · GitHub - magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. · GitHub
+LIVE 38/494 https://github.com/intiquesoftware/vet-this · GitHub - intiquesoftware/vet-this: A Claude Code skill that reviews a hyped repo, video or reel for hype, safety and fit, without installing or running it. · GitHub
+LIVE 39/494 https://github.com/SakanaAI/SakanaCode · GitHub - SakanaAI/SakanaCode: Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs. · GitHub
+LIVE 40/494 https://github.com/anshpay/simbox · GitHub - anshpay/simbox: Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps. · GitHub
+LIVE 41/494 https://github.com/rokartur/rscode · GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust · GitHub
+LIVE 42/494 https://github.com/walidboulanouar/freefall · GitHub - walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · GitHub
+LIVE 43/494 https://github.com/coleam00/Archon · GitHub - coleam00/Archon: The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable. · GitHub
+LIVE 44/494 https://github.com/dynamous-community/archon-software-factory · GitHub - dynamous-community/archon-software-factory: A software factory that runs on Archon: work items in, merged changes out, asks only when the decision is yours · GitHub
+LIVE 45/494 https://github.com/huggingface/smol-swarm · GitHub - huggingface/smol-swarm: Recipes to train and evaluate multi-agent swarms with open models · GitHub
+LIVE 46/494 https://github.com/ryanbr/noop · GitHub - ryanbr/noop: Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription. · GitHub
+LIVE 47/494 https://github.com/buddyh/dotdot · GitHub - buddyh/dotdot: Turn a 2nd-gen Amazon Echo Dot (postmarketOS/Nura) into a Wi-Fi voice satellite for ChatGPT Dot or any open voice AI stack — single Rust binary. · GitHub
+LIVE 48/494 https://github.com/agentnativeinc/v2 · GitHub - agentnativeinc/v2: Version control for video projects made with coding agents · GitHub
+LIVE 49/494 https://github.com/formal-economics/formal-economics · GitHub - formal-economics/formal-economics: Formal Economics: economic theory, machine-checked in Lean 4. The library, its assumption records, and the multi-agent system that produced them. · GitHub
+LIVE 50/494 https://github.com/perplexityai/hydra · GitHub - perplexityai/hydra: An asynchronous multi-agent reinforcement learning system for research. · GitHub
+LIVE 51/494 https://github.com/perplexityai/wandr · GitHub - perplexityai/wandr · GitHub
+LIVE 52/494 https://github.com/zju3dv/SADL · GitHub - zju3dv/SADL: Official SADL GitHub repository for the paper "SADL: On the Demand-Supply Geometry of Representation Collapse". PyTorch code for Supply And Demand Loss in JEPA world models. · GitHub
+LIVE 53/494 https://github.com/kyutai-labs/pocket-tts · GitHub - kyutai-labs/pocket-tts: A TTS that fits in your CPU (and pocket) · GitHub
+LIVE 54/494 https://github.com/storytold/photocraft · GitHub - storytold/photocraft: PhotoCraft: An open-source photo editor written from scratch in pure Rust · GitHub
+LIVE 55/494 https://github.com/altic-dev/FluidVoice · GitHub - altic-dev/FluidVoice: Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more · GitHub
+LIVE 56/494 https://github.com/toeverything/AFFiNE · GitHub - toeverything/AFFiNE: There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. · GitHub
+LIVE 57/494 https://github.com/nyllon-software/SignuDoc · GitHub - nyllon-software/SignuDoc: Open-source document signature platform. Not affiliated with DocuSign. · GitHub
+LIVE 58/494 https://github.com/nvdriver/nvdriver · GitHub - nvdriver/nvdriver: Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility · GitHub
+LIVE 59/494 https://github.com/google-deepmind/mujoco · GitHub - google-deepmind/mujoco: Multi-Joint dynamics with Contact. A general purpose physics simulator. · GitHub
+LIVE 60/494 https://github.com/louisfb01/oreilly-skills · GitHub - louisfb01/oreilly-skills: Agent skills from Louis-François Bouchard's O'Reilly Skills Live sessions (with Lucas Soares): one folder per week, for Claude Code, Codex or any agent that reads SKILL.md. · GitHub
+LIVE 61/494 https://github.com/heygen-com/hyperframes · GitHub - heygen-com/hyperframes: Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. · GitHub
+LIVE 62/494 https://github.com/inngest/inngest · GitHub - inngest/inngest: The leading workflow orchestration platform. Run stateful step functions and AI workflows on serverless, servers, or the edge. · GitHub
+LIVE 63/494 https://github.com/coleam00/local-agent-crew · GitHub - coleam00/local-agent-crew: A crew of local AI agents working through Archon's GitHub issues on an ASUS ProArt P16 (128GB unified memory): the workflow, scripts, raw logs and the cloud-vs-local cost results. · GitHub
+LIVE 64/494 https://github.com/OminousIndustries/global-reality-diff · GitHub - OminousIndustries/global-reality-diff: Compare search results across countries on an interactive globe. Explore shared sources, regional rankings and differences in coverage with Oxylabs Web API and a local LLM. · GitHub
+LIVE 65/494 https://github.com/cloudflare/security-audit-skill · GitHub - cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings · GitHub
+LIVE 66/494 https://github.com/itsdecodingai/codeclimb · GitHub - itsdecodingai/codeclimb: Durable and secure eval-driven code search agents powered by Inngest. Bring a data scientist's mindset to coding agents. · GitHub
+LIVE 67/494 https://github.com/PacktPublishing/LLM-Engineers-Handbook · GitHub - PacktPublishing/LLM-Engineers-Handbook: The LLM's practical guide: From the fundamentals to deploying advanced LLM and RAG apps to AWS using LLMOps best practices · GitHub
+LIVE 68/494 https://github.com/mattpocock/skills · GitHub - mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. · GitHub
+LIVE 69/494 https://github.com/openai/whisper · GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision · GitHub
+LIVE 70/494 https://github.com/gleaner-project/gleaner · GitHub - gleaner-project/gleaner: A searchable catalogue of what a large AI-written proof leaves behind · GitHub
+LIVE 71/494 https://github.com/higurashi-ai/Haru · GitHub - higurashi-ai/Haru: Haru: a low-latency, multilingual, full-duplex spoken dialogue model · GitHub
+LIVE 72/494 https://github.com/MiniMax-AI/MSA · GitHub - MiniMax-AI/MSA · GitHub
+LIVE 73/494 https://github.com/HKUDS/Game-Anything · GitHub - HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything · GitHub
+LIVE 74/494 https://github.com/unitreerobotics/unitree_robotskills · GitHub - unitreerobotics/unitree_robotskills: Unitree RobotSkills is an out-of-the-box robot skill framework that lets Unitree robots (G1-D, R1-D, R1-7a) autonomously complete tasks in open, complex physical environments, powered by frontier AI models (GPT-6 Astra, Claude Fable 5.2, DeepSeek V4.1 Flash, Qwen 3.8 and more). No data collection or training: just write a skill to add a new task. · GitHub
+LIVE 75/494 https://github.com/google-deepmind/formal-papers · GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4 · GitHub
+LIVE 76/494 https://github.com/kandinskylab/kandinsky-wm-1.5 · GitHub - kandinskylab/kandinsky-wm-1.5: Kandinsky WM 1.5 models for Physical AI · GitHub
+LIVE 77/494 https://github.com/agent0ai/agent-zero · GitHub - agent0ai/agent-zero: Agent Zero AI framework · GitHub
+LIVE 78/494 https://github.com/block/buzz · GitHub - block/buzz: A hive mind communication platform · GitHub
+LIVE 79/494 https://github.com/elie222/rakazo · GitHub - elie222/rakazo: Open-source Grok Bot alternative. Choose your own model and sandbox. · GitHub
+LIVE 80/494 https://github.com/milind-soni/OpenMausBot · GitHub - milind-soni/OpenMausBot: Open-source Grok Bot alternative with a virtual machine that bots can use · GitHub
+LIVE 81/494 https://github.com/xrosslink-labs/Open-NVHS-Bridge · GitHub - xrosslink-labs/Open-NVHS-Bridge: Open-source 2-slot NVLink 3.0 bridge · GitHub
+LIVE 82/494 https://github.com/thesysdev/openui · GitHub - thesysdev/openui: The Open Standard for Generative UI · GitHub
+LIVE 83/494 https://github.com/Niko1221/Strata · GitHub - Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. · GitHub
+LIVE 84/494 https://github.com/andrewyng/openworker · GitHub - andrewyng/openworker · GitHub
+LIVE 85/494 https://github.com/VoltAgent/awesome-design-md · GitHub - VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. · GitHub
+LIVE 86/494 https://github.com/jundot/omlx · GitHub - jundot/omlx: LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar · GitHub
+LIVE 87/494 https://github.com/Infisical/infisical · GitHub - Infisical/infisical: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. · GitHub
+LIVE 88/494 https://github.com/DistinctZA/patina · GitHub - DistinctZA/patina: Free, open-source dual-pane file manager for macOS. A fast, keyboard-friendly Finder alternative built with Rust and Tauri. · GitHub
+LIVE 89/494 https://github.com/vshulcz/deja-vu · GitHub - vshulcz/deja-vu: Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search. · GitHub
+LIVE 90/494 https://github.com/OSSystems/Zoomies · GitHub - OSSystems/Zoomies: A playful NixOS-based desktop for kids, packed with open-source games and tuned for old hardware · GitHub
+LIVE 91/494 https://github.com/jacobcowanr/InfinityKeys · GitHub - jacobcowanr/InfinityKeys: Local AI gateway and encrypted API key vault. One key for coding agents, automatic LLM provider failover, Ollama and MCP. Mac, Windows, Linux. · GitHub
+LIVE 92/494 https://github.com/drdavis/b2b-author-toolkit · GitHub - drdavis/b2b-author-toolkit: A Claude Code + Obsidian system for consultants, founders and executives writing a B2B book: your voice, your interviews, every quote checked. · GitHub
+LIVE 93/494 https://github.com/drdavis/ProjectKanban · GitHub - drdavis/ProjectKanban · GitHub
+LIVE 94/494 https://github.com/orbholdings/plainplayer · GitHub - orbholdings/plainplayer · GitHub
+LIVE 95/494 https://github.com/coleam00/claude-code-second-brain · GitHub - coleam00/claude-code-second-brain: Build your own AI second brain on Claude Code: a skill that plans and builds it with you, plus the working second brain it's modeled on (LLM wiki + memory, hooks, skills, routines). · GitHub
+LIVE 96/494 https://github.com/trebell16/Deathnote-OP-Fable-5.2 · GitHub - tanmaythanvi/Deathnote-OP-Fable-5.2: Death Note opening ('the WORLD') recreated frame-for-frame in pure Python code (Skia + NumPy + SciPy) and compiled with FFmpeg · GitHub
+LIVE 97/494 https://github.com/AntonOsika/gpt-engineer · GitHub - AntonOsika/gpt-engineer: CLI platform to experiment with codegen. Precursor to: https://lovable.dev · GitHub
+LIVE 98/494 https://github.com/JuneYaooo/rea-video · GitHub - JuneYaooo/rea-video: Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。 · GitHub
+LIVE 99/494 https://github.com/MiniMax-AI/MiniMax-M4 · GitHub - MiniMax-AI/MiniMax-M4 · GitHub
+LIVE 100/494 https://github.com/scottstts/NeDO-Web-Sim · GitHub - scottstts/NeDO-Web-Sim: A 3D deformation simulation library compatible with any Three.js project built on NeDO, a drop-in neural simulation engine. · GitHub
+LIVE 101/494 https://github.com/Ni-zav/nedo-blender · GitHub - Ni-zav/nedo-blender: Fast, penetration-free neural cloth & soft-body simulator for Blender 4.2-5.2+ LTS powered by NeDO (Neural Deformable Optimizer) · GitHub
+LIVE 102/494 https://github.com/anthropics/formal-math · GitHub - anthropics/formal-math · GitHub
+LIVE 103/494 https://github.com/elie222/inbox-zero · GitHub - elie222/inbox-zero: The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast. · GitHub
+LIVE 104/494 https://github.com/elie222/botdirectory.ai · GitHub - elie222/botdirectory.ai: Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai · GitHub
+LIVE 105/494 https://github.com/elie222/learn-from-open-source · GitHub - elie222/learn-from-open-source: A list of open source projects to learn from · GitHub
+LIVE 106/494 https://github.com/radixark/miles · GitHub - radixark/miles: Miles is an enterprise-facing reinforcement learning framework for LLM and VLM post-training, forked from and co-evolving with slime. · GitHub
+LIVE 107/494 https://github.com/deepseek-ai/DualPipe · GitHub - deepseek-ai/DualPipe: A bidirectional pipeline parallelism algorithm for computation-communication overlap in DeepSeek V3/R1 training. · GitHub
+LIVE 108/494 https://github.com/NVIDIA/Megatron-LM · GitHub - NVIDIA/Megatron-LM: Framework for distributed pre-training and post-training of generative AI models. · GitHub
+LIVE 109/494 https://github.com/deepseek-ai/DeepEP · GitHub - deepseek-ai/DeepEP: DeepEP: an efficient expert-parallel communication library · GitHub
+LIVE 110/494 https://github.com/MoonshotAI/MoonEP · GitHub - MoonshotAI/MoonEP: MoonEP: A Perfectly Balanced Expert Parallelism Library via Dynamic Redundant Experts · GitHub
+LIVE 111/494 https://github.com/docling-project/docling · GitHub - docling-project/docling: Get your documents ready for gen AI · GitHub
+LIVE 112/494 https://github.com/google-deepmind/superhuman · GitHub - google-deepmind/superhuman · GitHub
+LIVE 113/494 https://github.com/AlibabaCloud-Official/HappyWan · GitHub - AlibabaCloud-Official/HappyWan: HappyWan, the next-generation video model from ATH at Alibaba. Longer outputs, tighter reference control, precision editing, and cinematic quality in one unified model. · GitHub
+LIVE 114/494 https://github.com/SIMONLQY/PreVision · GitHub - SIMONLQY/PreVision · GitHub
+LIVE 115/494 https://github.com/adventists-ai/sophon-realtime · GitHub - adventists-ai/sophon-realtime: Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0. · GitHub
+LIVE 116/494 https://github.com/alphaXiv/OpenResearch · GitHub - alphaXiv/OpenResearch: Turn your coding agents into research agents · GitHub
+LIVE 117/494 https://github.com/HarnessTax/harnesstax · GitHub - HarnessTax/harnesstax: An accountant for your coding agent's tokens · GitHub
+LIVE 118/494 https://github.com/baidu/Unlimited-SVG · GitHub - baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything · GitHub
+LIVE 119/494 https://github.com/allenai/olmicro · GitHub - allenai/olmicro · GitHub
+LIVE 120/494 https://github.com/ysharma3501/VelvetVoice · GitHub - ysharma3501/VelvetVoice: High-quality, controllable, and efficient Text-to-speech · GitHub
+LIVE 121/494 https://github.com/louisfb01/obsidian-agent-vault-template · GitHub - louisfb01/obsidian-agent-vault-template: A ready-to-use Obsidian vault for running an AI agent (Claude, Codex, etc.) as a personal OS: skills, grounding notes, and a self-improving feedback loop. Clone and open as a vault. · GitHub
+LIVE 122/494 https://github.com/openai/codex-plugin-cc · GitHub - openai/codex-plugin-cc: Use Codex from Claude Code to review code or delegate tasks. · GitHub
+LIVE 123/494 https://github.com/DannyMac180/skills · GitHub - DannyMac180/skills: AI agent skills created by me: Dan McAteer · GitHub
+LIVE 124/494 https://github.com/bilawalsidhu/gods-eye-view · GitHub - bilawalsidhu/gods-eye-view: God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai · GitHub
+LIVE 125/494 https://github.com/pingdotgg/t3code · GitHub - pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone · GitHub
+LIVE 126/494 https://github.com/google-gemini/demolab · GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos · GitHub
+LIVE 127/494 https://github.com/zkpstandard/latticefrontier · GitHub - zkpstandard/latticefrontier · GitHub
+LIVE 128/494 https://github.com/anthropics/cryptography-research-demo · GitHub - anthropics/cryptography-research-demo · GitHub
+LIVE 129/494 https://github.com/OpenSenseNova/SenseNova-Loop · GitHub - OpenSenseNova/SenseNova-Loop · GitHub
+LIVE 130/494 https://github.com/tensorforger/ComfyUI-Steppe · GitHub - tensorforger/ComfyUI-Steppe: Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image latent space. One step, decoded directly by the VAE, no second sampling pass. · GitHub
+LIVE 131/494 https://github.com/Tencent-Hunyuan/Hy-MT3 · GitHub - Tencent-Hunyuan/Hy-MT3 · GitHub
+LIVE 132/494 https://github.com/kandinskylab/kandinsky-video-sr · GitHub - kandinskylab/kandinsky-video-sr: Kandinsky 6.0 Video SR: Models for Video Super-Resolution · GitHub
+LIVE 133/494 https://github.com/kandinskylab/kandinsky-image-sr · GitHub - kandinskylab/kandinsky-image-sr: Diffusers pipeline for Kandinsky Image Super-Resolution 2.0 · GitHub
+LIVE 134/494 https://github.com/inclusionAI/LingSante-Pulse · GitHub - inclusionAI/LingSante-Pulse · GitHub
+LIVE 135/494 https://github.com/browser-use/browser-use · GitHub - browser-use/browser-use: Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. · GitHub
+LIVE 136/494 https://github.com/tristanbuckmaster/navier-stokes · GitHub - tristanbuckmaster/navier-stokes · GitHub
+LIVE 137/494 https://github.com/Tencent/WeMM-Video · GitHub - Tencent/WeMM-Video: WeMM-Video is a family of omni-modal foundation models by WeChat Vision at Tencent, excelling in omni-modal video understanding and reasoning while maintaining top-tier capabilities across general audio, image, and text. · GitHub
+LIVE 138/494 https://github.com/CocoSgt/riemann-hypothesis-lean · GitHub - CocoSgt/riemann-hypothesis-lean: Mirror of Levent Alpöge's Lean proof of the Riemann Hypothesis (with Claude). All credit to Levent Alpöge. Source: alpo.ge · GitHub
+LIVE 139/494 https://github.com/Likely7/Veyra-NRVideo · GitHub - Likely7/Veyra-NRVideo: Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience. · GitHub
+LIVE 140/494 https://github.com/wonkylamp/gta-6-skill · GitHub - wonkylamp/gta-6-skill: Look busy at work while you play GTA 6 on launch day. An open-source agent skill for Claude Code, Grok, Codex, Cursor & Copilot. · GitHub
+LIVE 141/494 https://github.com/mrdoob/slop-newyork · GitHub - mrdoob/slop-newyork · GitHub
+LIVE 142/494 https://github.com/Comfy-Org/workflow_templates · GitHub - Comfy-Org/workflow_templates: ComfyUI template workflows · GitHub
+LIVE 143/494 https://github.com/NomaDamas/CozyClay · GitHub - HaD0Yun/CozyClay: Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. CozyClay Desktop (Mac app) is a separate product: questions on Discord. · GitHub
+LIVE 144/494 https://github.com/mattvideoproductions/Terraria3D · GitHub - mattvideoproductions/Terraria3D: Terraria 3DS 3D mod: real stereoscopic 3D depth for Terraria on the New 3DS and the original Old 3DS / 2DS, plus better controls (C-stick aiming, tap-to-move items) and smoother performance. Simple Luma plugin, just copy one file to your SD card. Made by MattVidPro with Claude AI. · GitHub
+LIVE 145/494 https://github.com/mattvideoproductions/Minecraft3D · GitHub - mattvideoproductions/Minecraft3D: Minecraft 3DS 3D mod: real stereoscopic 3D for Minecraft: New Nintendo 3DS Edition, with comfort settings that make 3D easy on the eyes, smoother play and an A/B button swap. Simple Luma plugin, just copy one file to your SD card. Made by MattVidPro with Claude AI. · GitHub
+LIVE 146/494 https://github.com/deepseek-ai/DeepInfer · GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models · GitHub
+LIVE 147/494 https://github.com/deepseek-ai/open-infra-index · GitHub - deepseek-ai/open-infra-index: Production-tested AI infrastructure tools for efficient AGI development and community-driven innovation · GitHub
+LIVE 148/494 https://github.com/MoonshotAI/Moonlight · GitHub - MoonshotAI/Moonlight: Muon is Scalable for LLM Training · GitHub
+LIVE 149/494 https://github.com/sgoedecke/system-one · GitHub - sgoedecke/system-one: Batched single-token choice inference for open language models, compatible with TypeSafe · GitHub
+LIVE 150/494 https://github.com/TheoLeeCJ/SemIf · GitHub - TheoLeeCJ/SemIf-OpenJev: Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. · GitHub
+LIVE 151/494 https://github.com/harbor-framework/terminal-bench-science · GitHub - harbor-framework/terminal-bench-science: Terminal-Bench-Science: Evaluating AI agents on research workflows across scientific domains · GitHub
+LIVE 152/494 https://github.com/bjzhb666/DESA · GitHub - bjzhb666/DESA: Accepted at ICLR 2027 · DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts · GitHub
+LIVE 153/494 https://github.com/EvolvingLMMs-Lab/the-harness · GitHub - EvolvingLMMs-Lab/the-harness: An autonomous agent that lives and grows with you. · GitHub
+LIVE 154/494 https://github.com/researchtree-bench/ResearchTree · GitHub - researchtree-bench/ResearchTree: ResearchTree: measuring the research horizon of language models. New arXiv papers become trees of self-contained problems, from single steps to the whole paper. · GitHub
+LIVE 155/494 https://github.com/lsliwko/session-master-kit · GitHub - lsliwko/session-master-kit: Zero-dependency orchestrator for multi-agent coding (Claude Code, Gemini, Codex, Cursor, Copilot, Ollama). Features master-session locks, agent registries, task/question ledgers, local code/doc search indices, and tracks token/cost telemetry (via dashboard). Enforces project rules via lifecycle hooks. MacOS, Linux, and Windows. Python 3.12+ · GitHub
+LIVE 156/494 https://github.com/script-Yang/SegScale · GitHub - script-Yang/SegScale: SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation · GitHub
+LIVE 157/494 https://github.com/Pranav-Vinodh/Efficient-LongRAG-E-LongRAG · GitHub - Pranav-Vinodh/Efficient-LongRAG-E-LongRAG · GitHub
+LIVE 158/494 https://github.com/wendli01/p2026-retrieval-quant · GitHub - wendli01/p2026-retrieval-quant · GitHub
+LIVE 159/494 https://github.com/Qingfeng-Liu/MV-JEPA · GitHub - Qingfeng-Liu/MV-JEPA: MV-JEPA code, experiment configurations and per-episode results for visual planning across appearances. · GitHub
+LIVE 160/494 https://github.com/alperbahcekapili/conwise-ft-midl2027 · GitHub - alperbahcekapili/conwise-ft-midl2027: ConWise-FT: few-shot adaptation of BiomedCLIP by retraining only the image projection, blending it back toward the pre-trained weights, and averaging over a 432-configuration grid. Code and results for our MIDL 2027 submission · GitHub
+LIVE 161/494 https://github.com/robbyant-research/DreamTamer · GitHub - robbyant-research/DreamTamer · GitHub
+LIVE 162/494 https://github.com/liang208263769-bit/CoastWM · GitHub - liang208263769-bit/CoastWM: Official repository for CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking. · GitHub
+LIVE 163/494 https://github.com/TaobaoTmall-AlgorithmProducts/wearact · GitHub - TaobaoTmall-AlgorithmProducts/wearact: Official Implement of "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On" · GitHub
+LIVE 164/494 https://github.com/facebookresearch/DeFormer · GitHub - facebookresearch/DeFormer: Music Source Separation · GitHub
+LIVE 165/494 https://github.com/qianfanshen/Melt · GitHub - qianfanshen/Melt · GitHub
+LIVE 166/494 https://github.com/TencentARC/JiT-World · GitHub - TencentARC/JiT-World: An agentic world model that grows where you go. · GitHub
+LIVE 167/494 https://github.com/Soul-AILab/Loxi-Edit · GitHub - Soul-AILab/Loxi-Edit: Official inference code for Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams · GitHub
+LIVE 168/494 https://github.com/facebookresearch/surround · GitHub - facebookresearch/surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning · GitHub
+LIVE 169/494 https://github.com/DeepCybo-PhysAI/360-JEPA · GitHub - DeepCybo-PhysAI/360-JEPA: 360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench · GitHub
+LIVE 170/494 https://github.com/locraftapp/locavatar · GitHub - locraftapp/locavatar: Real-time local AI avatars, powered by Vidu S3/ SenseNova-Realita (H3)/Pi H3. Runs on your device. Supports Linux, Windows, and macOS. · GitHub
+LIVE 171/494 https://github.com/meta-models/muse-inference · GitHub - meta-models/muse-inference: muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer. · GitHub
+DEAD 172/494 https://github.com/fishaudio/realtime1-mini-thinker · Page not found · GitHub · GitHub
+DEAD 173/494 https://github.com/mistralai/NemoChonk-Nano-95B-A7B-Preview · Page not found · GitHub · GitHub
+LIVE 174/494 https://github.com/magenta/magenta-realtime · GitHub - magenta/magenta-realtime: Magenta RealTime: An Open-Weights Live Music Model · GitHub
+LIVE 175/494 https://github.com/newton-physics/newton-neural · GitHub - newton-physics/newton-neural: Neural simulation for Newton · GitHub
+LIVE 176/494 https://github.com/NVlabs/USDCraft · GitHub - NVlabs/USDCraft: USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation · GitHub
+LIVE 177/494 https://github.com/MiniMax-AI/MFlashKV · GitHub - MiniMax-AI/MFlashKV · GitHub
+LIVE 178/494 https://github.com/shengshu-ai/Vidu-S3 · GitHub - shengshu-ai/Vidu-S3: The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming. · GitHub
+LIVE 179/494 https://github.com/OpenSenseNova/SenseNova-Realita · GitHub - OpenSenseNova/SenseNova-Realita: Real-Time Streaming Audio-Video Generation for Interactive Digital Humans · GitHub
+LIVE 180/494 https://github.com/ACE-Music/ACE-Music-V1-Flash · GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. · GitHub
+LIVE 181/494 https://github.com/lsernau/abc-lean · GitHub - lsernau/abc-lean: A Lean 4 proof of the ABC conjecture and several related conjectures · GitHub
+LIVE 182/494 https://github.com/Aawangas/ref-renderer · GitHub - Aawangas/ref-renderer: Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds (arXiv:2611.41277) · GitHub
+LIVE 183/494 https://github.com/weightspacelabs/theta · GitHub - weightspacelabs/theta: Theta - a foundation model of neural networks · GitHub
+LIVE 184/494 https://github.com/ideogram-oss/ideogram4.6 · GitHub - ideogram-oss/ideogram4.6: Ideogram 4.6 dev: Open image model at the frontier of precise editing · GitHub
+LIVE 185/494 https://github.com/robingg1/CodeV · GitHub - robingg1/CodeV: Official implementation of CodeV: Taming Video Generation via Agentic Coding · GitHub
+LIVE 186/494 https://github.com/royvelich/gtm · GitHub - royvelich/gtm: Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation · GitHub
+LIVE 187/494 https://github.com/PramaLLC/BEN3 · GitHub - PramaLLC/BEN3: BEN3 — Image and video background removal · GitHub
+LIVE 188/494 https://github.com/cecret3350/AnyStitch · GitHub - cecret3350/AnyStitch: [TOG & SIGGRAPH Asia 2026] AnyStitch: Generative Large Parallax Image Stitching · GitHub
+LIVE 189/494 https://github.com/lightorigins/LightNav-0.5 · GitHub - lightorigins/LightNav-0.5 · GitHub
+LIVE 190/494 https://github.com/PearlInTheCoralSea/RefocusCraft · GitHub - PearlInTheCoralSea/RefocusCraft · GitHub
+LIVE 191/494 https://github.com/allenai/molmo3 · GitHub - allenai/molmo3 · GitHub
+LIVE 192/494 https://github.com/tether-ai-research/qvac-visionpsy2 · GitHub - tether-ai-research/qvac-visionpsy2: Official inference and deployment codebase for QVAC VisionPsy2 (490M & 850M) on-device VLMs across Transformers, vLLM, llama.cpp, and the QVAC SDK. · GitHub
+DEAD 193/494 https://github.com/Amazon-FMR/Ergo · Page not found · GitHub · GitHub
+LIVE 194/494 https://github.com/amazon-far/holosoma · GitHub - amazon-far/holosoma · GitHub
+LIVE 195/494 https://github.com/LiuJF1226/Entity3R · GitHub - LiuJF1226/Entity3R: [ICLR 2027] Entity3R: An End-to-End Entity-Aware Geometric Foundation Model · GitHub
+LIVE 196/494 https://github.com/WLuLi/AlphaAnything · GitHub - WLuLi/AlphaAnything: [ICLR 2027] AlphaAnything: Extending Pretrained RGB Generators to RGBA · GitHub
+LIVE 197/494 https://github.com/amap-cvlab/ABot-World · GitHub - amap-cvlab/ABot-World: Reliable Physical Intelligence via Scaling · GitHub
+LIVE 198/494 https://github.com/OpenMOSS/MOSS-ZETA · GitHub - OpenMOSS/MOSS-ZETA: Game agent harness and infra with asynchronous high-frequency Policy inference · GitHub
+LIVE 199/494 https://github.com/kocasariumut/HeadAnything · GitHub - kocasariumut/HeadAnything: Official Implementation for "Head Anything: Correspondence-Guided Joint Generation of 3D Heads from Few Images" · GitHub
+LIVE 200/494 https://github.com/White-YC/pixelmatte · GitHub - White-YC/pixelmatte: Official repository of "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers" · GitHub
+DEAD 201/494 https://github.com/sand-ai/MAGI-2-preview · Page not found · GitHub · GitHub
+DEAD 202/494 https://github.com/baidu/ERNIE-5.5-Flash-Preview · Page not found · GitHub · GitHub
+DEAD 203/494 https://github.com/thinkingmachines/Inkling-2-Mini · Page not found · GitHub · GitHub
+LIVE 204/494 https://github.com/meituan-longcat/LongCat-Video · GitHub - meituan-longcat/LongCat-Video · GitHub
+LIVE 205/494 https://github.com/noahcao/FAB · GitHub - noahcao/FAB: FAB: Fast and Accurate Body Estimation · GitHub
+LIVE 206/494 https://github.com/apple-aiml-research/ml-depth-pro-2 · GitHub - apple-aiml-research/ml-depth-pro-2: Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth · GitHub
+LIVE 207/494 https://github.com/apple-aiml-research/ml-fastframes · GitHub - apple-aiml-research/ml-fastframes: FastFrames: Video Generation at Interactive Latency · GitHub
+LIVE 208/494 https://github.com/OpenVisionBanana/OpenVisionBanana · GitHub - OpenVisionBanana/OpenVisionBanana: Open Vision Banana is a fully open recipe for adapting pretrained image-to-image generators into unified models for visual perception, generation, and editing. · GitHub
+LIVE 209/494 https://github.com/inworld-ai/voice-isolator · GitHub - inworld-ai/voice-isolator: Voice isolation — separating clean speech from background noise and mixed audio. · GitHub
+LIVE 210/494 https://github.com/Carol-lyh/Jeveration · GitHub - Carol-lyh/Jeveration: [arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738 · GitHub
+LIVE 211/494 https://github.com/inclusionAI/Duo · GitHub - inclusionAI/Duo: Duo: A Reciprocal World Model for Full-Duplex Interaction · GitHub
+LIVE 212/494 https://github.com/RainBowLuoCS/Gamer · GitHub - RainBowLuoCS/Gamer: Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agents · GitHub
+LIVE 213/494 https://github.com/H-furkan/rediverse · GitHub - H-furkan/rediverse: ReDiverse: Restoring Diversity in Distilled Image and Video Generators by Probing Activations · GitHub
+LIVE 214/494 https://github.com/yfChang-cv/MAVE · GitHub - yfChang-cv/MAVE: MAVE: Reconstructing Editable 3D Blockouts from Film Shots · GitHub
+LIVE 215/494 https://github.com/fastvideo-project/dreamverse-harness · GitHub - fastvideo-project/dreamverse-harness: DreamVerse Harness - Open-source AI filmmaking on your own models. · GitHub
+DEAD 216/494 https://github.com/tencent/Hy4-flash · Page not found · GitHub · GitHub
+LIVE 217/494 https://github.com/internlm/Sage-S2.1-Flash · GitHub - InternLM/Sage-S2.1-Flash: Sage S2.1 Flash — A scientific multimodal model. Explore through reasoning. Verify through action. · GitHub
+LIVE 218/494 https://github.com/BudgetAny/Budget3D · GitHub - BudgetAny/Budget3D: Budget3D: compute-adaptive tokenization for image-to-3D generation (Idol, Idol-turbo) · GitHub
+LIVE 219/494 https://github.com/itsmetamike/reshoot-4d · GitHub - itsmetamike/reshoot-4d: Reshoot any video in 4D. A 4D camera editor inside ComfyUI, running locally on open weights. · GitHub
+LIVE 220/494 https://github.com/zju3dv/InfiniSplat · GitHub - zju3dv/InfiniSplat: InfiniSplat Series: Feed-Forward 3D Gaussian Reconstruction · GitHub
+LIVE 221/494 https://github.com/NVlabs/Sana · GitHub - NVlabs/Sana: SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics · GitHub
+LIVE 222/494 https://github.com/Zyphra/ZONOS3-Mini · GitHub - Zyphra/ZONOS3-Mini: compact zero-shot voice-cloning TTS with state-of-the-art performance, leading voice control, real-time on-device. · GitHub
+LIVE 223/494 https://github.com/Robbyant/lingbot-touch · GitHub - Robbyant/lingbot-touch: Learning Heterogeneous Tactile Representation for General Dexterous Manipulation · GitHub
+LIVE 224/494 https://github.com/JohnYao93/flash-aloha · GitHub - JohnYao93/flash-aloha · GitHub
+LIVE 225/494 https://github.com/Roblox/MPEG-Diffusion · GitHub - Roblox/MPEG-Diffusion · GitHub
+LIVE 226/494 https://github.com/speridlabs/iris-z-sdk · GitHub - speridlabs/iris-z-sdk · GitHub
+LIVE 227/494 https://github.com/Lakonik/LakonLab · GitHub - Lakonik/LakonLab: Official implementation of pi-H3, AsymFlow, pi-Flow, GMFlow · GitHub
+LIVE 228/494 https://github.com/Roblox/PixVid · GitHub - Roblox/PixVid · GitHub
+LIVE 229/494 https://github.com/NVlabs/motionbricks · GitHub - NVlabs/motionbricks: Official implementation of MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives (SIGGRAPH 2026) · GitHub
+LIVE 230/494 https://github.com/speridlabs/idol-sdk · GitHub - speridlabs/idol-sdk: Idol: a single image to 3D Gaussians. Inference SDK and demo. · GitHub
+LIVE 231/494 https://github.com/Tinaliu0123/scenebloom · GitHub - Tinaliu0123/scenebloom: SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning (ICLR 2027) · GitHub
+LIVE 232/494 https://github.com/baidu/Unlimited-OCR · GitHub - baidu/Unlimited-OCR: Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. · GitHub
+LIVE 233/494 https://github.com/KBRASK/UniAction · GitHub - KBRASK/UniAction: [ICLR2027] UniAction: Unified Action Conditioning for World Models · GitHub
+LIVE 234/494 https://github.com/HKUDS/AutoSwarm · GitHub - HKUDS/AutoSwarm: AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You. · GitHub
+LIVE 235/494 https://github.com/sahilmahendrakar/paradee · GitHub - sahilmahendrakar/paradee: An 8M-parameter English text-to-speech model distilled from Kokoro-82M. 9 MB, runs 18x real time on one CPU thread. · GitHub
+LIVE 236/494 https://github.com/Tencent-Hunyuan/Hy-SimulMT · GitHub - Tencent-Hunyuan/Hy-SimulMT · GitHub
+LIVE 237/494 https://github.com/Shuyun-Wang/MatAnyone-E · GitHub - Shuyun-Wang/MatAnyone-E: [ICLR 2027] MatAnyone-E: Sparse Memory Propagation for Efficient High-Resolution Video Matting · GitHub
+LIVE 238/494 https://github.com/Luo-Yihang/Mundo · GitHub - Luo-Yihang/Mundo: Mundo: Towards Customizable World Models · GitHub
+LIVE 239/494 https://github.com/Supra-3D/PhysAg3D · GitHub - Supra-3D/PhysAg3D: PhysAg3D: Bridging 3D Generative and Agentic Models for High-Fidelity and Physically-Interactive Assets · GitHub
+LIVE 240/494 https://github.com/Edge0-AI/Audio8_TTS · GitHub - Edge0-AI/Audio8_TTS: SOTA-Class TTS at Compact Scale · GitHub
+LIVE 241/494 https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video · GitHub - OpenSenseNova/SenseNova-6.8-Code2Video: The first open-source model for code-driven video creation. · GitHub
+DEAD 242/494 https://github.com/LiquidAI/LFM3-1.7B · Page not found · GitHub · GitHub
+LIVE 243/494 https://github.com/apexin-ai/Apex-35B-V1.0 · GitHub - apexin-ai/Apex-35B-V1.0: Apex-35B-V1.0 by Apex Intelligence · GitHub
+DEAD 244/494 https://github.com/GrootTeam/Groot-19B-A3B-261023 · Page not found · GitHub · GitHub
+LIVE 245/494 https://github.com/DiffuSpace/Clover-35B-A3B-Preview · GitHub - DiffuSpace/Clover-35B-A3B-Preview: Clover, a 35B diffusion large language model. · GitHub
+LIVE 246/494 https://github.com/Tencent/WeVisOne-VL · GitHub - Tencent/WeVisOne-VL: WeVisOne-VL is a powerful VLM by the WeChat Vision Team at Tencent, unifying object-level and pixel-level perception from points and boxes to masks and alpha mattes. · GitHub
+DEAD 247/494 https://github.com/ConwayResearch/Underdog-Bark-3.0 · Page not found · GitHub · GitHub
+LIVE 248/494 https://github.com/hi3d-official/Hi3Dv1.0 · GitHub - hi3d-official/Hi3Dv1.0: Official Hi3D v1.0: high-resolution 3D geometry refinement built on Sparc3D. Inference code, model weights, and documentation. · GitHub
+LIVE 249/494 https://github.com/IGL-HKUST/PURE · GitHub - IGL-HKUST/PURE: [ACM MM 2026] PURE: Refining Feed-forward 3D Reconstruction with Unlabeled Post-training · GitHub
+LIVE 250/494 https://github.com/inclusionAI/Ming-3.0-tts · GitHub - inclusionAI/Ming-3.0-tts: Ming-3.0-tts is an open-source TTS model family with 0.5B dense and 7.9B-A1.3B MoE variants, supporting multilingual speech, voice cloning, voice design, and natural-language control. · GitHub
+LIVE 251/494 https://github.com/jinlabneurogenomics/distributed_agent · GitHub - jinlabneurogenomics/distributed_agent: Sun et al. Distributed AI agents enable comprehensive discovery of biological insights at scale · GitHub
+DEAD 252/494 https://github.com/moonshotai/Kimi-K3.1-Pro · Page not found · GitHub · GitHub
+DEAD 253/494 https://github.com/InternScience/Sage-A1.5 · Page not found · GitHub · GitHub
+DEAD 254/494 https://github.com/MiniMaxAI/MiniMax-M3.1-Flash · Page not found · GitHub · GitHub
+DEAD 255/494 https://github.com/FastVideo/FastVideo-FastH3-Omni-8-Step-V1 · Page not found · GitHub · GitHub
+LIVE 256/494 https://github.com/SkyworkAI/Matrix-Game · GitHub - SkyworkAI/Matrix-Game: Matrix-Game 4.0: Streaming Neural Rendering for Playable Games · GitHub
+LIVE 257/494 https://github.com/Net-Maker/GaussiAnimate · GitHub - Net-Maker/GaussiAnimate: official repo of the paper <GaussiAnimate: Reconstruct and Rig Animatable Categories with Level of Dynamics> · GitHub
+LIVE 258/494 https://github.com/mosaichunk/MosaiChunk · GitHub - mosaichunk/MosaiChunk: MosaiChunk: Compositing Spatio-Temporal Memory for Autoregressive Video Generation · GitHub
+LIVE 259/494 https://github.com/TencentARC/Multics · GitHub - TencentARC/Multics: Multics: Generative Multi-Player World Model with Hierarchical Communication · GitHub
+LIVE 260/494 https://github.com/black-forest-labs/flux-3-image-klein · GitHub - black-forest-labs/flux-3-image-klein: FLUX 3 Image Klein: reference inference code · GitHub
+LIVE 261/494 https://github.com/OpenMOSS/MOSS-Image · GitHub - OpenMOSS/MOSS-Image: Official repository for MOSS-Image, a 5B-parameter base DiT model with high-quality text rendering, layout generation, and efficient fine-tuning. · GitHub
+DEAD 262/494 https://github.com/meta-models/Muse-Spark-Open-816B-A42B · Page not found · GitHub · GitHub
+LIVE 263/494 https://github.com/ziplab/ATAS · GitHub - ziplab/ATAS: [ICLR 2027] Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation · GitHub
+LIVE 264/494 https://github.com/TingtingLiao/streaming-code-world-model · GitHub - TingtingLiao/streaming-code-world-model · GitHub
+LIVE 265/494 https://github.com/Roboparty/RP1 · GitHub - Roboparty/RP1: RP1: An OpenSource Full-Stack Platform for Agentic Humanoids · GitHub
+LIVE 266/494 https://github.com/NVIDIA-NeMo/Nemotron · GitHub - NVIDIA-NeMo/Nemotron: Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models · GitHub
+DEAD 267/494 https://github.com/LiquidAI/LFM2.5-24B-A2B · Page not found · GitHub · GitHub
+LIVE 268/494 https://github.com/HazyResearch/ncm · GitHub - HazyResearch/ncm: NCM: Next Concept Modeling · GitHub
+LIVE 269/494 https://github.com/WorldPlay2/WorldPlay2 · GitHub - WorldPlay2/WorldPlay2: WorldPlay2: Extending Real-Time Interactive World Models in Control and Horizon · GitHub
+LIVE 270/494 https://github.com/yu1ut/MSFlow · GitHub - YU1ut/MSFlow: Official implementation for "MotionSpaceFlow: Representation-Aware Flow Matching in Direct Motion Space" · GitHub
+LIVE 271/494 https://github.com/kandinskylab/kandinsky-6 · GitHub - kandinskylab/kandinsky-6: Kandinsky 6.0 Video: Foundation Models for Synchronized Video and Audio Generation · GitHub
+LIVE 272/494 https://github.com/google-deepmind/alphaprotein-novo · GitHub - google-deepmind/alphaprotein-novo: AlphaProtein Novo · GitHub
+DEAD 273/494 https://github.com/google/embeddinggemma-2 · Page not found · GitHub · GitHub
+LIVE 274/494 https://github.com/spicylemonade/compensated-magnet-ledger · GitHub - spicylemonade/compensated-magnet-ledger: Computational ledger for two room-temperature Luttinger-compensated magnet candidates, YBaMnFeO5 and KV[Cr(CN)6]: raw QE inputs/outputs, checker, re-runs · GitHub
+LIVE 275/494 https://github.com/Holiday-Robot/FlashDexRetarget · GitHub - Holiday-Robot/FlashDexRetarget: FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting · GitHub
+LIVE 276/494 https://github.com/speridlabs/iris-3b · GitHub - speridlabs/iris-3b: Iris-3B: pixel-space generation & general vision learner. A 3B diffusion transformer that generates every pixel directly (no VAE); the same prior, fine-tuned, does monocular depth estimation and 4x image restoration. Paper, weights, training code and demo. · GitHub
+LIVE 277/494 https://github.com/amathislab/terra · GitHub - amathislab/terra: Official code implementation of "TERRA: Terrain-Aware Reconstruction, Retargeting and Control for Musculoskeletal Locomotion" · GitHub
+LIVE 278/494 https://github.com/inspatio/inspatio-world-v1.5 · GitHub - inspatio/inspatio-world-v1.5 · GitHub
+DEAD 279/494 https://github.com/Cactus-Compute/whistle · Page not found · GitHub · GitHub
+DEAD 280/494 https://github.com/FermionResearch/Phonon-2 · Page not found · GitHub · GitHub
+LIVE 281/494 https://github.com/Anil-matcha/Open-Dots · GitHub - Anil-matcha/suparagent: Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act. · GitHub
+LIVE 282/494 https://github.com/CopilotKit/OpenDots · GitHub - CopilotKit/OpenDots: Your always-on AI coworkers that move between text, calls, and Slack. · GitHub
+LIVE 283/494 https://github.com/nv-tlabs/PixelUMM · GitHub - nv-tlabs/PixelUMM: Encoder-Free Unified Image and Video Understanding and Generation · GitHub
+LIVE 284/494 https://github.com/Yzmblog/DMAD · GitHub - Yzmblog/DMAD: DMAD: Distribution Matching as Adversarial Distillation for Fast Visual Generation (ICLR 2027) · GitHub
+LIVE 285/494 https://github.com/ZeamoxWang/pdmd · GitHub - ZeamoxWang/pdmd: Official Training and Benchmarking Implementation of PDMD: Projected Distribution Matching Distillation for Video Diffusion Models · GitHub
+LIVE 286/494 https://github.com/lukasliehr/Grad-Conjecture · GitHub - lukasliehr/Grad-Conjecture: Lean formalization of the paper 'Counterexamples to Grad's conjecture' (Gómez-Serrano-Liehr-Taylor) · GitHub
+LIVE 287/494 https://github.com/landreman/analytic_3d_equilibria · GitHub - landreman/analytic_3d_equilibria: Analytic 3D MHD equilibria · GitHub
+LIVE 288/494 https://github.com/Coral79/PAMI-Code · GitHub - Coral79/PAMI-Code: Official code for PAMI: Part Anchored Motion for Text to Human-Object Interaction Generation · GitHub
+LIVE 289/494 https://github.com/henrytsui000/Point2Part · GitHub - henrytsui000/Point2Part: [ICLR 2027] Point2Part · GitHub
+DEAD 290/494 https://github.com/allenai/AstaBrief_8B · Page not found · GitHub · GitHub
+LIVE 291/494 https://github.com/allenai/olmo-core · GitHub - allenai/Olmo-core: PyTorch building blocks for the OLMo ecosystem · GitHub
+LIVE 292/494 https://github.com/IQuestLab/IQuest-Q1 · GitHub - IQuestLab/IQuest-Q1 · GitHub
+LIVE 293/494 https://github.com/TencentARC/WorldCrafter · GitHub - TencentARC/WorldCrafter: [Arxiv 2026] WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory · GitHub
+LIVE 294/494 https://github.com/black-forest-labs/flux-action · GitHub - black-forest-labs/flux-action: FLUX 3 Action: open weights 7B world action model from Black Forest Labs. Train, fine-tune and run action prediction for robots (DROID, SO-101), simulators and games. · GitHub
+DEAD 295/494 https://github.com/XiaomiMiMo/MiMo-V2.6-Pro-RL · Page not found · GitHub · GitHub
+LIVE 296/494 https://github.com/TencentARC/GAE-GeometricAutoEncoder · GitHub - TencentARC/GAE-GeometricAutoEncoder: [ICLR 2027] GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation · GitHub
+LIVE 297/494 https://github.com/CopilotKit/OpenMuse · GitHub - CopilotKit/openfuse: A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI. · GitHub
+LIVE 298/494 https://github.com/studio-dots-ai/dots3-note-prev · GitHub - studio-dots-ai/dots3-note-prev: dots3 note preview · GitHub
+DEAD 299/494 https://github.com/ATH-MaaS/ovis-embedding · Page not found · GitHub · GitHub
+LIVE 300/494 https://github.com/paradigma-inc/limite-violetto · GitHub - paradigma-inc/limite-violetto: A model for high-frequency mathematical intelligence. · GitHub
+DEAD 301/494 https://github.com/AikidoSec/altar-1 · Page not found · GitHub · GitHub
+LIVE 302/494 https://github.com/netease-youdao/Confucius4-R2T2 · GitHub - netease-youdao/Confucius4-R2T2: Confucius4-R2T2: A Low Latency and High Accuracy Real-Time Speech Recognition Model · GitHub
+LIVE 303/494 https://github.com/zhengkid/Dream-RSI · GitHub - zhengkid/Dream-RSI: The offical repo for "Dream-RSI: Recursive Self-Improvement through Evolving Worlds (ICLR2027)" · GitHub
+DEAD 304/494 https://github.com/Cactus-Compute/needle3 · Page not found · GitHub · GitHub
+LIVE 305/494 https://github.com/cheng-haha/GPT-Policy · GitHub - cheng-haha/GPT-Policy: GPT-Policy: In-Context Robot Learning with VLM Agents · GitHub
+LIVE 306/494 https://github.com/NandhaKishorM/laya · GitHub - NandhaKishorM/laya: Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request. · GitHub
+LIVE 307/494 https://github.com/MiniMax-AI/minimax-code · GitHub - MiniMax-AI/minimax-code: MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints · GitHub
+LIVE 308/494 https://github.com/PrismML-Eng/Bonsai-demo · GitHub - PrismML-Eng/Bonsai-demo: Bonsai Demo · GitHub
+LIVE 309/494 https://github.com/zgcagi/ZGCM-1 · GitHub - zgcagi/ZGCM-1: A Fully Open and Extremely Efficient Foundation Model for Math and Agentic Search · GitHub
+LIVE 310/494 https://github.com/Friedrich-M/UniMate · GitHub - Friedrich-M/UniMate: [SIGGRAPH Asia 2026] UniMate: One Unified Model to Animate Diverse Skeletons · GitHub
+LIVE 311/494 https://github.com/robbyant/lingbot-world-v2 · GitHub - Robbyant/lingbot-world-v2: Infinite Worlds with Versatile Interactions · GitHub
+DEAD 312/494 https://github.com/PerceptronAI/Isaac-0.5 · Page not found · GitHub · GitHub
+LIVE 313/494 https://github.com/AlayaLab/WorldSculpt · GitHub - AlayaLab/WorldSculpt: [ICLR 2027] Official Implementation for WorldSculpt: Generating Compositional Worlds from Grounded Videos · GitHub
+LIVE 314/494 https://github.com/xiahongchi/Fire3D · GitHub - xiahongchi/Fire3D: Official Code Release for Fire3D · GitHub
+DEAD 315/494 https://github.com/tencent/AuK · Page not found · GitHub · GitHub
+LIVE 316/494 https://github.com/openai/NavierStokesAndEuler · GitHub - openai/NavierStokesAndEuler: Lean certificates accompanying Navier-Stokes and Euler results · GitHub
+LIVE 317/494 https://github.com/showlab/Show-Harness · GitHub - showlab/Show-Harness: Just a VLM Agent Can Play Robots · GitHub
+LIVE 318/494 https://github.com/Edge0-AI/edge0 · GitHub - Edge0-AI/Edge0: Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows. · GitHub
+LIVE 319/494 https://github.com/multimodal-art-projection/YuE · GitHub - multimodal-art-projection/YuE: YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing. · GitHub
+LIVE 320/494 https://github.com/hanyang9/UMR · GitHub - hanyang9/UMR: The official codebase of Unified Motion Retargeting · GitHub
+LIVE 321/494 https://github.com/unitreerobotics/unifolm-wla · GitHub - unitreerobotics/unifolm-wla · GitHub
+LIVE 322/494 https://github.com/ziplab/Block3D · GitHub - ziplab/Block3D: Block3D: Efficient Text-to-3D Generation via Block-Wise Diffusion · GitHub
+LIVE 323/494 https://github.com/yisuanwang/OVOW · GitHub - yisuanwang/OVOW: [ECCV 2026] One Video, One World: Turning Monocular Video into Physical 4D Scenes · GitHub
+LIVE 324/494 https://github.com/kvuong2711/fix-anything · GitHub - kvuong2711/fix-anything: [ECCV 2026] FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors · GitHub
+LIVE 325/494 https://github.com/buaacyw/code-world-model · GitHub - buaacyw/code-world-model: Code World Model Official Repo · GitHub
+LIVE 326/494 https://github.com/xzf-thu/VoiceMem · GitHub - xzf-thu/VoiceMem: Infrastructure for the next generation of voice agents, designed to provide universal memory. It is divided into a left brain and a right brain, storing information and emotions respectively, while a fully streaming architecture eliminates latency at the fundamental level. · GitHub
+LIVE 327/494 https://github.com/hao-ai-lab/FastVideo · GitHub - hao-ai-lab/FastVideo: A unified inference and post-training framework for accelerated video generation. · GitHub
+DEAD 328/494 https://github.com/zai-org/GLM-5.3-Flash · Page not found · GitHub · GitHub
+DEAD 329/494 https://github.com/Qwen/Qwen3.8-Flash-Next · Page not found · GitHub · GitHub
+LIVE 330/494 https://github.com/google-deepmind/orbit_sfm · GitHub - google-deepmind/orbit_sfm · GitHub
+LIVE 331/494 https://github.com/worldbench/DiffusionOPSD · GitHub - worldbench/DiffusionOPSD: 🔥 On-Policy Self-Distillation in Diffusion Models · GitHub
+LIVE 332/494 https://github.com/tanmaythanvi/Deathnote-OP-Fable-5.2 · GitHub - tanmaythanvi/Deathnote-OP-Fable-5.2: Death Note opening ('the WORLD') recreated frame-for-frame in pure Python code (Skia + NumPy + SciPy) and compiled with FFmpeg · GitHub
+LIVE 333/494 https://github.com/Tencent-Hunyuan/Hyra-results · GitHub - Tencent-Hunyuan/Hyra-results: Research artifacts from Hyra (/ˈhaɪ.rɑː/) · GitHub
+LIVE 334/494 https://github.com/ZeroHopsAI/Muse-Glimmer-1.5-30B-NVFP4-RTX-5090 · GitHub - ZeroHopsAI/Muse-Glimmer-1.5-30B-NVFP4-RTX-5090: Serve Muse Glimmer 1.5 30B NVFP4 on a single RTX 5090 with vLLM, DFlash-2, hybrid NVFP4 global + BF16 SWA KV cache, vision, tool calling, and full 1M context. · GitHub
+LIVE 335/494 https://github.com/gokayfem/glsl-studies · GitHub - gokayfem/glsl-studies: 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview. · GitHub
+UNKN 336/494 https://github.com/SamG-Coder/BlenderCLI · Forbidden · GitHub
+UNKN 337/494 https://github.com/SamG-Coder/Fastback-GT · Forbidden · GitHub
+UNKN 338/494 https://github.com/TheoLeeCJ/SemIf-OpenJev · Forbidden · GitHub
+UNKN 339/494 https://github.com/gokayfem/shader-skills · Forbidden · GitHub
+UNKN 340/494 https://github.com/HaD0Yun/CozyClay · Forbidden · GitHub
+UNKN 341/494 https://github.com/Transl9/Nested-MoE · Forbidden · GitHub
+UNKN 342/494 https://github.com/123yaroslav/debate-replays · Forbidden · GitHub
+UNKN 343/494 https://github.com/hungchun0201/attunekv-release · Forbidden · GitHub
+UNKN 344/494 https://github.com/microsoft/FocalRL · Forbidden · GitHub
+UNKN 345/494 https://github.com/xwzhang221/RUA-Arena · Forbidden · GitHub
+UNKN 346/494 https://github.com/PolyU-VCLab/AURA · Forbidden · GitHub
+UNKN 347/494 https://github.com/JosepPeiro/2PTC · Forbidden · GitHub
+UNKN 348/494 https://github.com/xu-0502/MCTS-EPPL · Forbidden · GitHub
+UNKN 349/494 https://github.com/mehrshaad/REGLAR · Forbidden · GitHub
+UNKN 350/494 https://github.com/deepseek-ai/deepseek-recipe · Forbidden · GitHub
+UNKN 351/494 https://github.com/black-forest-labs/flux · Forbidden · GitHub
+UNKN 352/494 https://github.com/inclusionAI/ling-cookbook · Forbidden · GitHub
+UNKN 353/494 https://github.com/MemTensor/MemT-1.0 · Forbidden · GitHub
+UNKN 354/494 https://github.com/Tencent/OmniEVIE · Forbidden · GitHub
+UNKN 355/494 https://github.com/ideogram-oss/ideogram4 · Forbidden · GitHub
+UNKN 356/494 https://github.com/maxwell-model/Maxwell-V1-Flash · Forbidden · GitHub
+UNKN 357/494 https://github.com/ifm-ai/PAN2 · Forbidden · GitHub
+UNKN 358/494 https://github.com/NVIDIA-NeMo/Speech · Forbidden · GitHub
+UNKN 359/494 https://github.com/XHToken/Spark-X2.6 · Forbidden · GitHub
+UNKN 360/494 https://github.com/amazon-science/ALoDLM · Forbidden · GitHub
+UNKN 361/494 https://github.com/Anil-matcha/suparagent · Forbidden · GitHub
+UNKN 362/494 https://github.com/VectorSpaceLab/AREX · Forbidden · GitHub
+UNKN 363/494 https://github.com/CopilotKit/openfuse · Forbidden · GitHub
+UNKN 364/494 https://github.com/Contrastive-LM/CLM · Forbidden · GitHub
+UNKN 365/494 https://github.com/bespokelabsai/nimble · Forbidden · GitHub
+UNKN 366/494 https://github.com/Accio-Lab/Dressage · Forbidden · GitHub
+UNKN 367/494 https://github.com/OpenBMB/MiniCPM · Forbidden · GitHub
+UNKN 368/494 https://github.com/Tencent-Hunyuan/Hy4-preview · Forbidden · GitHub
+UNKN 369/494 https://github.com/Bria-AI/FIBO · Forbidden · GitHub
+UNKN 370/494 https://github.com/Chat3D-Team/dust-comfyui · Forbidden · GitHub
+UNKN 371/494 https://github.com/NielsRogge/harbor-hf-jobs · Forbidden · GitHub
+UNKN 372/494 https://github.com/deepseek-ai/DeepSeek-V2 · Forbidden · GitHub
+UNKN 373/494 https://github.com/zhojyu/nedo · Forbidden · GitHub
+UNKN 374/494 https://github.com/baiiXin/nedo-musa · Forbidden · GitHub
+UNKN 375/494 https://github.com/baiiXin/nedo-jittor · Forbidden · GitHub
+UNKN 376/494 https://github.com/eDeveloperOZ/NeDO-Metal · Forbidden · GitHub
+UNKN 377/494 https://github.com/jethac/nedo-strix · Forbidden · GitHub
+UNKN 378/494 https://github.com/darka-io/nedo-full-cpu · Forbidden · GitHub
+UNKN 379/494 https://github.com/ModelTC/LightX2V · Forbidden · GitHub
+UNKN 380/494 https://github.com/RikiyaT/lm_understand-logs · Forbidden · GitHub
+UNKN 381/494 https://github.com/KellerJordan/modded-nanogpt · Forbidden · GitHub
+UNKN 382/494 https://github.com/ideogram-oss/ideogram-4 · Forbidden · GitHub
+UNKN 383/494 https://github.com/huggingface/diffusers · Forbidden · GitHub
+UNKN 384/494 https://github.com/sillylilithhh/ComfyUI_FontBox · Forbidden · GitHub
+UNKN 385/494 https://github.com/deepseek-ai/DeepSeek-OCR · Forbidden · GitHub
+UNKN 386/494 https://github.com/PramaLLC/BEN · Forbidden · GitHub
+UNKN 387/494 https://github.com/PramaLLC/BEN2 · Forbidden · GitHub
+UNKN 388/494 https://github.com/superxslam/SuperOdom · Forbidden · GitHub
+UNKN 389/494 https://github.com/BytedanceSpeech/seed-tts-eval · Forbidden · GitHub
+UNKN 390/494 https://github.com/FunAudioLLM/CV3-Eval · Forbidden · GitHub
+UNKN 391/494 https://github.com/vllm-project/vllm · Forbidden · GitHub
+UNKN 392/494 https://github.com/sgl-project/sglang · Forbidden · GitHub
+UNKN 393/494 https://github.com/zli12321/LHTB · Forbidden · GitHub
+UNKN 394/494 https://github.com/vllm-project/vllm-omni · Forbidden · GitHub
+UNKN 395/494 https://github.com/microsoft/VibeVoice · Forbidden · GitHub
+UNKN 396/494 https://github.com/ymq2017/entitysam · Forbidden · GitHub
+UNKN 397/494 https://github.com/nerfies/nerfies.github.io · Forbidden · GitHub
+UNKN 398/494 https://github.com/inclusionAI/Ming-Image · Forbidden · GitHub
+UNKN 399/494 https://github.com/simple-icons/simple-icons · Forbidden · GitHub
+UNKN 400/494 https://github.com/facebookresearch/dinov3 · Forbidden · GitHub
+UNKN 401/494 https://github.com/ShenhanQian/VHAP · Forbidden · GitHub
+UNKN 402/494 https://github.com/LizhenWangT/FaceVerse · Forbidden · GitHub
+UNKN 403/494 https://github.com/facebookresearch/ava-256 · Forbidden · GitHub
+UNKN 404/494 https://github.com/ScalingIntelligence/KernelBench · Forbidden · GitHub
+UNKN 405/494 https://github.com/karpathy/nanoGPT · Forbidden · GitHub
+UNKN 406/494 https://github.com/noahcao/FAH · Forbidden · GitHub
+UNKN 407/494 https://github.com/eliahuhorwitz/Academic-project-page-template · Forbidden · GitHub
+UNKN 408/494 https://github.com/inworld-ai/sava · Forbidden · GitHub
+UNKN 409/494 https://github.com/inworld-ai/tts · Forbidden · GitHub
+UNKN 410/494 https://github.com/inworld-ai/open-tts-eval · Forbidden · GitHub
+UNKN 411/494 https://github.com/lobehub/lobe-icons · Forbidden · GitHub
+UNKN 412/494 https://github.com/Bria-AI/ComfyUI-BRIA-API · Forbidden · GitHub
+UNKN 413/494 https://github.com/Bria-AI/bria-skill · Forbidden · GitHub
+UNKN 414/494 https://github.com/deepseek-ai/deepseek-harness · Forbidden · GitHub
+UNKN 415/494 https://github.com/deepbeepmeep/WanGP · Forbidden · GitHub
+UNKN 416/494 https://github.com/Lightricks/LTX-Desktop · Forbidden · GitHub
+UNKN 417/494 https://github.com/RetroUpgrade-YouTube/budget3d-webui · Forbidden · GitHub
+UNKN 418/494 https://github.com/LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler · Forbidden · GitHub
+UNKN 419/494 https://github.com/meta-llama/llama · Forbidden · GitHub
+UNKN 420/494 https://github.com/Lakonik/ComfyUI-piFlow · Forbidden · GitHub
+UNKN 421/494 https://github.com/NVlabs/GR00T-WholeBodyControl · Forbidden · GitHub
+UNKN 422/494 https://github.com/NVIDIA/soma-retargeter · Forbidden · GitHub
+UNKN 423/494 https://github.com/huggingface/transformers · Forbidden · GitHub
+UNKN 424/494 https://github.com/NVIDIA-NeMo/NeMo · Forbidden · GitHub
+UNKN 425/494 https://github.com/NVIDIA-NeMo/Automodel · Forbidden · GitHub
+UNKN 426/494 https://github.com/NVIDIA/aistore · Forbidden · GitHub
+UNKN 427/494 https://github.com/sgl-project/sglang-omni · Forbidden · GitHub
+UNKN 428/494 https://github.com/XHToken/llama.cpp · Forbidden · GitHub
+UNKN 429/494 https://github.com/mohdmahmodi/Spark-X2.6-1.7B-onnx-webgpu · Forbidden · GitHub
+UNKN 430/494 https://github.com/XHToken/LlamaFactory · Forbidden · GitHub
+UNKN 431/494 https://github.com/XHToken/Spark-plugin · Forbidden · GitHub
+UNKN 432/494 https://github.com/Bria-AI/vgl · Forbidden · GitHub
+UNKN 433/494 https://github.com/huggingface/carbon · Forbidden · GitHub
+UNKN 434/494 https://github.com/huggingface/trl · Forbidden · GitHub
+UNKN 435/494 https://github.com/Self-Evo/SelfEvo · Forbidden · GitHub
+UNKN 436/494 https://github.com/ashemag/human-atlas · Forbidden · GitHub
+UNKN 437/494 https://github.com/rdi-berkeley/agents-last-exam · Forbidden · GitHub
+UNKN 438/494 https://github.com/InternScience/Agents-A1 · Forbidden · GitHub
+UNKN 439/494 https://github.com/InternScience/MLEvolve · Forbidden · GitHub
