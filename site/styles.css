@@ -32,6 +32,22 @@ body {
   background: #efe6d6;
 }
 
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+
+.logo {
+  width: 128px;
+  height: 128px;
+  flex: 0 0 auto;
+  border-radius: 28px;
+  background: #f7f1e6;
+  box-shadow: 0 1px 0 rgba(28, 25, 21, 0.06);
+}
+
 .eyebrow {
   margin: 0 0 8px;
   letter-spacing: 0.08em;
@@ -42,7 +58,7 @@ body {
 }
 
 h1 {
-  margin: 0 0 12px;
+  margin: 0;
   font-size: clamp(36px, 6vw, 64px);
   line-height: 0.95;
 }
@@ -205,6 +221,12 @@ button.active {
   line-height: 1.15;
 }
 
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .badge {
   align-self: start;
   font-size: 11px;
@@ -217,6 +239,16 @@ button.active {
 .badge.open { color: var(--open); }
 .badge.closed { color: var(--closed); }
 .badge.research { color: var(--research); }
+.badge.new {
+  color: #fffaf2;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.card.is-new {
+  border-color: #e0b07a;
+  box-shadow: inset 3px 0 0 var(--accent);
+}
 
 .card p {
   margin: 0;
@@ -269,5 +301,16 @@ button.active {
 @media (max-width: 640px) {
   .top {
     padding-top: 28px;
+  }
+
+  .brand {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .logo {
+    width: 88px;
+    height: 88px;
+    border-radius: 20px;
   }
 }

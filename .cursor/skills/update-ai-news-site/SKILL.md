@@ -1,11 +1,11 @@
 ---
 name: update-ai-news-site
-description: Harvests description sections from the top 50 AI news YouTube channels, looks through arXiv for the 50 latest AI research papers using SEO as a filter if possible, validates GitHub links in a headless browser, and rebuilds the AI News Desk site. Use when the user asks to update the AI news site, scan channel descriptions, refresh project cards, check GitHub links, look through arXiv, harvest AI research papers, expand the research side, or run the 24-hour site update.
+description: Harvests description sections from the latest 100 videos on the top 50 AI news YouTube channels, flags any new arrival since the last update, looks through arXiv for the 50 latest AI research papers using SEO as a filter if possible, validates GitHub links in a headless browser, and rebuilds the AI News Desk site. Use when the user asks to update the AI news site, scan channel descriptions, refresh project cards, check GitHub links, look through arXiv, harvest AI research papers, expand the research side, flag new arrivals, or run the 24-hour site update.
 ---
 
 # Update AI News Site
 
-Refresh `/home/ojoseph/ai-news` from the description sections of the top 50 AI news YouTube channels and from arXiv research papers, then rebuild the site. Leave a running local site process in place; rebuild `site/data.json` without stopping the server.
+Refresh `/home/ojoseph/ai-news` from the description sections of the latest 100 videos on the top 50 AI news YouTube channels and from arXiv research papers, then rebuild the site. Flag any new arrival since the last update so new videos and new cards are visible. Leave a running local site process in place; rebuild `site/data.json` without stopping the server.
 
 ## Site card rules
 
@@ -15,8 +15,9 @@ Every project card must include:
 - a hyperlink to its GitHub or Hugging Face page when one exists
 - GitHub links only after a headless browser confirms the repository page is live
 - a Download button when the project is an open-source model, saving a zip file by default into a new folder with a `summary.txt` copy of the card summary
+- a New badge when the card is a new arrival since the last update
 
-Research cards from arXiv also link to the arXiv abstract page. Keep a rolling six-month news window. Keep downloadable models for up to two years. Accumulate RSS videos for two years so both windows can move forward.
+Research cards from arXiv also link to the arXiv abstract page. Keep a rolling six-month news window. Keep downloadable models for up to two years. Accumulate harvested videos for two years so both windows can move forward.
 
 ## Workflow
 
@@ -28,13 +29,19 @@ python3 /home/ojoseph/ai-news/scripts/resolve_channels.py
 
 Use `externalId` or `browseId` from the channel page. Do not take the first `channelId` match.
 
-2. Harvest recent video descriptions from RSS:
+2. Snapshot the previous update, then harvest the latest 100 videos from each channel:
+
+```bash
+python3 /home/ojoseph/ai-news/scripts/update_site.py
+```
+
+Or harvest videos alone after the baseline snapshot exists:
 
 ```bash
 python3 /home/ojoseph/ai-news/scripts/harvest_descriptions.py
 ```
 
-Read the description section of each recent video. Extract GitHub and Hugging Face links from those descriptions.
+Read the description section of each of the latest 100 videos on every channel. Harvest accuracy is more important than speed. YouTube RSS only lists about 15 recent videos, so continue from the channel videos page until 100 videos are collected or the channel has no more videos. The first retrieval of a video must fetch the current description. Cross-check the player response, the watch page, and RSS, and keep the longest complete description. After that first complete retrieval, reuse the cached description for older videos to save time. Always refresh the latest RSS videos, because creators often add URLs after publishing. Always re-extract GitHub and Hugging Face links from the description text. Keep the exact owner and repository names. Unwrap YouTube redirect URLs. Do not guess or shorten a repo name. Retry incomplete listings and missing descriptions. Compare video IDs with `data/update_snapshot.json` and mark any video that was not in the last update as a new arrival.
 
 3. Look through arXiv for the 50 latest AI research papers. Use SEO as a filter if possible:
 
@@ -65,12 +72,18 @@ Or run the full refresh:
 python3 /home/ojoseph/ai-news/scripts/update_site.py
 ```
 
+Compare rebuilt cards with `data/update_snapshot.json`. Flag any card that was not on the site after the last update. Keep those New flags until the next successful rebuild, then write the new snapshot.
+
 6. Check `site/data.json`:
    - every item has a 3-sentence `description`
    - open-source items have `github_url` or `huggingface_url`
    - every `github_url` is marked live in `data/github_link_status.json`
    - arXiv research items have `source` set to `arxiv` and an arXiv `url`
    - `data/arxiv.json` keeps 50 latest papers after the SEO filter
+   - `data/harvest.json` records the latest 100 videos per channel when the channel has that many
+   - harvested videos have a complete description from the first retrieval, with later runs allowed to reuse that cache
+   - GitHub and Hugging Face URLs keep the exact owner and repository names from the source description
+   - new videos and new cards since the last update are marked `"new": true`
    - open-source models have `download_url`, preferring a zip URL when one is available
    - Download saves a zip into a new folder with `summary.txt` and does not clone unless Pull repo is used
    - Download, Pull repo, and Recover enter a queue and stay paused until the queue is started, then run one job at a time
@@ -82,7 +95,7 @@ python3 /home/ojoseph/ai-news/scripts/update_site.py
 
 7. Verify the site without stopping it:
 
-If `http://127.0.0.1:8765` is already serving, leave that process running. Open the existing site and confirm cards show the paragraph, source links, arXiv links, and Download buttons. Confirm the Research filter lists the latest arXiv papers. Confirm the Local tokens form can save GitHub and Hugging Face tokens, that the clone directory can be changed, that Download saves a zip into a new folder with `summary.txt`, that Download recovery lists interrupted downloads, that Pull repo clones only when requested, that Download adds a job to the queue without starting it, that Start queue runs one job at a time, and that the queue lists smaller remaining downloads first.
+If `http://127.0.0.1:8765` is already serving, leave that process running. Open the existing site and confirm cards show the paragraph, source links, arXiv links, and Download buttons. Confirm the Research filter lists the latest arXiv papers. Confirm the New filter lists cards flagged since the last update, and that those cards show a New badge. Confirm the Local tokens form can save GitHub and Hugging Face tokens, that the clone directory can be changed, that Download saves a zip into a new folder with `summary.txt`, that Download recovery lists interrupted downloads, that Pull repo clones only when requested, that Download adds a job to the queue without starting it, that Start queue runs one job at a time, and that the queue lists smaller remaining downloads first.
 
 Start the site only when nothing is listening on port 8765:
 
@@ -100,7 +113,11 @@ bash /home/ojoseph/ai-news/scripts/install_daily_update.sh
 
 ## Notes
 
+- Harvest accuracy is more important than speed on the first retrieval of each video. After that, cache older descriptions to reduce time, but always refresh RSS videos and re-extract URLs.
+- URL, repo-name, and source accuracy is extremely important. Keep the exact owner/repository, unwrap redirects, and confirm GitHub pages in the headless browser before treating a source as live.
 - YouTube RSS can return 503 under burst traffic. Retry with backoff.
+- Query the latest 100 videos on each channel. Do not stop at the RSS page of about 15 videos.
+- Flag any new arrival since the last update. Compare against `data/update_snapshot.json`, mark new videos and new cards, and show the New filter and New badges on the site.
 - arXiv API requests should stay modest: one candidate query, then one abstract-page fetch per kept paper, with a short delay between page fetches.
 - Prefer Hugging Face for model downloads and GitHub for source-only projects.
 - Prefer zip downloads for models: published `.zip` files first, then the GitHub source archive zip. Hugging Face models without a published zip are packed into a zip locally. Do not clone a repo directory unless the user clicks Pull repo.

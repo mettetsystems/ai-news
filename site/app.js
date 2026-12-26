@@ -33,6 +33,7 @@ function matches(item) {
   const q = query.value.trim().toLowerCase();
   if (q && !text.includes(q)) return false;
   if (filter === "downloadable") return Boolean(item.download_url);
+  if (filter === "new") return Boolean(item.new);
   if (filter === "all") return true;
   return item.category === filter;
 }
@@ -387,9 +388,19 @@ function render() {
     const card = document.createElement("article");
     card.className = "card";
 
+    const badges = document.createElement("div");
+    badges.className = "badges";
     const badge = document.createElement("span");
     badge.className = `badge ${item.category}`;
     badge.textContent = label(item.category);
+    badges.append(badge);
+    if (item.new) {
+      const fresh = document.createElement("span");
+      fresh.className = "badge new";
+      fresh.textContent = "New";
+      badges.append(fresh);
+      card.classList.add("is-new");
+    }
 
     const title = document.createElement("h2");
     title.textContent = item.name;
@@ -427,7 +438,7 @@ function render() {
       links.append(pull);
     }
 
-    card.append(badge, title, paragraph, links);
+    card.append(badges, title, paragraph, links);
     if (item.download_url || item.pull) card.append(note);
 
     if (item.mentioned_in && item.mentioned_in.length) {
@@ -570,7 +581,11 @@ fetch("data.json")
       ? ` · news last ${payload.window.news_days || payload.window.days} days · downloadable models last ${payload.window.model_days || 730} days`
       : "";
     const papers = payload.counts.arxiv ? ` · ${payload.counts.arxiv} arXiv papers` : "";
-    status.textContent = `${payload.counts.total} projects · ${payload.counts.open} open source · ${payload.counts.research} research · ${payload.counts.downloadable} downloadable models${papers} · ${updated}${windowText}`;
+    const arrivals = payload.counts.new
+      ? ` · ${payload.counts.new} new since last update`
+      : " · no new arrivals since last update";
+    const videos = payload.counts.new_videos ? ` · ${payload.counts.new_videos} new videos` : "";
+    status.textContent = `${payload.counts.total} projects · ${payload.counts.open} open source · ${payload.counts.research} research · ${payload.counts.downloadable} downloadable models${papers}${arrivals}${videos} · ${updated}${windowText}`;
     render();
   })
   .catch((error) => {

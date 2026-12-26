@@ -13,6 +13,14 @@ SCRIPTS = Path(__file__).resolve().parent
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
+from arrivals import (
+    current_paper_ids,
+    current_video_ids,
+    item_key,
+    mark_new_items,
+    previous_item_keys,
+    write_snapshot,
+)
 from clone_repo import huggingface_zip_url, pull_target
 from github_links import canonical_github_url, live_github_url, load_status
 from window import filter_mentions, filter_videos, item_visible, window_payload
@@ -240,9 +248,14 @@ def main() -> None:
         for item in site_items
         if item_visible(item, videos)
     ]
+    previous_keys = previous_item_keys()
+    site_items = mark_new_items(site_items, previous_keys)
+    site_items.sort(key=lambda item: not item.get("new"))
     updated = arxiv.get("updated") or harvest.get("updated")
     if harvest.get("updated") and arxiv.get("updated"):
         updated = max(harvest.get("updated"), arxiv.get("updated"))
+    new_items = [item for item in site_items if item.get("new")]
+    new_videos = [video for video in videos if video.get("new")]
 
     out = ROOT / "site" / "data.json"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -250,6 +263,7 @@ def main() -> None:
         "updated": updated,
         "channels_scanned": harvest.get("channels_scanned", 0),
         "videos_scanned": len(videos),
+        "videos_per_channel": harvest.get("videos_per_channel") or 100,
         "papers_scanned": arxiv.get("latest_count") or len(arxiv.get("latest") or []),
         "seo": arxiv.get("seo") or {},
         "window": window_payload(videos),
@@ -260,11 +274,22 @@ def main() -> None:
             "open": sum(1 for x in site_items if x["category"] == "open"),
             "downloadable": sum(1 for x in site_items if x.get("download_url")),
             "arxiv": sum(1 for x in site_items if x.get("source") == "arxiv"),
+            "new": len(new_items),
+            "new_videos": harvest.get("new_videos") if harvest.get("new_videos") is not None else len(new_videos),
         },
         "items": site_items,
     }
     out.write_text(json.dumps(payload, indent=2, ensure_ascii=False))
+    write_snapshot(
+        video_ids=current_video_ids(harvest),
+        item_keys=[item_key(item) for item in site_items],
+        paper_ids=current_paper_ids(arxiv),
+        new_video_ids=[video.get("video_id") for video in new_videos if video.get("video_id")],
+        new_item_keys=[item_key(item) for item in new_items],
+    )
     print("wrote", out)
+    print("new items", len(new_items))
+    print("new videos", payload["counts"]["new_videos"])
     print("github", sum(1 for x in site_items if x.get("github_url")))
     print("huggingface", sum(1 for x in site_items if x.get("huggingface_url")))
     print("downloadable", payload["counts"]["downloadable"])

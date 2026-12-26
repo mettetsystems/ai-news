@@ -9,6 +9,10 @@ from pathlib import Path
 
 ROOT = Path("/home/ojoseph/ai-news")
 SCRIPTS = ROOT / "scripts"
+if str(SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS))
+
+from arrivals import ensure_baseline
 
 
 def run(script: str) -> None:
@@ -17,6 +21,7 @@ def run(script: str) -> None:
 
 
 def main() -> None:
+    ensure_baseline()
     channels = ROOT / "data" / "channels.json"
     if not channels.exists():
         run("resolve_channels.py")

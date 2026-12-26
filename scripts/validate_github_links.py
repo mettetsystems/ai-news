@@ -289,10 +289,10 @@ def classify(url: str, title: str, final_url: str, body: str) -> dict:
 
 def inspect_with_retry(browser: HeadlessFirefox, url: str) -> dict:
     last = None
-    for attempt in range(2):
+    for attempt in range(4):
         try:
             result = browser.inspect(url)
-            if result["status"] != "unknown" or attempt == 1:
+            if result["status"] != "unknown" or attempt == 3:
                 return result
             last = result
         except Exception as exc:  # noqa: BLE001

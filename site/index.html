@@ -4,13 +4,20 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AI News Desk</title>
-    <link rel="stylesheet" href="styles.css?v=10" />
+    <link rel="icon" href="logo.png" type="image/png" />
+    <link rel="apple-touch-icon" href="logo.png" />
+    <link rel="stylesheet" href="styles.css?v=13" />
   </head>
   <body>
     <header class="top">
       <div class="wrap">
-        <p class="eyebrow">Updated from AI news channel descriptions and arXiv</p>
-        <h1>AI News Desk</h1>
+        <div class="brand">
+          <img class="logo" src="logo.png" width="128" height="128" alt="" />
+          <div>
+            <p class="eyebrow">Updated from AI news channel descriptions and arXiv</p>
+            <h1>AI News Desk</h1>
+          </div>
+        </div>
         <p class="lede">
           Each project has a three-sentence summary, a GitHub or Hugging Face
           link when one exists, and a Download button for open-source models that saves a zip file
@@ -18,6 +25,7 @@
           Interrupted downloads can be recovered and resumed.
           Pull repo clones the directory only when you ask for it.
           News stays in a rolling six-month window, and downloadable models stay for up to two years.
+          Each update reads the latest 100 videos from every channel and flags any new arrival since the last update.
           The research side also looks through arXiv for the 50 latest AI research papers, using SEO as a filter when search-interest data is available.
         </p>
         <p class="meta" id="status">Loading catalog…</p>
@@ -98,6 +106,7 @@
         </label>
         <div class="filters" id="filters">
           <button type="button" data-filter="all" class="active">All</button>
+          <button type="button" data-filter="new">New</button>
           <button type="button" data-filter="open">Open source</button>
           <button type="button" data-filter="closed">Closed source</button>
           <button type="button" data-filter="research">Research</button>
@@ -108,6 +117,6 @@
       <section class="grid" id="grid"></section>
     </main>
 
-    <script src="app.js?v=15"></script>
+    <script src="app.js?v=16"></script>
   </body>
 </html>

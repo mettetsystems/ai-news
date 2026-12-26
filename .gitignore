@@ -3,5 +3,6 @@ data/settings.json
 data/skipped_downloads.json
 data/download_queue.json
 downloads/
+logs/update.log
 __pycache__/
 *.pyc
