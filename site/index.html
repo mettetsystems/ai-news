@@ -6,7 +6,7 @@
     <title>AI News Desk</title>
     <link rel="icon" href="logo.png" type="image/png" />
     <link rel="apple-touch-icon" href="logo.png" />
-    <link rel="stylesheet" href="styles.css?v=13" />
+    <link rel="stylesheet" href="styles.css?v=14" />
   </head>
   <body>
     <header class="top">
@@ -99,6 +99,21 @@
         </div>
       </section>
 
+      <section class="listen" aria-label="Listen to new summaries">
+        <h2>Listen to new summaries</h2>
+        <p class="hint">
+          Play reads every card marked New, one three-sentence summary after another, using the
+          local Piper voice installed on this machine. Skip moves to the next New summary.
+        </p>
+        <p class="meta" id="listen-status">Loading new summaries…</p>
+        <div class="token-actions">
+          <button type="button" id="listen-play">Play</button>
+          <button type="button" id="listen-pause" disabled>Pause</button>
+          <button type="button" id="listen-skip" disabled>Skip</button>
+          <button type="button" id="listen-stop" disabled>Stop</button>
+        </div>
+      </section>
+
       <section class="controls" aria-label="Filters">
         <label class="search">
           <span>Search</span>
@@ -117,6 +132,6 @@
       <section class="grid" id="grid"></section>
     </main>
 
-    <script src="app.js?v=16"></script>
+    <script src="app.js?v=21"></script>
   </body>
 </html>

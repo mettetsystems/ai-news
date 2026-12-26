@@ -4,5 +4,7 @@ data/skipped_downloads.json
 data/download_queue.json
 downloads/
 logs/update.log
+.venv-tts/
+data/tts/
 __pycache__/
 *.pyc

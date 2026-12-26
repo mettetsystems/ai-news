@@ -18,9 +18,23 @@ const queueStatus = document.getElementById("queue-status");
 const queueList = document.getElementById("queue-list");
 const startQueue = document.getElementById("start-queue");
 const pauseQueue = document.getElementById("pause-queue");
+const listenStatus = document.getElementById("listen-status");
+const listenPlay = document.getElementById("listen-play");
+const listenPause = document.getElementById("listen-pause");
+const listenSkip = document.getElementById("listen-skip");
+const listenStop = document.getElementById("listen-stop");
 
 let items = [];
 let filter = "all";
+let listenQueue = [];
+let listenIndex = 0;
+let listenState = "idle";
+let listenKeepAlive = 0;
+let listenUtterance = null;
+let listenAudio = null;
+let listenAudioUrl = null;
+let listenAudioDone = null;
+let listenToken = 0;
 
 function label(category) {
   if (category === "open") return "Open source";
@@ -380,6 +394,272 @@ async function pullRepo(item, button, note, action) {
   }
 }
 
+function newSummaries() {
+  return items.filter((item) => item.new && item.description);
+}
+
+function speechSupported() {
+  return typeof window.speechSynthesis !== "undefined" && typeof window.SpeechSynthesisUtterance !== "undefined";
+}
+
+function browserVoicesReady() {
+  return speechSupported() && (window.speechSynthesis.getVoices() || []).length > 0;
+}
+
+function preferredVoice() {
+  const voices = window.speechSynthesis.getVoices() || [];
+  return (
+    voices.find((voice) => voice.lang && voice.lang.toLowerCase().startsWith("en") && voice.localService) ||
+    voices.find((voice) => voice.lang && voice.lang.toLowerCase().startsWith("en")) ||
+    voices[0] ||
+    null
+  );
+}
+
+function setListenButtons() {
+  const ready = newSummaries().length > 0;
+  listenPlay.disabled = !ready || listenState === "playing";
+  listenPause.disabled = listenState !== "playing";
+  listenSkip.disabled = listenState === "idle";
+  listenStop.disabled = listenState === "idle";
+  listenPlay.textContent = listenState === "paused" ? "Resume" : "Play";
+}
+
+function updateListenStatus(message) {
+  if (message) {
+    listenStatus.textContent = message;
+    setListenButtons();
+    return;
+  }
+  const total = newSummaries().length;
+  if (!total) {
+    listenStatus.textContent = "No new summaries to read.";
+  } else if (listenState === "playing") {
+    const current = listenQueue[listenIndex];
+    listenStatus.textContent = `Reading ${listenIndex + 1} of ${listenQueue.length}: ${current ? current.name : "new summary"}`;
+  } else if (listenState === "paused") {
+    listenStatus.textContent = `Paused at ${Math.min(listenIndex + 1, listenQueue.length)} of ${listenQueue.length}`;
+  } else {
+    listenStatus.textContent = `${total} new ${total === 1 ? "summary" : "summaries"} ready to read.`;
+  }
+  setListenButtons();
+}
+
+function clearReadingHighlight() {
+  for (const card of grid.querySelectorAll(".card.is-reading")) {
+    card.classList.remove("is-reading");
+  }
+}
+
+function highlightReadingCard(item) {
+  clearReadingHighlight();
+  if (!item) return;
+  const card = grid.querySelector(`.card[data-i="${item.i}"]`);
+  if (!card) return;
+  card.classList.add("is-reading");
+  card.scrollIntoView({ block: "nearest", behavior: "smooth" });
+}
+
+function stopListenKeepAlive() {
+  if (listenKeepAlive) {
+    clearInterval(listenKeepAlive);
+    listenKeepAlive = 0;
+  }
+}
+
+function startListenKeepAlive() {
+  stopListenKeepAlive();
+  listenKeepAlive = setInterval(() => {
+    if (listenState === "playing" && window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+      window.speechSynthesis.pause();
+      window.speechSynthesis.resume();
+    }
+  }, 8000);
+}
+
+function interruptCurrentSpeech() {
+  listenToken += 1;
+  listenUtterance = null;
+  if (speechSupported()) window.speechSynthesis.cancel();
+  if (listenAudio) {
+    listenAudio.onended = null;
+    listenAudio.onerror = null;
+    listenAudio.pause();
+    listenAudio.removeAttribute("src");
+    listenAudio.load();
+    listenAudio.remove();
+    listenAudio = null;
+  }
+  if (listenAudioUrl) {
+    URL.revokeObjectURL(listenAudioUrl);
+    listenAudioUrl = null;
+  }
+  if (listenAudioDone) {
+    const done = listenAudioDone;
+    listenAudioDone = null;
+    done();
+  }
+}
+
+function stopListening(message) {
+  interruptCurrentSpeech();
+  listenState = "idle";
+  listenQueue = [];
+  listenIndex = 0;
+  stopListenKeepAlive();
+  clearReadingHighlight();
+  updateListenStatus(message);
+}
+
+function speakWithBrowser(text, token) {
+  return new Promise((resolve, reject) => {
+    const utterance = new SpeechSynthesisUtterance(text);
+    const voice = preferredVoice();
+    if (voice) utterance.voice = voice;
+    utterance.rate = 1;
+    utterance.onend = () => resolve();
+    utterance.onerror = (event) => {
+      if (event.error === "interrupted" || event.error === "canceled") {
+        resolve();
+        return;
+      }
+      reject(new Error(event.error || "speech failed"));
+    };
+    listenUtterance = utterance;
+    window.speechSynthesis.speak(utterance);
+    if (token !== listenToken) window.speechSynthesis.cancel();
+  });
+}
+
+async function speakWithLocalEngine(text, token) {
+  const res = await fetch("/api/speak", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ text }),
+  });
+  if (!res.ok) {
+    let detail = "local speech failed";
+    try {
+      const payload = await res.json();
+      detail = payload.error || detail;
+    } catch (error) {
+      detail = "local speech failed";
+    }
+    throw new Error(detail);
+  }
+  const blob = await res.blob();
+  if (token !== listenToken || listenState !== "playing") return;
+  if (listenAudioUrl) URL.revokeObjectURL(listenAudioUrl);
+  listenAudioUrl = URL.createObjectURL(blob);
+  listenAudio = new Audio(listenAudioUrl);
+  listenAudio.id = "listen-audio";
+  listenAudio.hidden = true;
+  document.body.append(listenAudio);
+  if (token !== listenToken || listenState !== "playing") {
+    listenAudio.remove();
+    listenAudio = null;
+    return;
+  }
+  await listenAudio.play();
+  if (token !== listenToken || listenState !== "playing") return;
+  await new Promise((resolve, reject) => {
+    listenAudioDone = resolve;
+    listenAudio.onended = () => {
+      listenAudioDone = null;
+      resolve();
+    };
+    listenAudio.onerror = () => {
+      listenAudioDone = null;
+      reject(new Error("could not play spoken audio"));
+    };
+  });
+}
+
+async function speakNextSummary() {
+  if (listenState !== "playing") return;
+  if (listenIndex >= listenQueue.length) {
+    const total = listenQueue.length;
+    stopListening(`Finished reading ${total} new ${total === 1 ? "summary" : "summaries"}.`);
+    return;
+  }
+  const item = listenQueue[listenIndex];
+  const token = listenToken;
+  highlightReadingCard(item);
+  updateListenStatus();
+  const text = `${item.name}. ${item.description}`;
+  try {
+    await speakWithLocalEngine(text, token);
+  } catch (error) {
+    if (token !== listenToken) return;
+    stopListening(`Could not read ${item.name}: ${error.message}`);
+    return;
+  }
+  if (token !== listenToken || listenState !== "playing") return;
+  listenIndex += 1;
+  speakNextSummary();
+}
+
+function showNewFilter() {
+  filter = "new";
+  for (const el of filters.querySelectorAll("button")) {
+    el.classList.toggle("active", el.dataset.filter === "new");
+  }
+  render();
+}
+
+function startListening() {
+  if (listenState === "paused") {
+    listenState = "playing";
+    startListenKeepAlive();
+    updateListenStatus();
+    if (browserVoicesReady() && window.speechSynthesis.paused) {
+      window.speechSynthesis.resume();
+      return;
+    }
+    if (listenAudio && listenAudio.paused && listenAudio.src) {
+      listenAudio.play();
+      return;
+    }
+    speakNextSummary();
+    return;
+  }
+  const queue = newSummaries();
+  if (!queue.length) {
+    updateListenStatus("No new summaries to read.");
+    return;
+  }
+  stopListening();
+  listenQueue = queue;
+  listenIndex = 0;
+  listenState = "playing";
+  showNewFilter();
+  startListenKeepAlive();
+  speakNextSummary();
+}
+
+function pauseListening() {
+  if (listenState !== "playing") return;
+  listenState = "paused";
+  stopListenKeepAlive();
+  if (speechSupported()) window.speechSynthesis.pause();
+  if (listenAudio) listenAudio.pause();
+  updateListenStatus();
+}
+
+function skipListening() {
+  if (listenState === "idle" || !listenQueue.length) return;
+  interruptCurrentSpeech();
+  listenIndex += 1;
+  if (listenIndex >= listenQueue.length) {
+    const total = listenQueue.length;
+    stopListening(`Finished reading ${total} new ${total === 1 ? "summary" : "summaries"}.`);
+    return;
+  }
+  listenState = "playing";
+  startListenKeepAlive();
+  speakNextSummary();
+}
+
 function render() {
   const visible = items.filter(matches);
   count.textContent = `${visible.length} project${visible.length === 1 ? "" : "s"}`;
@@ -387,6 +667,7 @@ function render() {
   for (const item of visible) {
     const card = document.createElement("article");
     card.className = "card";
+    if (item.i != null) card.dataset.i = String(item.i);
 
     const badges = document.createElement("div");
     badges.className = "badges";
@@ -452,6 +733,7 @@ function render() {
 
     grid.append(card);
   }
+  if (listenState !== "idle") highlightReadingCard(listenQueue[listenIndex]);
 }
 
 filters.addEventListener("click", (event) => {
@@ -587,10 +869,21 @@ fetch("data.json")
     const videos = payload.counts.new_videos ? ` · ${payload.counts.new_videos} new videos` : "";
     status.textContent = `${payload.counts.total} projects · ${payload.counts.open} open source · ${payload.counts.research} research · ${payload.counts.downloadable} downloadable models${papers}${arrivals}${videos} · ${updated}${windowText}`;
     render();
+    updateListenStatus();
   })
   .catch((error) => {
     status.textContent = `Could not load catalog: ${error}`;
+    updateListenStatus("Could not load new summaries.");
   });
+
+listenPlay.addEventListener("click", startListening);
+listenPause.addEventListener("click", pauseListening);
+listenSkip.addEventListener("click", skipListening);
+listenStop.addEventListener("click", () => stopListening());
+if (speechSupported()) {
+  window.speechSynthesis.addEventListener("voiceschanged", () => updateListenStatus());
+}
+window.addEventListener("beforeunload", () => stopListening());
 
 refreshTokenStatus();
 refreshRecovery();

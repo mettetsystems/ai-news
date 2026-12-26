@@ -95,7 +95,7 @@ Compare rebuilt cards with `data/update_snapshot.json`. Flag any card that was n
 
 7. Verify the site without stopping it:
 
-If `http://127.0.0.1:8765` is already serving, leave that process running. Open the existing site and confirm cards show the paragraph, source links, arXiv links, and Download buttons. Confirm the Research filter lists the latest arXiv papers. Confirm the New filter lists cards flagged since the last update, and that those cards show a New badge. Confirm the Local tokens form can save GitHub and Hugging Face tokens, that the clone directory can be changed, that Download saves a zip into a new folder with `summary.txt`, that Download recovery lists interrupted downloads, that Pull repo clones only when requested, that Download adds a job to the queue without starting it, that Start queue runs one job at a time, and that the queue lists smaller remaining downloads first.
+If `http://127.0.0.1:8765` is already serving, leave that process running. Open the existing site and confirm cards show the paragraph, source links, arXiv links, and Download buttons. Confirm the Research filter lists the latest arXiv papers. Confirm the New filter lists cards flagged since the last update, and that those cards show a New badge. Confirm Play reads the New summaries aloud, one card after another, using the local Piper voice. Confirm Skip moves to the next New summary. Confirm the Local tokens form can save GitHub and Hugging Face tokens, that the clone directory can be changed, that Download saves a zip into a new folder with `summary.txt`, that Download recovery lists interrupted downloads, that Pull repo clones only when requested, that Download adds a job to the queue without starting it, that Start queue runs one job at a time, and that the queue lists smaller remaining downloads first.
 
 Start the site only when nothing is listening on port 8765:
 
@@ -118,6 +118,7 @@ bash /home/ojoseph/ai-news/scripts/install_daily_update.sh
 - YouTube RSS can return 503 under burst traffic. Retry with backoff.
 - Query the latest 100 videos on each channel. Do not stop at the RSS page of about 15 videos.
 - Flag any new arrival since the last update. Compare against `data/update_snapshot.json`, mark new videos and new cards, and show the New filter and New badges on the site.
+- Play on the page reads every summary marked New, one after another, using the local Piper voice. Skip moves to the next New summary. Install the voice with `python3 scripts/install_tts.py` if it is missing.
 - arXiv API requests should stay modest: one candidate query, then one abstract-page fetch per kept paper, with a short delay between page fetches.
 - Prefer Hugging Face for model downloads and GitHub for source-only projects.
 - Prefer zip downloads for models: published `.zip` files first, then the GitHub source archive zip. Hugging Face models without a published zip are packed into a zip locally. Do not clone a repo directory unless the user clicks Pull repo.

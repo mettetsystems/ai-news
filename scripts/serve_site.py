@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import json
+import shutil
+import subprocess
 import sys
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -22,6 +24,50 @@ from tokens import save_tokens, token_status  # noqa: E402
 
 HOST = "127.0.0.1"
 PORT = 8765
+PIPER_BIN = ROOT / ".venv-tts" / "bin" / "piper"
+PIPER_MODEL = ROOT / "data" / "tts" / "en_US-ljspeech-medium.onnx"
+PIPER_CONFIG = ROOT / "data" / "tts" / "en_US-ljspeech-medium.onnx.json"
+
+
+def piper_ready() -> bool:
+    return PIPER_BIN.exists() and PIPER_MODEL.exists() and PIPER_CONFIG.exists()
+
+
+def synthesize_speech(text: str) -> bytes:
+    if piper_ready():
+        spoken = subprocess.run(
+            [
+                str(PIPER_BIN),
+                "-m",
+                str(PIPER_MODEL),
+                "-c",
+                str(PIPER_CONFIG),
+                "-f",
+                "-",
+            ],
+            input=text.encode("utf-8"),
+            capture_output=True,
+            check=False,
+            timeout=60,
+        )
+        if spoken.returncode == 0 and spoken.stdout.startswith(b"RIFF"):
+            return spoken.stdout
+        detail = spoken.stderr.decode("utf-8", "replace").strip() or "Piper speech synthesis failed"
+        raise RuntimeError(detail)
+    engine = shutil.which("espeak-ng") or shutil.which("espeak")
+    if not engine:
+        raise RuntimeError("no local speech engine is installed")
+    spoken = subprocess.run(
+        [engine, "--stdout", "-s", "155", "-v", "en-us"],
+        input=text.encode("utf-8"),
+        capture_output=True,
+        check=False,
+        timeout=60,
+    )
+    if spoken.returncode or not spoken.stdout.startswith(b"RIFF"):
+        detail = spoken.stderr.decode("utf-8", "replace").strip() or "speech synthesis failed"
+        raise RuntimeError(detail)
+    return spoken.stdout
 
 
 def load_items() -> list[dict]:
@@ -252,6 +298,27 @@ class Handler(SimpleHTTPRequestHandler):
                 self._json(500, {"ok": False, "error": str(exc)})
                 return
             self._json(200, {**result, "recovery": scan_downloads(clone_dir(), load_items())})
+            return
+
+        if path == "/api/speak":
+            text = str(payload.get("text") or "").strip()
+            if not text:
+                self._json(400, {"ok": False, "error": "text is required"})
+                return
+            if len(text) > 4000:
+                self._json(400, {"ok": False, "error": "text is too long"})
+                return
+            try:
+                audio = synthesize_speech(text)
+            except Exception as exc:  # noqa: BLE001
+                self._json(500, {"ok": False, "error": str(exc)})
+                return
+            self.send_response(200)
+            self.send_header("Content-Type", "audio/wav")
+            self.send_header("Content-Length", str(len(audio)))
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(audio)
             return
 
         if path == "/api/clone":
