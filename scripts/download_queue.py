@@ -11,7 +11,7 @@ from collections import deque
 from pathlib import Path
 
 from clone_repo import DownloadPaused, DownloadSkipped, pull_repo, set_pause_check, set_progress_hook, set_skip_check
-from download_recovery import recover_one, scan_downloads, skip_download, unskip_download
+from download_recovery import recover_one, scan_downloads, skip_download, skipped_keys, unskip_download
 from download_size import estimate_job
 from settings import clone_dir
 
@@ -60,6 +60,7 @@ class DownloadQueue:
         summary: str | None = None,
         item_i=None,
     ) -> dict:
+        unskip_download(kind, repo)
         return self._enqueue(
             {
                 "type": "pull",
@@ -257,6 +258,14 @@ class DownloadQueue:
                 job_id = self._pending.popleft()
                 job = self._job(job_id)
                 if job is None or job["status"] != "queued":
+                    continue
+                if f"{job['kind']}:{job['repo']}" in skipped_keys():
+                    job["status"] = "skipped"
+                    job["finished"] = time.time()
+                    job["message"] = "Skipped"
+                    job["error"] = None
+                    self._refresh_positions()
+                    self._persist_unlocked()
                     continue
                 job["status"] = "running"
                 job["started"] = time.time()
@@ -602,6 +611,8 @@ class DownloadQueue:
                 "name": row.get("name") or row.get("repo"),
             }
             if self._active_match(job):
+                continue
+            if f"{job['kind']}:{job['repo']}" in skipped_keys():
                 continue
             self._jobs.append(job)
             self._pending.append(job["id"])

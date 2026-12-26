@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 from pathlib import Path
 
 from clone_repo import (
@@ -88,6 +89,49 @@ def unskip_download(kind: str, repo: str) -> dict:
 def restore_skipped() -> dict:
     save_skipped([])
     return {"ok": True, "skipped": []}
+
+
+def _inside(root: Path, path: Path) -> bool:
+    try:
+        path.resolve().relative_to(root.resolve())
+        return True
+    except ValueError:
+        return False
+
+
+def delete_download(kind: str, repo: str, base: Path | None = None) -> dict:
+    kind = str(kind or "").strip()
+    repo = str(repo or "").strip()
+    if not kind or not repo or "/" not in repo:
+        raise ValueError("kind and repo are required")
+    if _skip_key(kind, repo) not in skipped_keys():
+        raise ValueError("only skipped downloads can be deleted")
+    root = (base or clone_dir()).resolve()
+    targets = [
+        zip_folder(kind, repo, root),
+        zip_part_path(kind, repo, root),
+        legacy_zip_path(kind, repo, root),
+        staging_dir(kind, repo, root),
+    ]
+    removed = []
+    for path in targets:
+        if not path.exists():
+            continue
+        if not _inside(root, path):
+            raise RuntimeError(f"refusing to delete path outside the download directory: {path}")
+        if path.is_dir():
+            shutil.rmtree(path)
+        else:
+            path.unlink()
+        removed.append(str(path))
+    unskip_download(kind, repo)
+    return {
+        "ok": True,
+        "kind": kind,
+        "repo": repo,
+        "removed": removed,
+        "skipped": load_skipped(),
+    }
 
 
 def load_items() -> list[dict]:
@@ -311,6 +355,17 @@ def scan_downloads(base: Path | None = None, items: list[dict] | None = None) ->
         for row in records
         if row["status"] != "complete" and _skip_key(row["kind"], row["repo"]) in skipped
     ]
+    seen = {_skip_key(row["kind"], row["repo"]) for row in skipped_rows}
+    for row in load_skipped():
+        key = _skip_key(row["kind"], row["repo"])
+        if key in seen:
+            continue
+        item = index.get((row["kind"], folder_key(row["repo"]))) if "/" in row["repo"] else None
+        inspected = inspect_target(row["kind"], row["repo"], item, root)
+        if inspected["status"] == "complete":
+            continue
+        skipped_rows.append({**inspected, "name": row.get("name") or inspected["name"]})
+        seen.add(key)
     return {
         "path": str(root),
         "complete": sum(1 for row in records if row["status"] == "complete"),

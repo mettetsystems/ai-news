@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AI News Desk</title>
-    <link rel="stylesheet" href="styles.css?v=9" />
+    <link rel="stylesheet" href="styles.css?v=10" />
   </head>
   <body>
     <header class="top">
@@ -65,7 +65,7 @@
           disk and network connection. Smaller remaining downloads run first. A large download can
           be set aside and later resumed in the same file, without splitting the zip or packing
           extra fragments. Skip a running job if a download is broken, and the queue continues with
-          the next item.
+          the next item. Skipped downloads keep their files and return to Download recovery.
         </p>
         <p class="meta" id="queue-status">Queue is idle.</p>
         <div id="queue-list"></div>
@@ -80,8 +80,8 @@
         <p class="hint">
           Resume interrupted zip downloads and Hugging Face packs, move loose zip files into their
           folders, and restore missing <code>summary.txt</code> files. Skip a broken download to
-          leave its partial files in place and keep it out of recovery until you restore skipped
-          downloads.
+          keep its partial files and return it to this recovery list. Skipped downloads stay here
+          until you recover them or delete them.
         </p>
         <p class="meta" id="recovery-status">Checking downloads…</p>
         <div id="recovery-list"></div>
@@ -108,6 +108,6 @@
       <section class="grid" id="grid"></section>
     </main>
 
-    <script src="app.js?v=14"></script>
+    <script src="app.js?v=15"></script>
   </body>
 </html>

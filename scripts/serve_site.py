@@ -16,7 +16,7 @@ sys.path.insert(0, str(SCRIPTS))
 
 from clone_repo import pull_target  # noqa: E402
 from download_queue import QUEUE  # noqa: E402
-from download_recovery import restore_skipped, scan_downloads, skip_download  # noqa: E402
+from download_recovery import delete_download, restore_skipped, scan_downloads, skip_download  # noqa: E402
 from settings import clone_dir, load_settings, save_settings  # noqa: E402
 from tokens import save_tokens, token_status  # noqa: E402
 
@@ -227,6 +227,30 @@ class Handler(SimpleHTTPRequestHandler):
 
         if path == "/api/recovery/restore":
             result = restore_skipped()
+            self._json(200, {**result, "recovery": scan_downloads(clone_dir(), load_items())})
+            return
+
+        if path == "/api/recovery/delete":
+            kind = str(payload.get("kind") or "").strip()
+            repo = str(payload.get("repo") or "").strip()
+            if not kind or not repo:
+                self._json(400, {"ok": False, "error": "kind and repo are required"})
+                return
+            try:
+                for job in QUEUE.snapshot().get("jobs") or []:
+                    if (
+                        job.get("kind") == kind
+                        and job.get("repo") == repo
+                        and job.get("status") in {"queued", "running"}
+                    ):
+                        raise RuntimeError("stop or skip the queued job before deleting its files")
+                result = delete_download(kind, repo, clone_dir())
+            except ValueError as exc:
+                self._json(400, {"ok": False, "error": str(exc)})
+                return
+            except Exception as exc:  # noqa: BLE001
+                self._json(500, {"ok": False, "error": str(exc)})
+                return
             self._json(200, {**result, "recovery": scan_downloads(clone_dir(), load_items())})
             return
 

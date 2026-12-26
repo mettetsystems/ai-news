@@ -83,49 +83,67 @@ async function refreshRecovery() {
     recoveryList.replaceChildren();
     restoreSkipped.hidden = !skipped.length;
     restoreSkipped.disabled = !skipped.length;
-    if (!incomplete.length) {
-      recoveryStatus.textContent = skipped.length
-        ? `No interrupted downloads · ${skipped.length} skipped`
-        : "No interrupted downloads.";
+    if (!incomplete.length && !skipped.length) {
+      recoveryStatus.textContent = "No interrupted downloads.";
       recoverAll.disabled = true;
       return;
     }
+    const incompleteText = incomplete.length
+      ? `${incomplete.length} incomplete download${incomplete.length === 1 ? "" : "s"}`
+      : "No interrupted downloads";
     recoveryStatus.textContent = skipped.length
-      ? `${incomplete.length} incomplete download${incomplete.length === 1 ? "" : "s"} · ${skipped.length} skipped`
-      : `${incomplete.length} incomplete download${incomplete.length === 1 ? "" : "s"}`;
+      ? `${incompleteText} · ${skipped.length} skipped`
+      : incompleteText;
     recoverAll.disabled = !incomplete.some((row) => row.recoverable);
     restoreSkipped.hidden = !skipped.length;
     restoreSkipped.disabled = !skipped.length;
     for (const row of incomplete) {
-      const item = document.createElement("div");
-      item.className = "recovery-item";
-      const text = document.createElement("div");
-      const title = document.createElement("strong");
-      title.textContent = row.name || row.repo;
-      const detail = document.createElement("p");
-      const issues = (row.issues || []).join(" · ");
-      detail.textContent = `${row.kind} · ${row.repo} · ${formatBytes(row.bytes_saved)} saved${issues ? ` · ${issues}` : ""}`;
-      text.append(title, detail);
-      const actions = document.createElement("div");
-      actions.className = "token-actions";
-      const button = document.createElement("button");
-      button.type = "button";
-      button.textContent = row.recoverable ? "Recover" : "Unavailable";
-      button.disabled = !row.recoverable;
-      button.addEventListener("click", () => recoverDownload(row, button));
-      const skip = document.createElement("button");
-      skip.type = "button";
-      skip.textContent = "Skip";
-      skip.addEventListener("click", () => skipBrokenDownload(row, skip));
-      actions.append(button, skip);
-      item.append(text, actions);
-      recoveryList.append(item);
+      recoveryList.append(recoveryRow(row, false));
+    }
+    for (const row of skipped) {
+      recoveryList.append(recoveryRow(row, true));
     }
   } catch (error) {
     recoveryStatus.textContent = "Start the site with make start to recover downloads.";
     recoverAll.disabled = true;
     restoreSkipped.hidden = true;
   }
+}
+
+function recoveryRow(row, skipped) {
+  const item = document.createElement("div");
+  item.className = skipped ? "recovery-item skipped" : "recovery-item";
+  const text = document.createElement("div");
+  const title = document.createElement("strong");
+  title.textContent = row.name || row.repo;
+  const detail = document.createElement("p");
+  const issues = (row.issues || []).join(" · ");
+  const state = skipped ? "skipped · files kept" : "";
+  detail.textContent = `${row.kind} · ${row.repo} · ${formatBytes(row.bytes_saved)} saved${state ? ` · ${state}` : ""}${issues ? ` · ${issues}` : ""}`;
+  text.append(title, detail);
+  const actions = document.createElement("div");
+  actions.className = "token-actions";
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = row.recoverable ? "Recover" : "Unavailable";
+  button.disabled = !row.recoverable;
+  button.addEventListener("click", () => recoverDownload(row, button));
+  actions.append(button);
+  if (skipped) {
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.textContent = "Delete";
+    remove.addEventListener("click", () => deleteSkippedDownload(row, remove));
+    actions.append(remove);
+  } else {
+    const skip = document.createElement("button");
+    skip.type = "button";
+    skip.textContent = "Skip";
+    skip.addEventListener("click", () => skipBrokenDownload(row, skip));
+    actions.append(skip);
+  }
+  item.append(text, actions);
+  return item;
 }
 
 function jobLabel(job) {
@@ -256,7 +274,7 @@ async function skipBrokenDownload(row, button) {
     if (!res.ok || payload.ok === false) {
       throw new Error(payload.error || "could not skip download");
     }
-    recoveryStatus.textContent = `Skipped ${row.name || row.repo}`;
+    recoveryStatus.textContent = `Skipped ${row.name || row.repo} · files kept in recovery`;
   } catch (error) {
     button.disabled = false;
     recoveryStatus.textContent = error.message;
@@ -264,6 +282,32 @@ async function skipBrokenDownload(row, button) {
   }
   await refreshRecovery();
   await refreshQueue();
+}
+
+async function deleteSkippedDownload(row, button) {
+  const label = row.name || row.repo;
+  if (!window.confirm(`Delete the skipped download for ${label}? This removes its saved files.`)) {
+    return;
+  }
+  button.disabled = true;
+  recoveryStatus.textContent = `Deleting ${label}`;
+  try {
+    const res = await fetch("/api/recovery/delete", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ kind: row.kind, repo: row.repo }),
+    });
+    const payload = await res.json();
+    if (!res.ok || payload.ok === false) {
+      throw new Error(payload.error || "could not delete download");
+    }
+    recoveryStatus.textContent = `Deleted ${label}`;
+  } catch (error) {
+    button.disabled = false;
+    recoveryStatus.textContent = error.message;
+    return;
+  }
+  await refreshRecovery();
 }
 
 async function recoverDownload(row, button) {

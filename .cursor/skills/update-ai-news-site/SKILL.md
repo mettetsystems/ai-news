@@ -76,6 +76,8 @@ python3 /home/ojoseph/ai-news/scripts/update_site.py
    - Download, Pull repo, and Recover enter a queue and stay paused until the queue is started, then run one job at a time
    - The queue runs smaller remaining downloads first, sets a large download aside when a quicker job is waiting, and later resumes the same zip or staging files
    - Skip a running or broken download to keep partial files and continue with the next job
+   - Skipped downloads return to Download recovery, where they can be recovered or deleted
+   - Skip does not delete download files
    - Download recovery resumes interrupted zip and Hugging Face downloads and repairs missing `summary.txt` files
 
 7. Verify the site without stopping it:
@@ -105,7 +107,7 @@ bash /home/ojoseph/ai-news/scripts/install_daily_update.sh
 - Keep partial zip files and Hugging Face staging directories after an interrupted download. Recover resumes those files instead of starting over.
 - Queue downloads so they wait until Start queue is pressed. Then only one zip, pack, clone, or recovery job runs at a time. Hugging Face file downloads also use one worker.
 - Run smaller remaining downloads first. If a large zip or Hugging Face pack is running and a much smaller job is waiting, set the large job aside and resume the same `.part` file or staging directory later. Keep each download in one sequential file. Do not split a zip into chunk files.
-- Skip a running or broken download to keep partial files for later recovery and continue with the next queued job. Skipped recoveries stay out of the recovery list until Restore skipped downloads is used.
+- Skip a running or broken download to keep partial files and continue with the next queued job. Skipped downloads go back into Download recovery. Do not delete skipped files unless the user clicks Delete.
 - Keep existing classified catalog items in `data/catalog.json`; add newly mentioned GitHub or Hugging Face projects from descriptions, and add arXiv papers as research cards.
 - Keep arXiv paper cards separate from open-source project cards even when both point at the same GitHub repository.
 - Validate GitHub links with the headless browser before they are written to `data/catalog.json` or `site/data.json`. Strip any GitHub URL that fails the check.
